@@ -32,7 +32,9 @@ function renderPubsOverview() {
   const minPY = pubYears[0]                    || new Date().getFullYear();
   const maxPY = pubYears[pubYears.length-1]    || new Date().getFullYear();
   const minYM  = minPY*100+1, maxYM = maxPY*100+12;
-  if (!_pubsOvFromYM) _pubsOvFromYM = minYM;
+  const curPY = new Date().getFullYear();
+  const curPYM = curPY*100+1;
+  if (!_pubsOvFromYM) _pubsOvFromYM = pubYears.includes(curPY) ? curPYM : minYM;
   if (!_pubsOvToYM)   _pubsOvToYM   = maxYM;
 
   const SWE = new Set(['SCOPUS', 'WEB OF SCIENCE', 'ERA']);
@@ -243,7 +245,8 @@ function renderPubsQuality() {
   const pubYears = [...new Set(PUBS.map(p => p.date ? +p.date.slice(0,4) : null).filter(y => y >= 2000))].sort((a,b)=>a-b);
   const minY = pubYears[0] || new Date().getFullYear();
   const maxY = pubYears[pubYears.length-1] || new Date().getFullYear();
-  if (!_pubsQFromY) _pubsQFromY = minY;
+  const curQY = new Date().getFullYear();
+  if (!_pubsQFromY) _pubsQFromY = pubYears.includes(curQY) ? curQY : minY;
   if (!_pubsQToY)   _pubsQToY   = maxY;
 
   const inRange = p => { const y = p.date ? +p.date.slice(0,4) : 0; return y >= _pubsQFromY && y <= _pubsQToY; };

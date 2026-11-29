@@ -100,7 +100,8 @@ function buildOvRangeSelects() {
   if (!pubYears.length) return;
   const minY = pubYears[0], maxY = pubYears[pubYears.length-1];
   const minYM = minY*100+1, maxYM = maxY*100+12;
-  if (!ovFromYM) ovFromYM = minYM;
+  const curOvY = new Date().getFullYear();
+  if (!ovFromYM) ovFromYM = pubYears.includes(curOvY) ? curOvY*100+1 : minYM;
   if (!ovToYM)   ovToYM   = maxYM;
   const fromY = Math.floor(ovFromYM/100), fromM = ovFromYM%100;
   const toY   = Math.floor(ovToYM/100),   toM   = ovToYM%100;

@@ -33,7 +33,8 @@ function renderGrantsOverview() {
   const allGYears = [...new Set(GRANTS.map(g => +(g.year_start||0)).filter(y => y >= 2000))].sort((a,b)=>a-b);
   const minGY = allGYears[0] || 2000;
   const maxGY = allGYears[allGYears.length-1] || new Date().getFullYear();
-  if (!_grantsOvFromY) _grantsOvFromY = minGY;
+  const curY = new Date().getFullYear();
+  if (!_grantsOvFromY) _grantsOvFromY = allGYears.includes(curY) ? curY : maxGY;
   if (!_grantsOvToY)   _grantsOvToY   = maxGY;
 
   const inGRange = g => { const y = +(g.year_start||0); return y >= _grantsOvFromY && y <= _grantsOvToY; };
@@ -91,7 +92,11 @@ function renderGrantsOverview() {
   }
   const topPIs = Object.values(piMap).sort((a,b) => b.active - a.active || b.total - a.total).slice(0, 10);
 
-  const costFmt = totalCost > 0 ? 'RM ' + totalCost.toLocaleString('en-MY', {maximumFractionDigits:0}) : '—';
+  const costFmt     = totalCost > 0 ? 'RM ' + totalCost.toLocaleString('en-MY', {maximumFractionDigits:0}) : '—';
+  const costFmtShort = totalCost <= 0 ? '—'
+    : totalCost >= 1e9 ? 'RM ' + (totalCost/1e9).toLocaleString('en-MY',{maximumFractionDigits:1}) + 'B'
+    : totalCost >= 1e6 ? 'RM ' + (totalCost/1e6).toLocaleString('en-MY',{maximumFractionDigits:1}) + 'M'
+    : 'RM ' + totalCost.toLocaleString('en-MY',{maximumFractionDigits:0});
   const rangeGLabel = _grantsOvFromY === minGY && _grantsOvToY === maxGY ? 'all time' : `${_grantsOvFromY}–${_grantsOvToY}`;
   const gyrOpts = sel => allGYears.map(yr => `<option value="${yr}"${yr===sel?' selected':''}>${yr}</option>`).join('');
 
@@ -111,7 +116,7 @@ function renderGrantsOverview() {
     <div class="pov-kpi" style="--kpi-color:#0891b2"><div class="pk-v">${num(intlTotal)}</div><div class="pk-k">International</div><div class="pk-s">${num(intlAct)} currently active</div></div>
     <div class="pov-kpi" style="--kpi-color:#059669"><div class="pk-v">${num(natTotal)}</div><div class="pk-k">National</div><div class="pk-s">${num(natAct)} currently active</div></div>
     <div class="pov-kpi" style="--kpi-color:#7c3aed"><div class="pk-v">${num(uniquePIs)}</div><div class="pk-k">Principal Investigators</div><div class="pk-s">Staff who led grants</div></div>
-    <div class="pov-kpi" style="--kpi-color:#d97706"><div class="pk-v">${esc(costFmt)}</div><div class="pk-k">Total Acquisition</div><div class="pk-s">Self-reported, all grants</div></div>
+    <div class="pov-kpi" style="--kpi-color:#d97706"><div class="pk-v">${esc(costFmtShort)}</div><div class="pk-k">Total Acquisition</div><div class="pk-s">${esc(costFmt)}</div></div>
   </div>
 
   <div class="pov-charts">
