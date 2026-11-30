@@ -175,7 +175,7 @@ function renderPubsOverview() {
         { label: 'Non-Indexed',    data: years.map(y=>byYear[y].other), backgroundColor: '#e2e8f0', stack: 's' },
       ]
     },
-    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}},stacked:true} } }
+    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{ display: ctx => ctx.datasetIndex === 2, anchor:'end', align:'top', color:textColor, font:{size:10,weight:'600'}, formatter:(v,ctx) => { const ds = ctx.chart.data.datasets; const total = ds.reduce((s,d)=>s+(+d.data[ctx.dataIndex]||0),0); return total > 0 ? total : ''; } } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}},stacked:true} } }
   });
 
   // index bar chart
@@ -185,7 +185,7 @@ function renderPubsOverview() {
       labels: idxEntries.map(([k])=>k),
       datasets: [{ data: idxEntries.map(([,v])=>v), backgroundColor: ['#1d4ed8','#2563eb','#3b82f6','#60a5fa','#93c5fd','#bfdbfe','#dbeafe','#eff6ff'], borderRadius: 4 }]
     },
-    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:11}}} } }
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false}, datalabels:{ anchor:'end', align:'right', color:textColor, font:{size:10,weight:'600'}, formatter: v => v > 0 ? v : '' } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:11}}} } }
   });
 
   // type donut
@@ -194,7 +194,7 @@ function renderPubsOverview() {
   _pubsOvCharts.type = new Chart(document.getElementById('pov-pubs-type'), {
     type: 'doughnut',
     data: { labels: typeKeys.map(k=>k.replace(/ IN /,' in ')), datasets: [{ data: typeKeys.map(k=>byType[k]), backgroundColor: typePalette, borderWidth: 2 }] },
-    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:10,font:{size:11},color:textColor}}, datalabels:{display:false} } }
+    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:10,font:{size:11},color:textColor}}, datalabels:{ color:'#fff', font:{size:11,weight:'600'}, formatter: v => v > 0 ? v : '' } } }
   });
 
   // wire filter bar events (re-wired after each innerHTML re-render)
@@ -375,14 +375,14 @@ function renderPubsQuality() {
         stack: 's',
       }))
     },
-    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}},stacked:true} } }
+    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{ display: ctx => ctx.datasetIndex === TIERS.length-1, anchor:'end', align:'top', color:textColor, font:{size:10,weight:'600'}, formatter:(v,ctx) => { const ds = ctx.chart.data.datasets; const total = ds.reduce((s,d)=>s+(+d.data[ctx.dataIndex]||0),0); return total > 0 ? total : ''; } } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}},stacked:true} } }
   });
 
   const venuePalette = topVenues.map(([v]) => TIERS.find(t=>t.key===venueTier[v])?.color || '#94a3b8');
   _pubsQCharts.venue = new Chart(document.getElementById('pov-q-venue'), {
     type: 'bar',
     data: { labels: topVenues.map(([v])=>v), datasets: [{ data: topVenues.map(([,n])=>n), backgroundColor: venuePalette, borderRadius:3 }] },
-    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:10}}} } }
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false}, datalabels:{ anchor:'end', align:'right', color:textColor, font:{size:10,weight:'600'}, formatter: v => v > 0 ? v : '' } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:10}}} } }
   });
 
   _pubsQCharts.dept = new Chart(document.getElementById('pov-q-dept'), {
@@ -396,7 +396,7 @@ function renderPubsQuality() {
         stack: 's',
       }))
     },
-    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:10}}} } }
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{ display: ctx => ctx.datasetIndex === TIERS.length-1, anchor:'end', align:'right', color:textColor, font:{size:10,weight:'600'}, formatter:(v,ctx) => { const ds = ctx.chart.data.datasets; const total = ds.reduce((s,d)=>s+(+d.data[ctx.dataIndex]||0),0); return total > 0 ? total : ''; } } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:10}}} } }
   });
 
   document.getElementById('pubs-q-fy').addEventListener('change', () => { _pubsQFromY=+document.getElementById('pubs-q-fy').value; renderPubsQuality(); });

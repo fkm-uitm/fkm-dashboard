@@ -163,7 +163,7 @@ function renderGrantsOverview() {
         { label: 'Completed', data: years.map(y=>byYear[y].completed), backgroundColor: '#93c5fd', stack: 's' },
       ]
     },
-    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}},stacked:true} } }
+    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{ display: ctx => ctx.datasetIndex === 1, anchor:'end', align:'top', color:textColor, font:{size:10,weight:'600'}, formatter:(v,ctx) => { const ds = ctx.chart.data.datasets; const total = ds.reduce((s,d)=>s+(+d.data[ctx.dataIndex]||0),0); return total > 0 ? total : ''; } } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}},stacked:true} } }
   });
 
   _grantsOvCharts.seg = new Chart(document.getElementById('pov-grants-seg'), {
@@ -175,7 +175,7 @@ function renderGrantsOverview() {
         { label: 'Completed', data: [seg.ic, seg.nc], backgroundColor: '#93c5fd', borderRadius: 4 },
       ]
     },
-    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{display:false} }, scales:{ x:{grid:{display:false},ticks:{color:textColor}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}} } }
+    options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{position:'bottom',labels:{boxWidth:12,font:{size:11},color:textColor}}, datalabels:{ anchor:'end', align:'top', color:textColor, font:{size:10,weight:'600'}, formatter: v => v > 0 ? v : '' } }, scales:{ x:{grid:{display:false},ticks:{color:textColor}}, y:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}} } }
   });
 
   _grantsOvCharts.scheme = new Chart(document.getElementById('pov-grants-scheme'), {
@@ -184,7 +184,7 @@ function renderGrantsOverview() {
       labels: topSchemes.map(([k])=>k.length>30?k.slice(0,28)+'…':k),
       datasets: [{ data: topSchemes.map(([,v])=>v), backgroundColor: '#3b82f6', borderRadius: 4 }]
     },
-    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false}, datalabels:{display:false} }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:10}}} } }
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{ legend:{display:false}, datalabels:{ anchor:'end', align:'right', color:textColor, font:{size:10,weight:'600'}, formatter: v => v > 0 ? v : '' } }, scales:{ x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:11}}}, y:{grid:{display:false},ticks:{color:textColor,font:{size:10}}} } }
   });
 
   // wire filter bar events

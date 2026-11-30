@@ -377,7 +377,7 @@ function drawDeptChart() {
         plugins: {
           legend: { position: 'bottom', labels: { boxWidth: 12, padding: 12, color: cssVar('--text'), font: { size: 12 } } },
           tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${c.raw}` } },
-          datalabels: { display: false },
+          datalabels: { anchor:'end', align:'right', color: cssVar('--text2'), font:{size:9,weight:'600'}, formatter: v => v > 0 ? v : '' },
         },
         layout: { padding: { right: 10 } },
         scales: {
