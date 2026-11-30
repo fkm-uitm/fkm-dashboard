@@ -95,11 +95,14 @@ function _ymLabel(ym) { const y = Math.floor(ym/100), m = ym%100; return `${_MON
 const _monOpts = sel => _MON.map((n,i) => `<option value="${i+1}"${i+1===sel?' selected':''}>${n}</option>`).join('');
 const _yrOpts  = (years, sel) => years.map(y => `<option value="${y}"${y===sel?' selected':''}>${y}</option>`).join('');
 
+let ovMinYM = 0, ovMaxYM = 0; // absolute bounds, set once on first build
+
 function buildOvRangeSelects() {
   const pubYears = [...new Set(PUBS.map(p => p.date ? +p.date.slice(0,4) : null).filter(y => y >= 2000))].sort((a,b)=>a-b);
   if (!pubYears.length) return;
   const minY = pubYears[0], maxY = pubYears[pubYears.length-1];
   const minYM = minY*100+1, maxYM = maxY*100+12;
+  ovMinYM = minYM; ovMaxYM = maxYM;
   const curOvY = new Date().getFullYear();
   if (!ovFromYM) ovFromYM = pubYears.includes(curOvY) ? curOvY*100+1 : minYM;
   if (!ovToYM)   ovToYM   = maxYM;

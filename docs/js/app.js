@@ -300,7 +300,7 @@ function _readOvSelects() {
   document.getElementById(id).addEventListener('change', () => { _readOvSelects(); renderOverview(SUMMARY); });
 });
 document.getElementById('ov-reset-range').addEventListener('click', () => {
-  ovFromYM = 0; ovToYM = 0;
+  ovFromYM = ovMinYM; ovToYM = ovMaxYM;
   buildOvRangeSelects();
   renderOverview(SUMMARY);
 });
