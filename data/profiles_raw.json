@@ -3182,19 +3182,6 @@
           "graduated_sem": null
         },
         {
-          "matric": "2026179147",
-          "name": "AIDA NUR SYAFIQAH BINTI SHAARI",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "MODELLING AND ACTIVE VIBRATION CONTROL OF NEUROSURGICAL ARMREST USINGMETAHEURISTIC ALGORITHMS",
-          "intake": "SESI 2 2025/2026",
-          "intake_sem": "20262",
-          "role": "MAIN",
-          "main_supervisor": "MUHAMAD SUKRI BIN HADI",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2025836472",
           "name": "MOHAMAD HAZMAN BIN HALIM",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -3204,6 +3191,19 @@
           "intake_sem": "20254",
           "role": "MAIN",
           "main_supervisor": "ABDUL MALEK BIN ABDUL WAHAB",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2026179147",
+          "name": "AIDA NUR SYAFIQAH BINTI SHAARI",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "MODELLING AND ACTIVE VIBRATION CONTROL OF NEUROSURGICAL ARMREST USINGMETAHEURISTIC ALGORITHMS",
+          "intake": "SESI 2 2025/2026",
+          "intake_sem": "20262",
+          "role": "MAIN",
+          "main_supervisor": "MUHAMAD SUKRI BIN HADI",
           "status": "SM",
           "graduated_sem": null
         }
@@ -3236,19 +3236,6 @@
           "graduated_sem": "Sesi 1 2024/2025"
         },
         {
-          "matric": "2020801338",
-          "name": "MOHAMAD HAZMAN BIN HALIM",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "EVALUATING THE NON-LINEAR STATIC AND DYNAMIC STIFFNESS OF RAIL PAD USING FINITE ELEMENT METHOD",
-          "intake": "SESI 1 2020/2021",
-          "intake_sem": "20204",
-          "role": "MAIN",
-          "main_supervisor": "DR. ABDUL MALEK BIN ABDUL WAHAB",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2023/2024"
-        },
-        {
           "matric": "2022268298",
           "name": "MUHAMMAD IMAN SUFI BIN SULIMAN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -3260,6 +3247,19 @@
           "main_supervisor": "NOR FAZLI BIN ADULL MANAN",
           "status": "APC",
           "graduated_sem": "Sesi 2 2023/2024"
+        },
+        {
+          "matric": "2020801338",
+          "name": "MOHAMAD HAZMAN BIN HALIM",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "EVALUATING THE NON-LINEAR STATIC AND DYNAMIC STIFFNESS OF RAIL PAD USING FINITE ELEMENT METHOD",
+          "intake": "SESI 1 2020/2021",
+          "intake_sem": "20204",
+          "role": "MAIN",
+          "main_supervisor": "DR. ABDUL MALEK BIN ABDUL WAHAB",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2023/2024"
         },
         {
           "matric": "2020227474",
@@ -5355,19 +5355,6 @@
           "graduated_sem": "Sesi 1 2018/2019"
         },
         {
-          "matric": "2020423008",
-          "name": "WAN NUR FARHANA BT WAN ABDUL RAHMAN",
-          "programme": "MASTER OF SCIENCE IN DENTISTRY",
-          "level": "MASTERS",
-          "title": "A SEM COMPARISON BETWEEN ENDOVAC AND MODIFIED APICAL NEGATIVE PRESSURE IRRIGATION TECHNIQUE IN REMOVAL SMEAR LAYER : IN VITRO STUDY",
-          "intake": "SESI 1 2020/2021",
-          "intake_sem": "20204",
-          "role": "MAIN",
-          "main_supervisor": "NURUL AIN BINTI RAMLAN",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2020/2021"
-        },
-        {
           "matric": "2022374583",
           "name": "MOHAMMAD AMIRUL AKMAL BIN MOHD NAJIB",
           "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
@@ -5379,6 +5366,19 @@
           "main_supervisor": "ALHASSAN SALAMI TIJANI",
           "status": "TM",
           "graduated_sem": "Sesi 1 2025/2026"
+        },
+        {
+          "matric": "2020423008",
+          "name": "WAN NUR FARHANA BT WAN ABDUL RAHMAN",
+          "programme": "MASTER OF SCIENCE IN DENTISTRY",
+          "level": "MASTERS",
+          "title": "A SEM COMPARISON BETWEEN ENDOVAC AND MODIFIED APICAL NEGATIVE PRESSURE IRRIGATION TECHNIQUE IN REMOVAL SMEAR LAYER : IN VITRO STUDY",
+          "intake": "SESI 1 2020/2021",
+          "intake_sem": "20204",
+          "role": "MAIN",
+          "main_supervisor": "NURUL AIN BINTI RAMLAN",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2020/2021"
         }
       ],
       "master_ongoing": []
@@ -11284,7 +11284,7 @@
     "grants_intl_completed": 1,
     "grants_intl_active": 1,
     "grants_natl_completed": 10,
-    "grants_natl_active": 1,
+    "grants_natl_active": 2,
     "pubs_indexed": 11,
     "pubs_other": 36,
     "phd_graduated": 2,
@@ -11436,6 +11436,18 @@
         "role": "Project Member",
         "cost": "51000.00",
         "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (042/2026)",
+        "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "108300.00",
+        "status": "Active",
         "level": "National"
       },
       {
@@ -14533,7 +14545,7 @@
     "grants_intl_completed": 3,
     "grants_intl_active": 2,
     "grants_natl_completed": 30,
-    "grants_natl_active": 0,
+    "grants_natl_active": 1,
     "pubs_indexed": 69,
     "pubs_other": 36,
     "phd_graduated": 5,
@@ -14961,6 +14973,18 @@
         "role": "Project Member",
         "cost": "12000.00",
         "status": "Completed (Conditional)",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GOV (059/2026)",
+        "title": "ENHANCING CHILLER PERFORMANCE USING GRAPHENE OXIDE (GO) NANOFLUID",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "360000.00",
+        "status": "Active",
         "level": "National"
       }
     ],
@@ -16527,9 +16551,9 @@
     "position": "PROFESOR MADYA",
     "department": "FAKULTI KEJURUTERAAN MEKANIKAL",
     "service_date": "06-June-2006",
-    "h_scopus": 10,
-    "h_wos": 8,
-    "h_gs": 11,
+    "h_scopus": 11,
+    "h_wos": 11,
+    "h_gs": 13,
     "scopus_id": "https://www.scopus.com/authid/detail.uri?authorId=57200265874",
     "scholar_id": "https://scholar.google.com.my/citations?hl=en&user=_xW7CUIAAAAJ&view_op=list_works&sortby=pubdate",
     "orcid": "https://orcid.org/0000-0001-5792-9601",
@@ -19341,19 +19365,6 @@
           "graduated_sem": "Sesi 2 2016/2017"
         },
         {
-          "matric": "2012570805",
-          "name": "RAZMI NOH BIN MOHD RAZALI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "PROCESSING OF ALUMINIUM FOAM BY INFILTRATION OF NaCl SPACE HOLDER",
-          "intake": "Semester 2 2012/2013",
-          "intake_sem": "20132",
-          "role": "MAIN",
-          "main_supervisor": "BULAN BINTI ABDULLAH (DR)",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2016/2017"
-        },
-        {
           "matric": "2012977067",
           "name": "MUHAMMAD HAFIZUDDIN BIN JUMADIN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -19365,6 +19376,19 @@
           "main_supervisor": "BULAN BINTI ABDULLAH (IR.)(DR.)",
           "status": "TM",
           "graduated_sem": "Sesi 2 2015/2016"
+        },
+        {
+          "matric": "2012570805",
+          "name": "RAZMI NOH BIN MOHD RAZALI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "PROCESSING OF ALUMINIUM FOAM BY INFILTRATION OF NaCl SPACE HOLDER",
+          "intake": "Semester 2 2012/2013",
+          "intake_sem": "20132",
+          "role": "MAIN",
+          "main_supervisor": "BULAN BINTI ABDULLAH (DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2016/2017"
         },
         {
           "matric": "2010290414",
@@ -19941,7 +19965,7 @@
     "phd_graduated": 0,
     "phd_ongoing": 2,
     "master_graduated": 0,
-    "master_ongoing": 0,
+    "master_ongoing": 1,
     "consultancy_appointed": 1,
     "consultancy_completed": 0,
     "grants": [
@@ -20552,7 +20576,21 @@
         }
       ],
       "master_graduated": [],
-      "master_ongoing": []
+      "master_ongoing": [
+        {
+          "matric": "2023988303",
+          "name": "MUHAMMAD HAFIZ MUSYRIF BIN ADNAN",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "OPTIMIZATION OF 3D PRINTING PROCESS PARAMETERS ON POLYLACTIC ACID/TAPIOCA STARCH FILAMENT?MATERIALS.",
+          "intake": "SESSION 2 2022/2023",
+          "intake_sem": "20232",
+          "role": "MAIN",
+          "main_supervisor": "FARRAHSHAIDA BINTI MOHD SALLEH",
+          "status": "X2",
+          "graduated_sem": null
+        }
+      ]
     },
     "consultancy": {
       "appointed": [
@@ -27678,7 +27716,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 56,
-    "grants_natl_active": 3,
+    "grants_natl_active": 5,
     "pubs_indexed": 189,
     "pubs_other": 110,
     "phd_graduated": 13,
@@ -28359,6 +28397,30 @@
         "cost": "20000.00",
         "status": "Completed",
         "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (020/2026)",
+        "title": "STRUCTURAL STABILITY OF NO-FASTENER THERMOPLASTIC COMPOSITE JOINTS WITH CO-CONSOLIDATION AND EPOXY BASED JOINING METHOD VIA EXPERIMENTAL-NUMERICAL APPROACH",
+        "year_start": 2026,
+        "year_end": 2029,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "169117.00",
+        "status": "Active",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/3 PRI (075/2026)",
+        "title": "BEYOND CODE LIMITS: THERMO-MECHANICAL COLLAPSE AND DEFECT TOLERANCE OF BI-METALLIC HEMISPHERICAL DOMES",
+        "year_start": 2026,
+        "year_end": 2027,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "3000.00",
+        "status": "Active",
+        "level": "Private"
       },
       {
         "file_no": "600-RMC/FRGS 5/3 (082/2024)",
@@ -36395,7 +36457,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 3,
     "grants_natl_completed": 10,
-    "grants_natl_active": 3,
+    "grants_natl_active": 4,
     "pubs_indexed": 33,
     "pubs_other": 19,
     "phd_graduated": 2,
@@ -36560,6 +36622,18 @@
         "cost": "127800.00",
         "status": "Completed (Conditional)",
         "level": "Self-Funded"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (042/2026)",
+        "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "108300.00",
+        "status": "Active",
+        "level": "National"
       },
       {
         "file_no": "100-TNCPI/PRI 16/6/2 (098/2024)",
@@ -37979,7 +38053,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 0,
-    "grants_natl_active": 0,
+    "grants_natl_active": 1,
     "pubs_indexed": 1,
     "pubs_other": 1,
     "phd_graduated": 0,
@@ -37988,7 +38062,20 @@
     "master_ongoing": 0,
     "consultancy_appointed": 3,
     "consultancy_completed": 0,
-    "grants": [],
+    "grants": [
+      {
+        "file_no": "UiTM.800-3/2 GOV (059/2026)",
+        "title": "ENHANCING CHILLER PERFORMANCE USING GRAPHENE OXIDE (GO) NANOFLUID",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "360000.00",
+        "status": "Active",
+        "level": "National"
+      }
+    ],
     "publications": [
       {
         "pub_id": 1513789,
@@ -45523,6 +45610,1899 @@
     }
   },
   {
+    "slug": "azmipatar",
+    "name": "MOHD NOR AZMI BIN AB PATAR",
+    "email": "azmipatar@uitm.edu.my",
+    "position": "PENSYARAH KANAN",
+    "department": "FAKULTI KEJURUTERAAN MEKANIKAL",
+    "service_date": "01-December-2009",
+    "h_scopus": 9,
+    "h_wos": 5,
+    "h_gs": 11,
+    "scopus_id": null,
+    "scholar_id": "https://scholar.google.com.my/citations?hl=en&user=Jn8yXA0AAAAJ&view_op=list_works&sortby=pubdate",
+    "orcid": null,
+    "photo_url": "https://expert.uitm.edu.my/assets/images/profile_default.png",
+    "grants_intl_completed": 0,
+    "grants_intl_active": 1,
+    "grants_natl_completed": 19,
+    "grants_natl_active": 4,
+    "pubs_indexed": 35,
+    "pubs_other": 32,
+    "phd_graduated": 4,
+    "phd_ongoing": 1,
+    "master_graduated": 7,
+    "master_ongoing": 1,
+    "consultancy_appointed": 1,
+    "consultancy_completed": 2,
+    "grants": [
+      {
+        "file_no": "100-TNCPI/INT 16/6/2 (057/2023)",
+        "title": "AUTONOMOUS MOBILE ROBOT NAVIGATION",
+        "year_start": 2023,
+        "year_end": 2024,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "19000.00",
+        "status": "Active",
+        "level": "International"
+      },
+      {
+        "file_no": "600-UiTMSEL (PI. 5/4) (080/2022)",
+        "title": "A Randomized Controlled Clinical Trial Evaluating The Efficacy Of A Novel Patients' Educational Kit On Post-dental Extraction Care",
+        "year_start": 2022,
+        "year_end": 2024,
+        "grant_name": "DANA DUCS",
+        "grant_code": "DANA DUCS",
+        "role": "Project Member",
+        "cost": "30000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-UiTMSEL (PI. 5/4) (080/2022)",
+        "title": "A Randomized Controlled Clinical Trial Evaluating The Efficacy Of A Novel Patients' Educational Kit On Post-dental Extraction Care",
+        "year_start": 2022,
+        "year_end": 2024,
+        "grant_name": "DANA DUCS",
+        "grant_code": "DANA DUCS",
+        "role": "Project Member",
+        "cost": "30000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "100-TNCPI/GOV 16/6/2 (059/2020)",
+        "title": "BIO-INSPIRED FOR AUTOMATIC BEHAVIORAL CHARACTERIZATION OF SPINAL INJURED RATS",
+        "year_start": 2020,
+        "year_end": 2022,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Principal Investigator",
+        "cost": "5000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMC/GPK 5/3 (113/2020)",
+        "title": "DESIGN OPTIMIZATION OF CUSTOMIZED 3D PRINTED SOCKET FOR TRANSTIBIAL\r\nPROSTHETIC LEG",
+        "year_start": 2020,
+        "year_end": 2023,
+        "grant_name": "SPECIAL RESEARCH GRANT",
+        "grant_code": "GPK",
+        "role": "Project Member",
+        "cost": "20000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-IRMI/FRGS 5/3 (018/2019)",
+        "title": "MATHEMATICAL ALGORITHM FOR AUTOMATIC LIFE STAGE CHARACTERIZATION AND VIABILITY QUANTIFICATION OF PATHOGENIC FREE-LIVING AMOEBA (FLA)",
+        "year_start": 2019,
+        "year_end": 2021,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "87500.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-IRMI/FRGS 5/3 (218/2019)",
+        "title": "HYPER-VISCOELASTIC MODELLING OF PALATE AND SYNTHETIC PALATE (HYDROGEL-SILICONE BIOCOMPOSITE) UNDER BIAXIAL TENSION.",
+        "year_start": 2019,
+        "year_end": 2022,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "97200.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-IRMI/DANA 5/3/SINERGI (004/2019)",
+        "title": "PROTOTYPE DEVELOPMENT OF WIRELESS TRANSMISSION SYSTEM FOR SURFACE ELECTROMYOGRAPHY (SEMG)",
+        "year_start": 2019,
+        "year_end": 2020,
+        "grant_name": "SYNERGISED INDUSTRY-EXPERIMENTER RESEARCH GRANT INITIATIVE (SINERGI)",
+        "grant_code": "SINERGI",
+        "role": "Project Member",
+        "cost": "35000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-IRMI/PERDANA 5/3 BESTARI (051/2018)",
+        "title": "DEVELOPMENT OF KANBAN SYSTEM FOR CHEMICAL INVENTORY MANAGEMENT",
+        "year_start": 2018,
+        "year_end": 2020,
+        "grant_name": "BESTARI",
+        "grant_code": "BESTARI",
+        "role": "Project Member",
+        "cost": "35000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-IRMI/PERDANA 5/3/MITRA (003/2018)-2",
+        "title": "DESIGN AND SIMULATION OF A PLASTIC INJECTION MOLD FOR TOY PRODUCTS BASED ON WPC COMPOUND USING HYBRID NATURAL FIBERS (NF) IN THE PRESENCE OF NANOSILICA AS FILLER",
+        "year_start": 2018,
+        "year_end": 2020,
+        "grant_name": "MITRA",
+        "grant_code": "MITRA",
+        "role": "Project Member",
+        "cost": "40000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-IRMI/FRGS 5/3 (102/2017)",
+        "title": "DYNAMIC STRESS PREDICTION MODEL OF SKIN (BOVINE) AND SYNTHETIC SKIN (SILICONE) UNDER LOW IMPACT LOADING",
+        "year_start": 2017,
+        "year_end": 2020,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "106000.00",
+        "status": "Completed (Conditional)",
+        "level": "National"
+      },
+      {
+        "file_no": "100-RMI/SF 16/6/2 (7/2012)",
+        "title": "Algorithm To Control Ankle Motion Amongst Hemiplegic Patients For Terapeutic Application",
+        "year_start": 2012,
+        "year_end": 2014,
+        "grant_name": "eScienceFund",
+        "grant_code": "eScienceFund",
+        "role": "Principal Investigator",
+        "cost": "170400.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/DANA 5/3/RIF (398/2012)",
+        "title": "3D Pelvic And Spine Kinematic Model In Normal And Spastic Diplegia Cerebral Palsy Children From Sitting To Standing Activity",
+        "year_start": 2012,
+        "year_end": 2014,
+        "grant_name": "RESEARCH INTENSIVE FACULTY GRANT",
+        "grant_code": "RIF",
+        "role": "Project Member",
+        "cost": "7593.50",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-RMI/FRGS 5/3 (25/2012)",
+        "title": "BOVINE SKIN BIO-MECHANICAL CHARACTERISATION",
+        "year_start": 2012,
+        "year_end": 2015,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "52000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/ERGS 5/3 (16/2012)",
+        "title": "SUCTION-STRETCH THEORY IN SYNTESISING COMPOSITE MEMBRANE HYPERELASTICITY",
+        "year_start": 2012,
+        "year_end": 2015,
+        "grant_name": "EXPLORATORY RESEARCH GRANT SCHEME",
+        "grant_code": "ERGS",
+        "role": "Project Member",
+        "cost": "80000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/RAGS 5/3 (40/2012)",
+        "title": "HIGH RESOLUTION OPTICAL WAVEGUIDE TACTILE SENSING PRINCIPLE",
+        "year_start": 2012,
+        "year_end": 2014,
+        "grant_name": "RESEARCH ACCULTURATION GRANT SCHEME",
+        "grant_code": "RAGS",
+        "role": "Project Member",
+        "cost": "80000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/ST/DANA 5/3/Dst (180/2011)",
+        "title": "Modeling And Performance Characterization Of A New Dynamic Ankle Foot Orthosis",
+        "year_start": 2011,
+        "year_end": 2013,
+        "grant_name": "EXCELLENCE FUND",
+        "grant_code": "DKCM",
+        "role": "Principal Investigator",
+        "cost": "5000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-RMI/ST/DANA 5/3/Dst (156/2011)",
+        "title": "An Active Force Control (AFC) Based Strategy In High Precision Motion System",
+        "year_start": 2011,
+        "year_end": 2013,
+        "grant_name": "EXCELLENCE FUND",
+        "grant_code": "DKCM",
+        "role": "Project Member",
+        "cost": "8000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-RMI/ST/FRGS 5/3/Fst (39/2011)",
+        "title": "A New Robust Active Force Algorithm In High Precision Motion Control",
+        "year_start": 2011,
+        "year_end": 2013,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "40000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/ST/FRGS 5/3/Fst (166/2010)",
+        "title": "Modeling And Performance Characterization Of A New Dynamic Ankle Foot Orthosis",
+        "year_start": 2010,
+        "year_end": 2013,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Principal Investigator",
+        "cost": "46440.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMC/FRGS 5/3 (002/2023)",
+        "title": "FAILURE BEHAVIOUR OF THICK COMPOSITE LAMINATES UNDER VIBRATION LOAD WITH FREQUENCY-DEPENDENCE AND STRAIN-DEPENDENCE BASED ON HIGH ORDER FLEXURE-SHEAR-WARP THEORY",
+        "year_start": 2023,
+        "year_end": 2026,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Principal Investigator",
+        "cost": "84476.00",
+        "status": "Active",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMC 5/3/GPM (022/2023)",
+        "title": "Mobile Robot Navigation Using Deep Reinforcement Learning and Motion Planning in Palm oil Estate Environment",
+        "year_start": 2023,
+        "year_end": 2025,
+        "grant_name": "MYRA RESEARCH GRANT",
+        "grant_code": "GPM",
+        "role": "Project Member",
+        "cost": "20000.00",
+        "status": "Active",
+        "level": "University"
+      },
+      {
+        "file_no": "100-RMC 5/3/SRP (006/2020)",
+        "title": "DESIGN INTEGRATION OF UITM'S WIRELESS ELECTROMYOGRAPHY TRANSMITTER (WEMGT) SYSTEM PROTOTYPE",
+        "year_start": 2020,
+        "year_end": 2025,
+        "grant_name": "STRATEGIC RESEARCH PARTNERSHIP",
+        "grant_code": "SRP",
+        "role": "Project Member",
+        "cost": "10000.00",
+        "status": "Active",
+        "level": "University"
+      },
+      {
+        "file_no": "100-RMC 5/3/SRP PRI (033/2020)",
+        "title": "PERFORMANCE ANALYSIS OF UITM WIRELESS ELECTROMYOGRAPHY TRANSMITTER (WEMGT) SYSTEM PROTOTYPE",
+        "year_start": 2020,
+        "year_end": 2025,
+        "grant_name": "STRATEGIC RESEARCH PARTNERSHIP",
+        "grant_code": "SRP",
+        "role": "Project Member",
+        "cost": "10000.00",
+        "status": "Active",
+        "level": "Private"
+      }
+    ],
+    "publications": [
+      {
+        "pub_id": 1542694,
+        "ref": "PB/2026/009909",
+        "title": "Integrated Finite Element Analysis-Artificial Neural  Network Predictive Models for Hybrid Composites Failure  under Biaxial Tension: Effects of Data Sizes",
+        "date": "2026-08-10",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001855376500002"
+      },
+      {
+        "pub_id": 1529217,
+        "ref": "PB/2025/020637",
+        "title": "A Systematic Literature Review (SLR) on Degradation Mechanism in  Mechanical Components of CCS Facilities in Malaysian marine environment",
+        "date": "2025-11-18",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001628128400027"
+      },
+      {
+        "pub_id": 1529208,
+        "ref": "PB/2025/020628",
+        "title": "Optimisation and Predictive Modelling of Natural Frequencies on Carbon/Glass Hybrid Composite Laminates",
+        "date": "2025-10-08",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001612550300009"
+      },
+      {
+        "pub_id": 1529466,
+        "ref": "PB/2025/020886",
+        "title": "Oil Palm Tree Detection using YOLOv8 Image Segmentation for Autonomous Robot",
+        "date": "2025-09-16",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105019056627?origin=resultslist"
+      },
+      {
+        "pub_id": 1529724,
+        "ref": "PB/2025/021144",
+        "title": "Optimized Global Path Planning with SLAM for Efficient Warehouse Autonomous Mobile Robot",
+        "date": "2025-09-16",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105019056346?origin=resultslist"
+      },
+      {
+        "pub_id": 1518233,
+        "ref": "PB/2025/009699",
+        "title": "RATS: An Alternative Solution for Tracking Open Field Locomotion of Rats with Spinal Cord Injury",
+        "date": "2025-08-26",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001558902300006"
+      },
+      {
+        "pub_id": 1515134,
+        "ref": "PB/2025/006606",
+        "title": "The Effects of Fibre Angle Orientation  to the Failure Behaviour and Natural  Frequencies of Graphite/Epoxy  Laminates Under Uniaxial Tension",
+        "date": "2025-05-27",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/pages/publications/105007224108"
+      },
+      {
+        "pub_id": 1512979,
+        "ref": "PB/2025/004455",
+        "title": "A Novel Walkway System for Measuring the Spatial Gait Parameters of Rats with Spinal Cord Injury",
+        "date": "2025-04-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001493723100008"
+      },
+      {
+        "pub_id": 1515135,
+        "ref": "PB/2025/006607",
+        "title": "The Effects of Fibre Angle Orientation on the Failure Behaviour and Natural Frequencies of Kevlar Epoxy and Glass Epoxy Composite Laminates Under Uniaxial Tension",
+        "date": "2025-04-02",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/pages/publications/105002714524"
+      },
+      {
+        "pub_id": 1512336,
+        "ref": "PB/2025/003812",
+        "title": "Evaluating the Relationship between Locomotion Speed and Gait Patterns in SCI-Injured Rats",
+        "date": "2025-02-14",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85219572487&origin=resultslist&sort=plf-f&src=s&sot=b&sdt=b&s=TITLE-ABS-KEY%28Evaluating+the+Relationship+Between+Locomotion+Speed+and+Gait+Patterns+in+SCI-Injured+Rats%29"
+      },
+      {
+        "pub_id": 1515128,
+        "ref": "PB/2025/006600",
+        "title": "Natural Frequencies Prediction of Hybrid  Composite Laminate based on Finite Element  Simulation and Artificial Neural Network",
+        "date": "2025-02-14",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/pages/publications/85219506859"
+      },
+      {
+        "pub_id": 1515131,
+        "ref": "PB/2025/006603",
+        "title": "Failure Analysis and Prediction of Hybrid  Composite Laminate under Biaxial Tension using  Artificial Neural Network",
+        "date": "2025-02-14",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/pages/publications/85219586558"
+      },
+      {
+        "pub_id": 1510761,
+        "ref": "PB/2025/002237",
+        "title": "Enhanced Path Planning for  Industrial Robot: Integrating  Modified Artificial Potential Field  and A* Algorithm",
+        "date": "2024-11-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85215691232&origin=recordpage"
+      },
+      {
+        "pub_id": 1499232,
+        "ref": "PB/2024/013032",
+        "title": "Gamification and its Impact on Learning Fundamental Physics: A Meta-Analysis",
+        "date": "2024-09-20",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://online.library.uitm.edu.my/era/default?keyword=2226-6348&filterby=rbIssn&year=0"
+      },
+      {
+        "pub_id": 1489563,
+        "ref": "PB/2024/003390",
+        "title": "Quantifying and predicting the tensile properties of silicone reinforced with Moringa oleifera bark fibers",
+        "date": "2024-04-17",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001242740300027"
+      },
+      {
+        "pub_id": 1471563,
+        "ref": "PB/2023/006406",
+        "title": "Natural Frequencies Optimisation of Hybrid Composite Laminates using Response Surface Method",
+        "date": "2023-07-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85168141171&origin=resultslist&sort=plf-f&src=s&st1=Mahmud&st2=J&nlo=1&nlr=20&nls=count-f&sid=c4c19fc5df7012a5d16dd003e84b775d&sot=anl&sdt=aut&sl=39&s=AU-ID%28%22Mahmud%2c+Jamaluddin%22+57200674664%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1469658,
+        "ref": "PB/2023/004512",
+        "title": "An Improved Mask R-CNN Algorithm for High Object Detection Speed and Accuracy",
+        "date": "2023-05-01",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/results/results.uri?sort=plf-f&src=s&st1=An+Improved+Mask+R-CNN+Algorithm+for+High+Object+Detection+Speed+and+Accuracy&sid=eaf56597b635505342a15c3b1b99616d&sot=b&sdt=b&sl=92&s=TITLE-ABS-KEY%28An+Improved+Mask+R-CNN+Algorithm+for+High+Object+Detection+Speed+and+Accuracy%29&origin=searchbasic&editSaveSearch=&yearFrom=Before+1960&yearTo=Present&sessionSearchId=eaf56597b635505342a15c3b1b99616d&limit=10"
+      },
+      {
+        "pub_id": 1464348,
+        "ref": "PB/2022/154874",
+        "title": "A feasibility study on measuring angular velocity using a novel essential tremor suppression device",
+        "date": "2022-11-30",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85144041938&origin=resultslist&sort=plf-f&src=s&st1=Mahmud&st2=j&nlo=1&nlr=20&nls=count-f&sid=11ea8ec38c246f44951a347bf3472904&sot=anl&sdt=aut&sl=39&s=AU-ID%28%22Mahmud%2c+Jamaluddin%22+57200674664%29&relpos=6&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1457981,
+        "ref": "PB/2022/148574",
+        "title": "A Prediction Model for Natural Frequencies on Kevlar/Glass Hybrid Laminated Composite using Artificial Neural Networks (ANN)",
+        "date": "2022-08-25",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85142303568&origin=resultslist&sort=plf-f&src=s&st1=Mahmud&st2=J&nlo=1&nlr=20&nls=count-f&sid=930f5e7c033042d897f35f9834b56bdd&sot=anl&sdt=aut&sl=39&s=AU-ID%28%22Mahmud%2c+Jamaluddin%22+57200674664%29&relpos=4&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1471585,
+        "ref": "PB/2023/006428",
+        "title": "Walking Gait Analysis: Kinovea versus Motion  Capture System",
+        "date": "2022-08-09",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85137139244&origin=resultslist&sort=plf-f&src=s&st1=Mahmud&st2=J&nlo=1&nlr=20&nls=count-f&sid=a1e9304674fbd182f43781203a7d798c&sot=anl&sdt=aut&sl=39&s=AU-ID%28%22Mahmud%2c+Jamaluddin%22+57200674664%29&relpos=21&citeCnt=1&searchTerm="
+      },
+      {
+        "pub_id": 1145890,
+        "ref": "PB/2020/108111",
+        "title": "AZ Humanoid Robot Head with Object and Color Tracking Capabilities",
+        "date": "2020-06-01",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85088875149&origin=resultslist&sort=plf-f&src=s&st1=%27AZ%27+Humanoid+Robot+Head+with+Object+and+Color+Tracking+Capabilities&st2=&sid=0923f0aa1ca32b54e78b606f4ee2b566&sot=b&sdt=b&sl=83&s=TITLE-ABS-KEY%28%27AZ%27+Humanoid+Robot+Head+with+Object+and+Color+Tracking+Capabilities%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1145889,
+        "ref": "PB/2020/108110",
+        "title": "Finite Element Analysis of a Transtibial prosthetic during Gait Cycle",
+        "date": "2020-05-01",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85084386062&origin=resultslist&sort=plf-f&src=s&st1=Finite+Element+Analysis+of+a+Transtibial+prosthetic+during+Gait+Cycle&st2=&sid=d5902d588cd9ae3bb10c114651372df8&sot=b&sdt=b&sl=84&s=TITLE-ABS-KEY%28Finite+Element+Analysis+of+a+Transtibial+prosthetic+during+Gait+Cycle%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1129354,
+        "ref": "PB/2018/091575",
+        "title": "Development of a quantitative assessment system for upper limb motor disorder in occupational therapy",
+        "date": "2018-11-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85056722575&origin=resultslist&sort=plf-f&src=s&st1=Mahmud&st2=J&nlo=1&nlr=20&nls=count-f&sid=e60b4c0620bc1c7b5db8c9bcbe9254d9&sot=anl&sdt=cl&cluster=scopubyr%2c%222018%22%2ct&sl=39&s=AU-ID%28%22Mahmud%2c+Jamaluddin%22+57200674664%29&relpos=15&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1124535,
+        "ref": "PB/2018/086756",
+        "title": "Evaluation of four-wheel vehicle driven by lower limb with electric pedalling assistance for elderly people",
+        "date": "2018-04-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85052552532&origin=resultslist&sort=plf-f&src=s&st1=Evaluation+of+four-wheel+vehicle+driven+by+lower+limb+with+electric+pedalling+assistance+for+elderly+people&st2=&sid=bad877b5ae1eda0f0e45ffb8f9a2f8a8&sot=b&sdt=b&sl=122&s=TITLE-ABS-KEY%28Evaluation+of+four-wheel+vehicle+driven+by+lower+limb+with+electric+pedalling+assistance+for+elderly+people%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1123691,
+        "ref": "PB/2018/085912",
+        "title": "Biomechanical Analysis using Kinovea for Sports Application",
+        "date": "2018-03-31",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85046273513&origin=resultslist&sort=plf-f&src=s&st1=Biomechanical+analysis+using+Kinovea+for+sports+application&st2=&sid=f883d2748c018a024fbdbaf29d2bec50&sot=b&sdt=b&sl=74&s=TITLE-ABS-KEY%28Biomechanical+analysis+using+Kinovea+for+sports+application%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1124537,
+        "ref": "PB/2018/086758",
+        "title": "Development of a quantitative evaluation method in occupational therapy exercise for upper limb motor function rehabilitation",
+        "date": "2018-01-31",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85052551751&origin=resultslist&sort=plf-f&src=s&st1=Development+of+a+quantitative+evaluation+method+in+occupational+therapy+exercise+for+upper+limb+motor+function+rehabilitation&nlo=&nlr=&nls=&sid=878c9924995addd1bb8420c4c7904a60&sot=b&sdt=cl&cluster=scopubyr%2c%222018%22%2ct&sl=130&s=ALL%28Development+of+a+quantitative+evaluation+method+in+occupational+therapy+exercise+for+upper+limb+motor+function+rehabilitation%29&relpos=39&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1420853,
+        "ref": "PB/2015/060135",
+        "title": "MODEL-BASED SYSTEMS ENGINEERING OF A HAND REHABILITATION DEVICE",
+        "date": "2015-09-01",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "http://www.scopus.com/authid/detail.url?authorId=35203750000"
+      },
+      {
+        "pub_id": 1412316,
+        "ref": "PB/2014/051598",
+        "title": "Hand Rehabilitation Device System (HRDS) for Therapeutic Applications",
+        "date": "2014-08-12",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "10.1109/BIOROB.2014.6913806"
+      },
+      {
+        "pub_id": 1412351,
+        "ref": "PB/2014/051633",
+        "title": "System Integration and Control of Dynamic Ankle Foot Orthosis for Lower Limb Rehabilitation",
+        "date": "2014-05-27",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "10.1109/ISTMET.2014.6936482"
+      },
+      {
+        "pub_id": 1412363,
+        "ref": "PB/2014/051645",
+        "title": "Force Assisted Hand and Finger Device for Rehabilitation",
+        "date": "2014-05-27",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "10.1109/ISTMET.2014.6936493"
+      },
+      {
+        "pub_id": 1412313,
+        "ref": "PB/2014/051595",
+        "title": "Testing Standards Assessment for Silicone Rubber",
+        "date": "2014-05-27",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "10.1109/ISTMET.2014.6936529"
+      },
+      {
+        "pub_id": 1410035,
+        "ref": "PB/2014/049317",
+        "title": "A Parametric Investigation on the Neo-Hookean Material Constant",
+        "date": "2014-04-09",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "doi:10.4028/www.scientific.net/AMR.915-916.853"
+      },
+      {
+        "pub_id": 1407885,
+        "ref": "PB/2013/047167",
+        "title": "The Development of Finger Rehabilitation Device for Stroke Patients",
+        "date": "2013-09-03",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "doi:10.4028/www.scientific.net/AMM.393.604"
+      },
+      {
+        "pub_id": 1394375,
+        "ref": "PB/2011/033657",
+        "title": "Dynamics Characterization of a High Precision MM3A Micro-manipulator System",
+        "date": "2011-12-05",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-84858981999&origin=resultslist&sort=plf-f&src=s&sid=96050d4b8b43001ad28c30d632a4e066&sot=autdocs&sdt=autdocs&sl=18&s=AU-ID%2855433636000%29&relpos=20&citeCnt=2&searchTerm="
+      },
+      {
+        "pub_id": 1333097,
+        "ref": "PB/2010/025642",
+        "title": "Active Tendon Vibration Control of Cantilevered Beam Using\nShape Memory Alloy (SMA) Actuators",
+        "date": "2010-11-26",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scientific.net/AMM.110-116.740.pdf"
+      },
+      {
+        "pub_id": 1497776,
+        "ref": "PB/2024/011581",
+        "title": "PREDICTION OF NATURAL FREQUENCIES ON HYBRID  COMPOSITE LAMINATES USING VARIOUS APPROACHES",
+        "date": "2024-03-10",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": null
+      },
+      {
+        "pub_id": 1486955,
+        "ref": "PB/2024/000789",
+        "title": "Development of a Smart System for Early Detection of Forest Fires based on Unmanned Aerial Vehicles",
+        "date": "2022-12-31",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": null
+      },
+      {
+        "pub_id": 1471565,
+        "ref": "PB/2023/006408",
+        "title": "Dynamic Wet Scrubber System for Residential  Waste Incinerator",
+        "date": "2022-11-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": "https://www.tuengr.com/A13/13A13/13A13Q.html"
+      },
+      {
+        "pub_id": 1463860,
+        "ref": "PB/2022/154388",
+        "title": "Smart Gnathometer for Bite Force Measurement",
+        "date": "2022-09-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": "https://jmeditec.utm.my/index.php/jmeditec/article/view/12"
+      },
+      {
+        "pub_id": 1471566,
+        "ref": "PB/2023/006409",
+        "title": "Marker-less monitoring system for trail analysis of rat emulator using video images",
+        "date": "2022-08-01",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": null
+      },
+      {
+        "pub_id": 1170044,
+        "ref": "PB/2020/132265",
+        "title": "PERLANTIKAN SEBAGAI PEMBANGUN BAHAN KURSUS MASSIVE OPEN ONLINE COURSE (MOOC)- eCONTENT MEM772",
+        "date": "2020-10-31",
+        "type": "MODULE/MANUAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1145895,
+        "ref": "PB/2020/108116",
+        "title": "Reliability of Kinovea Software for Ergonomic Analysis Calibrated Using Cost-Effective Equipment",
+        "date": "2020-06-19",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1147345,
+        "ref": "PB/2019/109566",
+        "title": "Cost-Effective Vision based Obstacle Avoidance System integrated Multi Array Ultrasonic sensor for Smart Wheelchair",
+        "date": "2019-11-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1147260,
+        "ref": "PB/2019/109481",
+        "title": "Stress Analysis of a Patient-specific Socket Design during Gait Cycle",
+        "date": "2019-11-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1139532,
+        "ref": "PB/2019/101753",
+        "title": "A State of the Art Wireless Bite Force Recorder using 3D Printing",
+        "date": "2019-06-25",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1130899,
+        "ref": "PB/2018/093120",
+        "title": "Arenga Pinnata - Silicone Biocomposite: Quantifying Its Tensile Properties Using Neo-Hookean Model",
+        "date": "2018-12-05",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1439794,
+        "ref": "PB/2017/079076",
+        "title": "Walking Gait Analysis Using Kinovea and Motion Capture System: A Comparison",
+        "date": "2017-12-06",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1440292,
+        "ref": "PB/2017/079574",
+        "title": "FINGER CONTRACTURE PREVENTION SYSTEM FOR EARLY POST STROKE REHABILITATION",
+        "date": "2017-09-25",
+        "type": "EXHIBITION",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1440292,
+        "ref": "PB/2017/079574",
+        "title": "FINGER CONTRACTURE PREVENTION SYSTEM FOR EARLY POST STROKE REHABILITATION",
+        "date": "2017-09-25",
+        "type": "EXHIBITION",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1440281,
+        "ref": "PB/2017/079563",
+        "title": "APSil - Arenga Pinnata Silicone Biocomposite",
+        "date": "2017-09-25",
+        "type": "EXHIBITION",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1436698,
+        "ref": "PB/2017/075980",
+        "title": "Evaluation of four-wheel vehicle driven by lower limb with electric pedalling assistance for elderly people",
+        "date": "2017-08-16",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1436689,
+        "ref": "PB/2017/075971",
+        "title": "Development of a quantitative evaluation method in occupational therapy exercise for upper limb motor function rehabilitation",
+        "date": "2017-08-16",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1440512,
+        "ref": "PB/2017/079794",
+        "title": "FINGER CONTRACTURE PREVENTION SYSTEM DEVICE FOR EARLY POSTSTROKE REHABILITATION",
+        "date": "2017-08-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1420641,
+        "ref": "PB/2015/059923",
+        "title": "Model-Based Systems Engineering Of a Hand Rehabilitation Device",
+        "date": "2015-05-31",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1419675,
+        "ref": "PB/2015/058957",
+        "title": "Lecture Notes in Electrical Engineering",
+        "date": "2015-01-01",
+        "type": "CHAPTER IN RESEARCH BOOK",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1399034,
+        "ref": "PB/2012/038316",
+        "title": "A Study on the Effect of Intelligent Speed Adaptation to Bus Drivers",
+        "date": "2012-11-29",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1397945,
+        "ref": "PB/2012/037227",
+        "title": "Development of Dynamic Ankle Foot Orthosis for Therapeutic Application",
+        "date": "2012-08-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1396983,
+        "ref": "PB/2012/036265",
+        "title": "Computational Design and Analysis of a New Hybrid Actuating System for Ankle Foot Orthosis(AFO)",
+        "date": "2012-06-27",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1397040,
+        "ref": "PB/2012/036322",
+        "title": "Determining Hyperelastic Parameters of Human Skin Using 2D Finite Element Modelling and Simulation",
+        "date": "2012-06-24",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1396045,
+        "ref": "PB/2012/035327",
+        "title": "A Robust Active Force Control Algorithm in High Precision Motion Application",
+        "date": "2012-06-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1396046,
+        "ref": "PB/2012/035328",
+        "title": "Vibration-Based Damage Detection on a Uniform Mild Steel Shaft Using Modal Response",
+        "date": "2012-06-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1394376,
+        "ref": "PB/2011/033658",
+        "title": "Simulation and Performance Evaluation of a New \nType of Powered Dynamic Ankle Foot Orthosis",
+        "date": "2011-12-05",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1393613,
+        "ref": "PB/2011/032895",
+        "title": "Efficacy and Safety Testing of a New Biologically Based Design Ankle Foot Orthosis in Healthy Volunteer",
+        "date": "2011-10-04",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1393277,
+        "ref": "PB/2011/032559",
+        "title": "A Novel Algorithm to Control Ankle Motion Amongst Hemiplegic Patients for Walking Therapy",
+        "date": "2011-06-27",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1333062,
+        "ref": "PB/2010/025607",
+        "title": "Development of An Ankle Foot Orthosis Using Active Control System",
+        "date": "2010-12-02",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1333063,
+        "ref": "PB/2010/025608",
+        "title": "Modelling and Simulation of A Microrobotic System with Intelligent Active Force Control",
+        "date": "2010-12-02",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1333056,
+        "ref": "PB/2009/025601",
+        "title": "Research on Ankle Foot Orthosis",
+        "date": "2009-02-28",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      }
+    ],
+    "supervision": {
+      "phd_graduated": [
+        {
+          "matric": "2021631904",
+          "name": "LIU QINGCHUAN",
+          "programme": "DOCTOR OF PHILOSOPHY (ELECTRICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "INDUSTRIAL ROBOT GRASPING DETECTION BASED ON IMPROVED MASKEDFUSION SIX DIMENTIONAL POSE ESTIMATION ALGORITHM",
+          "intake": "SESI 1 2021/2022",
+          "intake_sem": "20214",
+          "role": "MAIN",
+          "main_supervisor": "MUHAMMAD AZMI BIN AYUB",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2024/2025"
+        },
+        {
+          "matric": "2022294456",
+          "name": "JIA CHAOYU",
+          "programme": "DOCTOR OF PHILOSOPHY (ELECTRICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "RECONFIGURABLE ROBOT AND DEEP LEARNING-BASED SYSTEM FOR SEWER PIPELINE INSPECTION",
+          "intake": "SESI 1 2022/2023",
+          "intake_sem": "20224",
+          "role": "MAIN",
+          "main_supervisor": "WAN NURSHAZWANI BINTI WAN ZAKARIA",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2025/2026"
+        },
+        {
+          "matric": "2021862424",
+          "name": "FAN RUI",
+          "programme": "DOCTOR OF PHILOSOPHY (ELECTRICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "AN ENHANCED MOTION PLANNING METHOD FOR INDUSTRIAL ROBOTS BASED ON THE DIGITAL TWIN CONCEPT",
+          "intake": "SESI 1 2021/2022",
+          "intake_sem": "20214",
+          "role": "MAIN",
+          "main_supervisor": "MUHAMMAD AZMI BIN AYUB",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2025/2026"
+        },
+        {
+          "matric": "2020931967",
+          "name": "MOHD ARIF BIN MAT NORMAN",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "DEVELOPMENT OF A NOVEL NATURAL FREQUENCIES PREDICTION TOOL FOR LAMINATED COMPOSITE PLATES USING INTEGRATED ARTIFICIAL NEURAL NETWORK (ANN) - SIMULINK MATLAB",
+          "intake": "SESI 2 2019/2020",
+          "intake_sem": "20202",
+          "role": "MAIN",
+          "main_supervisor": "PROF. IR. DR JAMALUDDIN BIN MAHMUD",
+          "status": "APC",
+          "graduated_sem": "Sesi 1 2023/2024"
+        }
+      ],
+      "phd_ongoing": [
+        {
+          "matric": "2021832212",
+          "name": "YA'AKOB BIN YUSOF",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "BIOMECHANICAL ELUCIDATION OF SPINAL INJURED RATS KINEMATICS BEHAVIOR USING DEEP NEURAL NETWORKS",
+          "intake": "SESI 1 2021/2022",
+          "intake_sem": "20214",
+          "role": "MAIN",
+          "main_supervisor": "MOHD NOR AZMI BIN AB PATAR",
+          "status": "SM",
+          "graduated_sem": null
+        }
+      ],
+      "master_graduated": [
+        {
+          "matric": "2024495348",
+          "name": "AMIR ASYRAFF BIN AHMAD AFENDI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "PREDICTIVE MODELLING OF THE HYBRID COMPOSITES FAILURE UNDER BIAXIAL TENSION USING INTEGRATED FINITE ELEMENT ANALYSIS WITH VARIOUS STATISTICAL DESIGN MODELS",
+          "intake": "SESSION 1 2024/2025",
+          "intake_sem": "20244",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2025/2026"
+        },
+        {
+          "matric": "2024631962",
+          "name": "ABDUL 'AZIM BIN AHMAD TAREDI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "PREDICTIVE MODELLING OF THE NATURAL FREQUENCIES OF HYBRID COMPOSITES USING NOVEL COMBINED STATISTICAL DESIGN MODELS-REGRESSION FUNCTIONS AND ARTIFICIAL NEURAL NETWORK",
+          "intake": "SESSION 1 2024/2025",
+          "intake_sem": "20244",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "APC",
+          "graduated_sem": "Sesi 1 2025/2026"
+        },
+        {
+          "matric": "2017655626",
+          "name": "NUR AAINAA BINTI ZAINAL",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "MICRO-DEFECTS DETECTION ON METAL SCREW SURFACES BASED ON ALGORITHM OF FASTER- REGION CONVOLUTIONAL NEURAL NETWORK OVER INTERNET OF THINGS",
+          "intake": "SESI 1 2017/2018",
+          "intake_sem": "20174",
+          "role": "MAIN",
+          "main_supervisor": "PROF. IR. DR MUHAMMAD AZMI BIN AYUB",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2021/2022"
+        },
+        {
+          "matric": "2019965435",
+          "name": "NURUL AFIQAH BINTI MOHD FAUZI",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "A FEASIBILITY STUDY ON A LOW-COST SOLUTION OF ESSENTIAL TREMOR SUPPRESSION MECHANISM",
+          "intake": "SESI 2 2018/2019",
+          "intake_sem": "20192",
+          "role": "MAIN",
+          "main_supervisor": "DR. MOHD NOR AZMI BIN AB PATAR",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2020/2021"
+        },
+        {
+          "matric": "2017986763",
+          "name": "MUHAMMAD NAIM BIN ABDU SALAM",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "FINGER EXOSKELETON FOR EARLY ACUTE STROKE REHABILITATION: CONTROL DESIGN AND PERFORMANCE ANALYSIS",
+          "intake": "SESI 2 2017/2018",
+          "intake_sem": "20182",
+          "role": "MAIN",
+          "main_supervisor": "DR. MOHD NOR AZMI BIN AB PATAR",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2019/2020"
+        },
+        {
+          "matric": "2011870414",
+          "name": "MOHAMAD BIN MALI",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "SIMULATION AND FAILURE ANALYSIS OF FIBRE-REINFORCED COMPOSITE LAMINATES UNDER VARIOUS LOAD AND BOUNDARY CONDITIONS",
+          "intake": "Semester 1 2011/2012",
+          "intake_sem": "20114",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD (IR.) (DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2017/2018"
+        },
+        {
+          "matric": "2012893698",
+          "name": "ABDUL HAKIM BIN AB RAHIM",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "THE DEVELOPMENT OF FINGER REHABILITATION DEVICE FOR EARLY STAGE PARALYZED STROKE SURVIVOR",
+          "intake": "Semester 1 2012/2013",
+          "intake_sem": "20124",
+          "role": "MAIN",
+          "main_supervisor": "LOW CHENG YEE (DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2015/2016"
+        }
+      ],
+      "master_ongoing": [
+        {
+          "matric": "2024602368",
+          "name": "ZUNNURAIN BIN ZAINOR",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "MOTION PLANNING FOR AUTONOMOUS OUTDOOR VEHICLE",
+          "intake": "SESSION 1 2024/2025",
+          "intake_sem": "20244",
+          "role": "MAIN",
+          "main_supervisor": "WAN NURSHAZWANI BINTI WAN ZAKARIA",
+          "status": "SM",
+          "graduated_sem": null
+        }
+      ]
+    },
+    "consultancy": {
+      "appointed": [
+        {
+          "file_no": "20251222002",
+          "title": "TREE CIRCLING MOTION AND TREE-TO-TREE PATH PLANNING EXTERNAL INBOX",
+          "client": "SD GUTHRIE RESEARCH SDN BHD",
+          "type": "CONTRACT RESEARCH",
+          "role": "MEMBER",
+          "cost_rm": 199767.28,
+          "year_start": 2025,
+          "year_end": 2027,
+          "status": "APPOINTED"
+        }
+      ],
+      "completed": [
+        {
+          "file_no": "20220820007",
+          "title": "TVET FELLOWSHIP PROGRAM",
+          "client": "PUSAT LATIHAN PENGAJAR DAN KEMAHIRAN LANJUTAN (CIAST)",
+          "type": "KNOWLEDGE TRANSFER PROGRAM",
+          "role": "MEMBER",
+          "cost_rm": 39000,
+          "year_start": 2022,
+          "year_end": 2022,
+          "status": "COMPLETED"
+        },
+        {
+          "file_no": "0000159906003",
+          "title": "DN 50-FE MODELLING FACILITATION AND OUTPUT ANLYSIS",
+          "client": "TEPAT TEKNIK SDN BHD",
+          "type": "PROFESSIONAL SERVICES",
+          "role": "MEMBER",
+          "cost_rm": 2200,
+          "year_start": 2013,
+          "year_end": 2013,
+          "status": "COMPLETED"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "saifulbahari",
+    "name": "MOHD SAIFUL BAHARI BIN SHAARI",
+    "email": "saifulbahari@uitm.edu.my",
+    "position": "PENSYARAH KANAN",
+    "department": "FAKULTI KEJURUTERAAN MEKANIKAL",
+    "service_date": "22-June-2011",
+    "h_scopus": 6,
+    "h_wos": 1,
+    "h_gs": 7,
+    "scopus_id": "55247749400",
+    "scholar_id": null,
+    "orcid": null,
+    "photo_url": "https://prime.uitm.edu.my/researcher_pics/xcS7nFGM.jpg",
+    "grants_intl_completed": 0,
+    "grants_intl_active": 0,
+    "grants_natl_completed": 8,
+    "grants_natl_active": 2,
+    "pubs_indexed": 12,
+    "pubs_other": 11,
+    "phd_graduated": 0,
+    "phd_ongoing": 0,
+    "master_graduated": 3,
+    "master_ongoing": 0,
+    "consultancy_appointed": 0,
+    "consultancy_completed": 5,
+    "grants": [
+      {
+        "file_no": "600-RMC/GPK 5/3 (206/2020)",
+        "title": "A KINETIC MECHANISM BASED ON LENS LAW CONCEPT OF HYBRID GENERATOR",
+        "year_start": 2020,
+        "year_end": 2023,
+        "grant_name": "SPECIAL RESEARCH GRANT",
+        "grant_code": "GPK",
+        "role": "Principal Investigator",
+        "cost": "20000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-RMC/LESTARI SDG-T 5/3 (135/2019)",
+        "title": "Magnetic Based Hybrid Electricity Generator System For Rural Application",
+        "year_start": 2019,
+        "year_end": 2022,
+        "grant_name": "LESTARI SDG TRIANGLE",
+        "grant_code": "LESTARI SDG",
+        "role": "Project Member",
+        "cost": "20000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-IRMI/PERDANA 5/3 BESTARI (099/2018)",
+        "title": "ESTABLISHMENT OF A NEW UPPER LIMB HUMANOID ROBOT SYSTEM FOR INCREASING ELDERLY PEOPLE LIFE QUALITY",
+        "year_start": 2018,
+        "year_end": 2020,
+        "grant_name": "BESTARI",
+        "grant_code": "BESTARI",
+        "role": "Project Member",
+        "cost": "25000.00",
+        "status": "Completed",
+        "level": "University"
+      },
+      {
+        "file_no": "600-RMI/FRGS 5/3 (0114/2016)",
+        "title": "AN IMPROVED VERSION OF MULTI-OBJECTIVE EVOLUTIONARY ALGORITHM CONTROL TECHNIQUE IN MINIMIZING ENERGY, POWER CONSUMPTION AND TRAJECTORY OF 6 DEGREES OF FREEDOM ROBOT MANIPULATOR",
+        "year_start": 2016,
+        "year_end": 2019,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "77200.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/REG 5/3 (7/2014)",
+        "title": "Development of Autonomous Vehicle for Handicap & Elderly People An Initial Study",
+        "year_start": 2014,
+        "year_end": 2015,
+        "grant_name": "SELF-FUNDED",
+        "grant_code": "SELF FUNDED",
+        "role": "Project Member",
+        "cost": "0.00",
+        "status": "Completed",
+        "level": "Self-Funded"
+      },
+      {
+        "file_no": "600-RMI/ERGS 5/3 (16/2013)",
+        "title": "CHARACTERIZATION OF WELDMENT FORMATION QUALITY IN FRICTION STIR PROCESS",
+        "year_start": 2013,
+        "year_end": 2015,
+        "grant_name": "EXPLORATORY RESEARCH GRANT SCHEME",
+        "grant_code": "ERGS",
+        "role": "Principal Investigator",
+        "cost": "103000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "600-RMI/DANA 5/3/RIF (749/2012)",
+        "title": "Optimized Humanoid Biped Trajectory Generation By Symplifoed Kinematics Formulations",
+        "year_start": 2012,
+        "year_end": 2014,
+        "grant_name": "RESEARCH INTENSIVE FACULTY GRANT",
+        "grant_code": "RIF",
+        "role": "Principal Investigator",
+        "cost": "9624.50",
+        "status": "Completed (Conditional)",
+        "level": "University"
+      },
+      {
+        "file_no": "600-RMI/ERGS 5/3 (23/2011)",
+        "title": "BEHAVIORAL SELF-OPTIMIZATION USING DISTRIBUTED COGNITIVE-REFLECTIVE-MOTORIC LOOPS FOR HIERARCHICAL MECHATRONIC SYSTEMS",
+        "year_start": 2011,
+        "year_end": 2013,
+        "grant_name": "EXPLORATORY RESEARCH GRANT SCHEME",
+        "grant_code": "ERGS",
+        "role": "Project Member",
+        "cost": "58000.00",
+        "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "100-TNCPI/PRI 16/6/2 (025/2022)",
+        "title": "DEVELOPMENT OF SMART ASSET MANAGEMENT SYSTEM VIA INTERNET OF THINGS (IOT)",
+        "year_start": 2022,
+        "year_end": 2024,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "15500.00",
+        "status": "Active",
+        "level": "Private"
+      },
+      {
+        "file_no": "600-RMC/MOSTI-MySI/5/3 (001/2020)",
+        "title": "Smart IoT Aquaculture Monitoring & Control System (SAMS-MK II) for Broodstock Production of Giant Freshwater Prawn (Udang Galah-Macrobrachium rosenbergii) in a Hatchery",
+        "year_start": 2020,
+        "year_end": 2021,
+        "grant_name": "MINISTRY OF SCIENCE, TECHNOLOGY & INNOVATION",
+        "grant_code": "MOSTI",
+        "role": "Project Member",
+        "cost": "149750.00",
+        "status": "Active",
+        "level": "National"
+      }
+    ],
+    "publications": [
+      {
+        "pub_id": 1520377,
+        "ref": "PB/2025/011834",
+        "title": "Real Time Computer Algorithm for Trajectory Planning of Robotic Crane",
+        "date": "2025-05-09",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105008418255?origin=resultslist"
+      },
+      {
+        "pub_id": 1466697,
+        "ref": "PB/2023/001561",
+        "title": "Computational Numerical Analysis of a Magnetic Flux Permanent Magnet with Different Shape for The Development of a Hybrid Generator",
+        "date": "2023-01-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85147001359&origin=resultslist&sort=plf-f&src=s&st1=Computational+Numerical+Analysis+of+a+Magnetic+Flux+Permanent+Magnet+with+Different+Shape+for+The+Development+of+a+Hybrid+Generator&sid=cbd622ca0b70e07de3cc96483c364cec&sot=b&sdt=b&sl=146&s=TITLE-ABS-KEY%28Computational+Numerical+Analysis+of+a+Magnetic+Flux+Permanent+Magnet+with+Different+Shape+for+The+Development+of+a+Hybrid+Generator%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1466701,
+        "ref": "PB/2023/001565",
+        "title": "A Kinetic Mechanism Based on Lens Law Concept of Hybrid Generator Title",
+        "date": "2022-08-09",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85136917082&origin=resultslist&sort=plf-f&src=s&st1=A+Kinetic+Mechanism+Based+on+Lens+Law+Concept+of+Hybrid+Generator&sid=eaea85eb380f08f22e23332c70f1a078&sot=b&sdt=b&sl=80&s=TITLE-ABS-KEY%28A+Kinetic+Mechanism+Based+on+Lens+Law+Concept+of+Hybrid+Generator%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1127821,
+        "ref": "PB/2018/090042",
+        "title": "Conception of Logistics Management System for Smart Factory",
+        "date": "2018-11-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85058418129&origin=resultslist&sort=plf-f&src=s&st1=Conception+of+Logistics+Management+System+for+Smart+Factory&st2=&sid=744a53570c80add8d4b166f79842754f&sot=b&sdt=b&sl=74&s=TITLE-ABS-KEY%28Conception+of+Logistics+Management+System+for+Smart+Factory%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1127826,
+        "ref": "PB/2018/090047",
+        "title": "Development of Universal Wheelchair Transporter",
+        "date": "2018-11-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85058398846&origin=resultslist&sort=plf-f&src=s&sid=c04ee5bd82eb12a54a57034b9797d956&sot=autdocs&sdt=autdocs&sl=18&s=AU-ID%2855247749400%29&relpos=4&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1128482,
+        "ref": "PB/2018/090703",
+        "title": "Assistive robot simulator for multi-objective evolutionary algorithm application",
+        "date": "2018-11-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85058426024&origin=resultslist&sort=plf-f&src=s&st1=Assistive+robot+simulator+for+multi-objective+evolutionary+algorithm+application&st2=&sid=1018b1f9334e575ddb5c152dbc4f594a&sot=b&sdt=b&sl=95&s=TITLE-ABS-KEY%28Assistive+robot+simulator+for+multi-objective+evolutionary+algorithm+application%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1128995,
+        "ref": "PB/2018/091216",
+        "title": "Athletes Tracking Using Homography Method: A Preliminary Study",
+        "date": "2018-11-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85058392488&origin=resultslist&sort=plf-f&src=s&st1=Athletes+Tracking+Using+Homography+Method%3a+A+Preliminary+Study&st2=&sid=eabe484ed435d6811e79de250abff13d&sot=b&sdt=b&sl=77&s=TITLE-ABS-KEY%28Athletes+Tracking+Using+Homography+Method%3a+A+Preliminary+Study%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1126977,
+        "ref": "PB/2018/089198",
+        "title": "Assistive robot simulator for multi-objective evolutionary algorithm application",
+        "date": "2018-10-18",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85058426024&origin=resultslist&sort=plf-f&src=s&st1=Assistive+robot+simulator+for+multi-objective+evolutionary+algorithm+application&st2=&sid=1018b1f9334e575ddb5c152dbc4f594a&sot=b&sdt=b&sl=95&s=TITLE-ABS-KEY%28Assistive+robot+simulator+for+multi-objective+evolutionary+algorithm+application%29&relpos=0&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1436681,
+        "ref": "PB/2017/075963",
+        "title": "Heat Analysis in Friction Stir Welding Using Finite Element Method",
+        "date": "2017-11-16",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85052585813&origin=resultslist&sort=plf-f&src=s&st1=+Heat+Analysis+in+Friction+Stir+Welding+Using+Finite+Element+Method&st2=&sid=9761cf3d175aadc88186c4af056de61f&sot=b&sdt=b&sl=82&s=TITLE-ABS-KEY%28+Heat+Analysis+in+Friction+Stir+Welding+Using+Finite+Element+Method%29&relpos=6&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1420782,
+        "ref": "PB/2015/060064",
+        "title": "SIMULATION ANALYSIS OF PEAK TEMPERATURE IN WELD ZONES DURING FRICTION STIR PROCESS",
+        "date": "2015-05-31",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "http://www.scopus.com/record/display.uri?eid=2-s2.0-84943249073&origin=resultslist&sort=plf-f&src=s&st1=SIMULATION+ANALYSIS+OF+PEAK+TEMPERATURE+IN+WELD+ZONES+DURING+FRICTION+STIR+PROCESS&st2=&sid=B9B1BE03EFB6F5120C910A897084D8C0.zQKnzAySRvJOZYcdfIziQ%3a20&sot=b&sdt=b&sl=97&s=TITLE-ABS-KEY%28SIMULATION+ANALYSIS+OF+PEAK+TEMPERATURE+IN+WELD+ZONES+DURING+FRICTION+STIR+PROCESS%29&relpos=1&citeCnt=0&searchTerm=TITLE-ABS-KEY%28SIMULATION+ANALYSIS+OF+PEAK+TEMPERATURE+IN+WELD+ZONES+DURING+FRICTION+STIR+PROCESS%29"
+      },
+      {
+        "pub_id": 1420643,
+        "ref": "PB/2015/059925",
+        "title": "System Integration of a Friction Stir Welding Machine with a Customized Traverse Controlled Table",
+        "date": "2015-05-31",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "http://www.jurnalteknologi.utm.my/index.php/jurnalteknologi/index"
+      },
+      {
+        "pub_id": 1412219,
+        "ref": "PB/2014/051501",
+        "title": "Temperature Distribution in Friction Stir Welding Using Finite Element Method",
+        "date": "2014-10-12",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": ""
+      },
+      {
+        "pub_id": 1164547,
+        "ref": "PB/2021/126768",
+        "title": "A Kinetic Mechanism Based On Lens Law Concept Of Hybrid Generator",
+        "date": "2021-10-26",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1154902,
+        "ref": "PB/2020/117123",
+        "title": "Development of Hybrid Generator as AlternativeRenewable Energy",
+        "date": "2020-12-09",
+        "type": "CASE STUDY/TECHNICAL REPORT",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1139670,
+        "ref": "PB/2019/101891",
+        "title": "Development of Mechanism Magnet System of Hybrid Generator",
+        "date": "2019-10-23",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1130746,
+        "ref": "PB/2018/092967",
+        "title": "Hybrid Generator for Low Input and High Output",
+        "date": "2018-09-24",
+        "type": "EXHIBITION",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1402143,
+        "ref": "PB/2013/041425",
+        "title": "Development of UiTM Robotic Prosthetic Hand",
+        "date": "2013-01-30",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1397670,
+        "ref": "PB/2012/036952",
+        "title": "Resistivity Characteristics of Piezoresistive Based Transduction Tactile Sensing Using Pressure Sensitive Conductive Rubber Sheet",
+        "date": "2012-06-27",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1395588,
+        "ref": "PB/2012/034870",
+        "title": "Resistivity Characteristics of Single Miniature\nTactile Sensing Element Based on Pressure\nSensitive Conductive Rubber Sheet",
+        "date": "2012-03-23",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1395114,
+        "ref": "PB/2011/034396",
+        "title": "Design and Development of a Multifingered Prosthetic Hand",
+        "date": "2011-12-01",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1393419,
+        "ref": "PB/2011/032701",
+        "title": "Design and Control of a Multifingered\nAnthropomorphic Robotic Hand",
+        "date": "2011-08-18",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1333094,
+        "ref": "PB/2010/025639",
+        "title": "Design and Development of Multifingered Robotic Hand",
+        "date": "2010-12-02",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      },
+      {
+        "pub_id": 1333093,
+        "ref": "PB/2010/025638",
+        "title": "Design and Develop Algorithmic Control System for Anthropomorphic Multifingered Prosthetic Hand",
+        "date": "2010-03-08",
+        "type": "PROCEEDING",
+        "group": "OTHER PUBLICATIONS",
+        "url": ""
+      }
+    ],
+    "supervision": {
+      "phd_graduated": [],
+      "phd_ongoing": [],
+      "master_graduated": [
+        {
+          "matric": "2014807786",
+          "name": "NUR'AMIRAH BINTI BUSU",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "SYSTEM INTEGRATION OF TRAVEL CONTROL APPLICATION WITH TRAVERSE  TEST RIG FOR FRICTION STIR WELDING PROCESS",
+          "intake": "SESI 1 2014/2015",
+          "intake_sem": "20144",
+          "role": "MAIN",
+          "main_supervisor": "MUHAMMAD AZMI BIN AYUB (IR)(DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2017/2018"
+        },
+        {
+          "matric": "2014279236",
+          "name": "MOHAMMAD SHAMIL BIN JAFFARULLAH",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "Temperature/Heat Distribution In Friction Stir Welding Using Finite Element Method",
+          "intake": "SESI 1 2014/2015",
+          "intake_sem": "20144",
+          "role": "MAIN",
+          "main_supervisor": "LOW CHENG YEE (DR)",
+          "status": "APC",
+          "graduated_sem": "Sesi 2 2015/2016"
+        },
+        {
+          "matric": "2011890268",
+          "name": "NORHELIENA BINTI AZIZ",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "A MODEL-BASED APPROACH FOR STRATEGY PLANNING OF COLLABORATIVE HUMANOID SOCCER ROBOT",
+          "intake": "Semester 1 2011/2012",
+          "intake_sem": "20114",
+          "role": "MAIN",
+          "main_supervisor": "LOW CHENG YEE (DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2014/2015"
+        }
+      ],
+      "master_ongoing": []
+    },
+    "consultancy": {
+      "appointed": [],
+      "completed": [
+        {
+          "file_no": "20230705004",
+          "title": "PENINGKATAN KECEKAPAN PENGOPERASIAN LADANG ARNAB FELDA MELALUI INTERNET OF THINGS",
+          "client": "MH DELIMA SDN BHD",
+          "type": "PROFESSIONAL SERVICES",
+          "role": "MEMBER",
+          "cost_rm": 1000,
+          "year_start": 2023,
+          "year_end": 2024,
+          "status": "COMPLETED"
+        },
+        {
+          "file_no": "20220203003",
+          "title": "TECHNICAL CONSULTANT BAGI PROJEK MONITORING & CONTROL  SYSTEM  FOR AGRICULTURE VIA INTERNET OF THINGS APPROACH JABATAN  PERTANIAN  MALAYSIA, PUTRAJAYA.",
+          "client": "MH DELIMA SDN BHD",
+          "type": "CONTRACT RESEARCH",
+          "role": "MEMBER",
+          "cost_rm": 8310.4,
+          "year_start": 2021,
+          "year_end": 2021,
+          "status": "COMPLETED"
+        },
+        {
+          "file_no": "20210527007",
+          "title": "SAMPLE TRACKING & DATABASE SYSTEM VIA IOT APPROACH FOR NIOSH",
+          "client": "MH DELIMA SDN BHD",
+          "type": "EXPERT PANEL",
+          "role": "MEMBER",
+          "cost_rm": 2000,
+          "year_start": 2021,
+          "year_end": 2021,
+          "status": "COMPLETED"
+        },
+        {
+          "file_no": "20190125002",
+          "title": "TECHNICAL ADVISOR FOR LAB EQUIPMENT COMMISSIONING, KOLEJ KEMAHIRAN TINGGI LENGGONG, PERAK",
+          "client": "SCIEDGE TECHNOLOGIES SDN. BHD.",
+          "type": "EXPERT PANEL",
+          "role": "MEMBER",
+          "cost_rm": 1000,
+          "year_start": 2018,
+          "year_end": 2018,
+          "status": "COMPLETED"
+        },
+        {
+          "file_no": "20180903006",
+          "title": "LAB EQUIPMENT COMMISSIONING FOR KOLEJ KEMAHIRAN TINGGI LENGGONG",
+          "client": "SCIEDGE TECHNOLOGIES SDN BHD",
+          "type": "PROFESSIONAL SERVICES",
+          "role": "MEMBER",
+          "cost_rm": 1000,
+          "year_start": 2018,
+          "year_end": 2018,
+          "status": "COMPLETED"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mohdshahrom",
+    "name": "MOHD SHAHROM BIN ISMAIL",
+    "email": "mohdshahrom@uitm.edu.my",
+    "position": "PENSYARAH KANAN",
+    "department": "FAKULTI KEJURUTERAAN MEKANIKAL",
+    "service_date": "03-March-2025",
+    "h_scopus": 11,
+    "h_wos": 10,
+    "h_gs": 12,
+    "scopus_id": "https://www.scopus.com/authid/detail.uri?authorId=57208643465",
+    "scholar_id": "https://scholar.google.com/citations?hl=en&user=J7oXAzIAAAAJ",
+    "orcid": "0000-0002-3235-1468",
+    "photo_url": "https://prime.uitm.edu.my/researcher_pics/ILbZPIJ4.jpg",
+    "grants_intl_completed": 0,
+    "grants_intl_active": 0,
+    "grants_natl_completed": 0,
+    "grants_natl_active": 1,
+    "pubs_indexed": 15,
+    "pubs_other": 1,
+    "phd_graduated": 0,
+    "phd_ongoing": 2,
+    "master_graduated": 0,
+    "master_ongoing": 4,
+    "consultancy_appointed": 1,
+    "consultancy_completed": 0,
+    "grants": [
+      {
+        "file_no": "UiTM.800-3/3 PRI (075/2026)",
+        "title": "BEYOND CODE LIMITS: THERMO-MECHANICAL COLLAPSE AND DEFECT TOLERANCE OF BI-METALLIC HEMISPHERICAL DOMES",
+        "year_start": 2026,
+        "year_end": 2027,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Principal Investigator",
+        "cost": "3000.00",
+        "status": "Active",
+        "level": "Private"
+      }
+    ],
+    "publications": [
+      {
+        "pub_id": 1548456,
+        "ref": "PB/2026/015659",
+        "title": "Thermo-mechanical buckling and defect tolerance of bimetallic hemispherical shells for nuclear containment",
+        "date": "2026-11-02",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001924277800001"
+      },
+      {
+        "pub_id": 1543977,
+        "ref": "PB/2026/011189",
+        "title": "Slenderness-dependent imperfection sensitivity and defect tolerance of steel-CFRP hybrid pressure cylinders: a design by analysis approach",
+        "date": "2026-10-06",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001895225900001"
+      },
+      {
+        "pub_id": 1542694,
+        "ref": "PB/2026/009909",
+        "title": "Integrated Finite Element Analysis-Artificial Neural  Network Predictive Models for Hybrid Composites Failure  under Biaxial Tension: Effects of Data Sizes",
+        "date": "2026-08-10",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001855376500002"
+      },
+      {
+        "pub_id": 1540306,
+        "ref": "PB/2026/007526",
+        "title": "Formulations for nonlinear buckling analysis of cracked shear deformable plates by dual boundary element method",
+        "date": "2026-07-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001845329600001"
+      },
+      {
+        "pub_id": 1537740,
+        "ref": "PB/2026/004964",
+        "title": "Kinematic mode suppression in thin-walled spherical shells via localized polar reinforcement",
+        "date": "2026-06-04",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001793641600001"
+      },
+      {
+        "pub_id": 1540189,
+        "ref": "PB/2026/007409",
+        "title": "Artificial Neural Network Prediction of Young Modulus in PLA Bone Scaffold Fabricated Using Additive Manufacturing Process",
+        "date": "2026-05-20",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105041245012?origin=resultslist"
+      },
+      {
+        "pub_id": 1540188,
+        "ref": "PB/2026/007408",
+        "title": "Multi-Factor Predictive Modelling of Cylindrical Shell Buckling Under Compressive Load via an Integrated Finite Element Analysis and Artificial Neural Network Framework",
+        "date": "2026-05-12",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105041437862?origin=resultslist"
+      },
+      {
+        "pub_id": 1536848,
+        "ref": "PB/2026/004073",
+        "title": "Stability Analysis of Thin-Walled Domes: Integrating Localized Imperfections and Hybrid Material Systems for Performance-Based Design",
+        "date": "2026-05-04",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001755381300001"
+      },
+      {
+        "pub_id": 1536911,
+        "ref": "PB/2026/004136",
+        "title": "Improving Learning Outcomes (LO) in Engineering Design with ADAMFATIH: A Gui-Based Simulation Tool",
+        "date": "2026-04-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://gadingssuitm.com/index.php/gadingss/article/view/793"
+      },
+      {
+        "pub_id": 1536844,
+        "ref": "PB/2026/004069",
+        "title": "Plastic collapse of dented maraging steel hemispherical shells: Influence of residual stress and yield strength",
+        "date": "2026-04-06",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001741924700001"
+      },
+      {
+        "pub_id": 1533565,
+        "ref": "PB/2026/000826",
+        "title": "Predictive Modelling of Hybrid Composite Laminates  Buckling Behaviour using Finite Element Analysis, Refined  Response Surface Methodology and Artificial Neural  Network Models with Different Data Sizes",
+        "date": "2026-01-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105032491908?origin=resultslist"
+      },
+      {
+        "pub_id": 1536841,
+        "ref": "PB/2026/004066",
+        "title": "Buckling failures in curved shell structures: a comprehensive review of theory, design, and applications",
+        "date": "2026-01-06",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001655641700040"
+      },
+      {
+        "pub_id": 1522142,
+        "ref": "PB/2025/013596",
+        "title": "Finite Element and Artificial Neural Network-Based  Buckling Load Analysis of Cylindrical: Impact of  Training Data Proportions",
+        "date": "2025-09-01",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105014409376?origin=resultslist"
+      },
+      {
+        "pub_id": 1517319,
+        "ref": "PB/2025/008787",
+        "title": "Buckling stability of steel spherical shells: A numerical investigation under combined external pressure, geometric imperfections, and thermal loading",
+        "date": "2025-08-13",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001582022500002"
+      },
+      {
+        "pub_id": 1513135,
+        "ref": "PB/2025/004611",
+        "title": "Numerical Simulation and Analysis of the Post-buckling Response of the Stiffened Panels",
+        "date": "2025-05-27",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.uitm.idm.oclc.org/pages/publications/105007222395"
+      },
+      {
+        "pub_id": 1512823,
+        "ref": "PB/2025/004299",
+        "title": "Uncertainty quantification of buckling properties for imperfect spherical shell subjected to external pressure",
+        "date": "2025-03-31",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": "https://jaec.vn/index.php/JAEC/article/view/477/260"
+      }
+    ],
+    "supervision": {
+      "phd_graduated": [],
+      "phd_ongoing": [
+        {
+          "matric": "2025477148",
+          "name": "ROS ATIKAH ABDUL KADIR @ CHE ISMAIL",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "PREDICITION OF FATIGUE BEHAVIOR OF ADDITIVE MANUFACTURE 316 STAINLESS STEEL FOR BIOMEDICAL IMPLANT USING AN ARTIFICIAL NEURAL NETWORK (ANN)",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2025836472",
+          "name": "MOHAMAD HAZMAN BIN HALIM",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "A PREDICTIVE FRAMEWORK FOR NONLINEAR STATIC AND DYNAMIC STIFFNESS ASSESSMENT OF RAILWAY RAIL PADS USING FINITE ELEMENT ANALYSIS",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "ABDUL MALEK BIN ABDUL WAHAB",
+          "status": "SM",
+          "graduated_sem": null
+        }
+      ],
+      "master_graduated": [],
+      "master_ongoing": [
+        {
+          "matric": "2025438668",
+          "name": "MOHD NOR AIMAN BIN AB PATAR",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "PREDICTIVE MODELLING AND BUCKLING ANALYSIS OF STEEL CYLINDRICAL SHELLS UNDER COMPRESSIVE LOAD",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2025282264",
+          "name": "SCHUFEE AMANI BIN SUHAIME",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "PREDICTION AND OPTIMISATION OF NATURAL FREQUENCIES IN SIMPLY SUPPORTED HYBRID COMPOSITE LAMINATES USING FEA, RSM, AND ANN",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2026828538",
+          "name": "MUHAMMAD FIRDAUS BIN RASHIDY",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "BEYOND CODE LIMITS: THERMO-MECHANICAL COLLAPSE AND DEFECT TOLERANCE OF BI-METALLIC HEMISPHERICAL DOMES",
+          "intake": "SESSION 1 2026/2027",
+          "intake_sem": "20264",
+          "role": "MAIN",
+          "main_supervisor": "MOHD SHAHROM BIN ISMAIL",
+          "status": null,
+          "graduated_sem": null
+        },
+        {
+          "matric": "2026854496",
+          "name": "NUR MELISA NATASHA BINTI FAIRUZ ERWAN",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "BUCKLING OF MULTILAYERED METAL DOMES",
+          "intake": "SESSION 1 2026/2027",
+          "intake_sem": "20264",
+          "role": "MAIN",
+          "main_supervisor": "MOHD SHAHROM BIN ISMAIL",
+          "status": null,
+          "graduated_sem": null
+        }
+      ]
+    },
+    "consultancy": {
+      "appointed": [
+        {
+          "file_no": "20250521020",
+          "title": "ELEPHANT'S FOOT BUCKLING IN CYLINDRICAL STRUCTURES (SPECIFIC FOR INDUSTRIAL STRUCTURES)",
+          "client": "MEGA JATI ACADEMY",
+          "type": "TRAINING",
+          "role": "HEAD",
+          "cost_rm": 300,
+          "year_start": 2025,
+          "year_end": 2025,
+          "status": "APPOINTED"
+        }
+      ],
+      "completed": []
+    }
+  },
+  {
     "slug": "msuhairil",
     "name": "MOHD SUHAIRIL BIN MEON",
     "email": "msuhairil@uitm.edu.my",
@@ -50112,19 +52092,6 @@
           "graduated_sem": "Sesi 1 2018/2019"
         },
         {
-          "matric": "2015626508",
-          "name": "WAN IMAAN IZHAN BIN WAN ISKANDAR MIRZA",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "\"THE FREQUENCY BASED SUBSTRUCTURING SCHEME FOR THE INVESTIGATION OF THE\r\nDYNAMIC BEHAVIOUR OF A STRUCTURE WITH BOLTED JOINTS\"",
-          "intake": "SESI 1 2015/2016",
-          "intake_sem": "20154",
-          "role": "MAIN",
-          "main_supervisor": "MUHAMAD NORHISHAM BIN ABDUL RANI (DR.)",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2016/2017"
-        },
-        {
           "matric": "2015497232",
           "name": "AHMAD BURHANI BIN AHMAD BASRI",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -50149,6 +52116,19 @@
           "main_supervisor": "NORLIYATI BINTI HAJI MOHD AMIN (DR)",
           "status": "TM",
           "graduated_sem": "Sesi 1 2016/2017"
+        },
+        {
+          "matric": "2015626508",
+          "name": "WAN IMAAN IZHAN BIN WAN ISKANDAR MIRZA",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "\"THE FREQUENCY BASED SUBSTRUCTURING SCHEME FOR THE INVESTIGATION OF THE\r\nDYNAMIC BEHAVIOUR OF A STRUCTURE WITH BOLTED JOINTS\"",
+          "intake": "SESI 1 2015/2016",
+          "intake_sem": "20154",
+          "role": "MAIN",
+          "main_supervisor": "MUHAMAD NORHISHAM BIN ABDUL RANI (DR.)",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2016/2017"
         }
       ],
       "master_ongoing": []
@@ -51125,19 +53105,6 @@
       "phd_ongoing": [],
       "master_graduated": [
         {
-          "matric": "2017655626",
-          "name": "NUR AAINAA BINTI ZAINAL",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "MICRO-DEFECTS DETECTION ON METAL SCREW SURFACES BASED ON ALGORITHM OF FASTER- REGION CONVOLUTIONAL NEURAL NETWORK OVER INTERNET OF THINGS",
-          "intake": "SESI 1 2017/2018",
-          "intake_sem": "20174",
-          "role": "MAIN",
-          "main_supervisor": "PROF. IR. DR MUHAMMAD AZMI BIN AYUB",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2021/2022"
-        },
-        {
           "matric": "2020431854",
           "name": "IR. TS. MOHD RAFAL BIN SAHUDIN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -51149,6 +53116,19 @@
           "main_supervisor": "DR. SITI RABIZAH BINTI MAKHSIN",
           "status": "TM",
           "graduated_sem": "Sesi 1 2022/2023"
+        },
+        {
+          "matric": "2017655626",
+          "name": "NUR AAINAA BINTI ZAINAL",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "MICRO-DEFECTS DETECTION ON METAL SCREW SURFACES BASED ON ALGORITHM OF FASTER- REGION CONVOLUTIONAL NEURAL NETWORK OVER INTERNET OF THINGS",
+          "intake": "SESI 1 2017/2018",
+          "intake_sem": "20174",
+          "role": "MAIN",
+          "main_supervisor": "PROF. IR. DR MUHAMMAD AZMI BIN AYUB",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2021/2022"
         },
         {
           "matric": "2017371777",
@@ -51306,7 +53286,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 13,
-    "grants_natl_active": 1,
+    "grants_natl_active": 2,
     "pubs_indexed": 39,
     "pubs_other": 23,
     "phd_graduated": 1,
@@ -51470,6 +53450,18 @@
         "role": "Project Member",
         "cost": "48000.00",
         "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (041/2026)",
+        "title": "LOW-COST GRAPHENE QUANTUM DOTS NANOFLUID THERMOELECTRIC SYSTEM FOR WASTE HEAT RECOVERY IN CARBON-NEUTRAL STEEL MANUFACTURING",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "136500.00",
+        "status": "Active",
         "level": "National"
       },
       {
@@ -52078,11 +54070,11 @@
       ],
       "master_graduated": [
         {
-          "matric": "2019851242",
-          "name": "MUHAMMAD DZULFARHI BIN AHMAD",
+          "matric": "2019691444",
+          "name": "MUHAMMAD KHALID BIN CHE ABD AZIZ",
           "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
           "level": "MASTERS",
-          "title": "AIR CONDITIONING AND MECHANICAL VENTILATION (ACMV) SYSTEM COST ESTIMATION USING BUILDING INFORMATION MODELING (BIM)",
+          "title": "COMPUTATIONAL FLUID DYNAMICS SIMULATION USING MODEL FROM  BUILDING INFORMATION MODELING SOFTWARE",
           "intake": "SESI 1 2019/2020",
           "intake_sem": "20194",
           "role": "MAIN",
@@ -52091,11 +54083,11 @@
           "graduated_sem": "Sesi 2 2020/2021"
         },
         {
-          "matric": "2019691444",
-          "name": "MUHAMMAD KHALID BIN CHE ABD AZIZ",
+          "matric": "2019851242",
+          "name": "MUHAMMAD DZULFARHI BIN AHMAD",
           "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
           "level": "MASTERS",
-          "title": "COMPUTATIONAL FLUID DYNAMICS SIMULATION USING MODEL FROM  BUILDING INFORMATION MODELING SOFTWARE",
+          "title": "AIR CONDITIONING AND MECHANICAL VENTILATION (ACMV) SYSTEM COST ESTIMATION USING BUILDING INFORMATION MODELING (BIM)",
           "intake": "SESI 1 2019/2020",
           "intake_sem": "20194",
           "role": "MAIN",
@@ -53614,7 +55606,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 15,
-    "grants_natl_active": 2,
+    "grants_natl_active": 3,
     "pubs_indexed": 35,
     "pubs_other": 21,
     "phd_graduated": 0,
@@ -53802,6 +55794,18 @@
         "role": "Project Member",
         "cost": "80000.00",
         "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (042/2026)",
+        "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Principal Investigator",
+        "cost": "108300.00",
+        "status": "Active",
         "level": "National"
       },
       {
@@ -55788,7 +57792,7 @@
     "phd_ongoing": 4,
     "master_graduated": 6,
     "master_ongoing": 4,
-    "consultancy_appointed": 12,
+    "consultancy_appointed": 13,
     "consultancy_completed": 17,
     "grants": [
       {
@@ -56813,19 +58817,6 @@
           "graduated_sem": "Sesi 2 2023/2024"
         },
         {
-          "matric": "2015267258",
-          "name": "ARGUSTINA BINTI ZAINUDDIN",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "INTEGRATED MANAGEMENT MODEL BASED ON TOTAL QUALITY MANAGEMENT (TQM), LEAN MANUFACTURING (LM), ENVIROMENT MANAGEMENT SYSTEM (EMS) AND ENERGY MANAGEMENT SYSTEM (EnMS) IN MALAYSIAN AUTOMOTIVE COMPANY",
-          "intake": "SESI 1 2015/2016",
-          "intake_sem": "20154",
-          "role": "MAIN",
-          "main_supervisor": "DR. NOOR AZLINA BINTI MOHD SALLEH",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2019/2020"
-        },
-        {
           "matric": "2017833426",
           "name": "NABILL BIN HIDZIR PAUZI",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -56837,6 +58828,19 @@
           "main_supervisor": "IR. DR. NOOR AZLINA BINTI MOHD SALLEH",
           "status": "TM",
           "graduated_sem": "Sesi 1 2020/2021"
+        },
+        {
+          "matric": "2015267258",
+          "name": "ARGUSTINA BINTI ZAINUDDIN",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "INTEGRATED MANAGEMENT MODEL BASED ON TOTAL QUALITY MANAGEMENT (TQM), LEAN MANUFACTURING (LM), ENVIROMENT MANAGEMENT SYSTEM (EMS) AND ENERGY MANAGEMENT SYSTEM (EnMS) IN MALAYSIAN AUTOMOTIVE COMPANY",
+          "intake": "SESI 1 2015/2016",
+          "intake_sem": "20154",
+          "role": "MAIN",
+          "main_supervisor": "DR. NOOR AZLINA BINTI MOHD SALLEH",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2019/2020"
         },
         {
           "matric": "2017907247",
@@ -56922,6 +58926,17 @@
     },
     "consultancy": {
       "appointed": [
+        {
+          "file_no": "20261202003",
+          "title": "LAPORAN PROGRAM TRANSFORMASI PRODUKTIVITI (PTP) 2026",
+          "client": "MALAYSIA PRODUCTIVITY CORPORATION",
+          "type": "SERVICES / EVALUATION",
+          "role": "HEAD",
+          "cost_rm": 9000,
+          "year_start": 2026,
+          "year_end": 2027,
+          "status": "APPOINTED"
+        },
         {
           "file_no": "20260903011",
           "title": "LANTIKAN PERKHIDMATAN FASILITATOR DAN TENAGA PENGAJAR, LAWATAN TAPAK (KILANG/ ORGANISASI/ DLL), PENULIS LAPORAN/ARTIKEL/SOALAN MODUL BAGI PERKHIDMATAN FASILITATOR, TENAGA PENGAJAR, LAWATAN TAPAK (KILANG/ ORGANISASI/ DLL), PENULIS LAPORAN/ARTIKEL/SOALAN MODUL BAGI PROGRAM TRANSFORMASI PRODUKTIVITI - MEMPERKASA KECEKAPAN OPERASI (PREMIER FOREFRONT SDN BHD)",
@@ -57893,7 +59908,7 @@
     "grants_intl_active": 4,
     "grants_natl_completed": 10,
     "grants_natl_active": 1,
-    "pubs_indexed": 45,
+    "pubs_indexed": 46,
     "pubs_other": 61,
     "phd_graduated": 0,
     "phd_ongoing": 1,
@@ -58092,6 +60107,15 @@
         "type": "JOURNAL",
         "group": "INDEXED PUBLICATION",
         "url": "https://gaexcellence.com/index.php/ijmoe/article/view/8922"
+      },
+      {
+        "pub_id": 1550266,
+        "ref": "PB/2026/017459",
+        "title": "Development of a LabVIEW-based battery management system for lithium-ion batteries",
+        "date": "2026-09-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://uppp.uitm.edu.my/index.php/online-issues?view=article&id=572:development-of-a-labview-based-battery-management-system-for-lithium-ion-batteries&catid=2"
       },
       {
         "pub_id": 1541697,
@@ -60142,6 +62166,19 @@
           "graduated_sem": null
         },
         {
+          "matric": "2025836472",
+          "name": "MOHAMAD HAZMAN BIN HALIM",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "A PREDICTIVE FRAMEWORK FOR NONLINEAR STATIC AND DYNAMIC STIFFNESS ASSESSMENT OF RAILWAY RAIL PADS USING FINITE ELEMENT ANALYSIS",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "ABDUL MALEK BIN ABDUL WAHAB",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
           "matric": "2025361929",
           "name": "MOHAMAD ADLIN BIN BADARUDIN",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -60164,19 +62201,6 @@
           "intake_sem": "20224",
           "role": "MAIN",
           "main_supervisor": "JAMALUDDIN BIN MAHMUD",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
-          "matric": "2025836472",
-          "name": "MOHAMAD HAZMAN BIN HALIM",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "A PREDICTIVE FRAMEWORK FOR NONLINEAR STATIC AND DYNAMIC STIFFNESS ASSESSMENT OF RAILWAY RAIL PADS USING FINITE ELEMENT ANALYSIS",
-          "intake": "SESSION 1 2025/2026",
-          "intake_sem": "20254",
-          "role": "MAIN",
-          "main_supervisor": "ABDUL MALEK BIN ABDUL WAHAB",
           "status": "SM",
           "graduated_sem": null
         }
@@ -61883,12 +63907,12 @@
     "scopus_id": "24829068400",
     "scholar_id": "https://scholar.google.com/citations?user=O3DojDMAAAAJ&hl=en",
     "orcid": null,
-    "photo_url": "https://expert.uitm.edu.my/assets/images/profile_default.png",
+    "photo_url": "https://prime.uitm.edu.my/researcher_pics/kK2VPcXM.jpg",
     "grants_intl_completed": 0,
     "grants_intl_active": 4,
     "grants_natl_completed": 12,
     "grants_natl_active": 0,
-    "pubs_indexed": 51,
+    "pubs_indexed": 52,
     "pubs_other": 46,
     "phd_graduated": 1,
     "phd_ongoing": 1,
@@ -62091,6 +64115,15 @@
       }
     ],
     "publications": [
+      {
+        "pub_id": 1550266,
+        "ref": "PB/2026/017459",
+        "title": "Development of a LabVIEW-based battery management system for lithium-ion batteries",
+        "date": "2026-09-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://uppp.uitm.edu.my/index.php/online-issues?view=article&id=572:development-of-a-labview-based-battery-management-system-for-lithium-ion-batteries&catid=2"
+      },
       {
         "pub_id": 1541697,
         "ref": "PB/2026/008915",
@@ -63109,7 +65142,7 @@
     "grants_natl_completed": 2,
     "grants_natl_active": 3,
     "pubs_indexed": 13,
-    "pubs_other": 18,
+    "pubs_other": 19,
     "phd_graduated": 0,
     "phd_ongoing": 0,
     "master_graduated": 0,
@@ -63295,6 +65328,15 @@
         "type": "PROCEEDING",
         "group": "INDEXED PUBLICATION",
         "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85018440148&origin=resultslist&sort=plf-f&src=s&st1=Ergonomics+As+a+Lean+Manufacturing+Tool+for+Improvements+in+a+Manufacturing+Company&st2=&sid=0174f93c474964682ff0381ad1526b87&sot=b&sdt=b&sl=98&s=TITLE-ABS-KEY%28Ergonomics+As+a+Lean+Manufacturing+Tool+for+Improvements+in+a+Manufacturing+Company%29&relpos=1&citeCnt=0&searchTerm="
+      },
+      {
+        "pub_id": 1551609,
+        "ref": "PB/2026/018800",
+        "title": "Influence of Carbon Nanotube (CNT) Addition and Post-Baking Process on the Mechanical and Electrical Properties of Carbon-Copper Composites",
+        "date": "2026-04-28",
+        "type": "CHAPTER IN RESEARCH BOOK",
+        "group": "OTHER PUBLICATIONS",
+        "url": null
       },
       {
         "pub_id": 1528667,
@@ -66096,7 +68138,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 0,
-    "grants_natl_active": 1,
+    "grants_natl_active": 2,
     "pubs_indexed": 4,
     "pubs_other": 0,
     "phd_graduated": 0,
@@ -66106,6 +68148,18 @@
     "consultancy_appointed": 2,
     "consultancy_completed": 0,
     "grants": [
+      {
+        "file_no": "UiTM.800-3/2 GOV (059/2026)",
+        "title": "ENHANCING CHILLER PERFORMANCE USING GRAPHENE OXIDE (GO) NANOFLUID",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "360000.00",
+        "status": "Active",
+        "level": "National"
+      },
       {
         "file_no": "UiTM.800-3/2 GOV (001/2026)",
         "title": "GERAN AUDIT TENAGA BERSYARAT (EACG) BAWAH RANCANGAN MALAYSIA KE-12 (RMK-12) BAGI PEPASANGAN UNIVERSITI TEKNOLOGI MARA SHAH ALAM (PERPUSTAKAAN TUN RAZAK 1, PUSAT ISLAM, FAKULTI SAINS, KOMPUTER DAN  MATEMATIK",
@@ -68022,7 +70076,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 13,
-    "grants_natl_active": 2,
+    "grants_natl_active": 3,
     "pubs_indexed": 45,
     "pubs_other": 21,
     "phd_graduated": 0,
@@ -68187,6 +70241,18 @@
         "cost": "17325.60",
         "status": "Completed",
         "level": "University"
+      },
+      {
+        "file_no": "UiTM.800-3/3 PRI (078/2026)",
+        "title": "MECHANISTIC PHYSICOCHEMICAL INVESTIGATION OF INTERFACIAL INTERACTIONS IN BIODEGRADABLE OIL-BASED SI0Z-TI02 HYBRID NANOLUBRICANTS",
+        "year_start": 2027,
+        "year_end": 2027,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "12000.00",
+        "status": "Active",
+        "level": "Private"
       },
       {
         "file_no": "100-RMC 5/3/SRP PRI (049/2024)",
@@ -72528,6 +74594,19 @@
           "graduated_sem": "Sesi 2 2019/2020"
         },
         {
+          "matric": "2016292826",
+          "name": "MOHAMAD ZULFAZLI ARIEF BIN ABD LATIF",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "THE EFFECT OF TAIL SWEEP ANGLE TO THE AERODYNAMICS AND STABILITY OF A BLENDED WING BODY AIRCRAFT (BASELINE V)",
+          "intake": "SESI 1 2016/2017",
+          "intake_sem": "20164",
+          "role": "MAIN",
+          "main_supervisor": "DR. RIZAL EFFENDY BIN MOHD NASIR",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2018/2019"
+        },
+        {
           "matric": "2017999813",
           "name": "ATIKAH BASYIRAH BINTI ABDUL MUTA'ALI",
           "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
@@ -72546,19 +74625,6 @@
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
           "level": "MASTERS",
           "title": "THE EFFECT OF MULTIPLE-ELEVON DEFLECTION ON THE AERODYNAMIC AND MOMENT COEFFICIENT OF A TAIL-LESS BWB",
-          "intake": "SESI 1 2016/2017",
-          "intake_sem": "20164",
-          "role": "MAIN",
-          "main_supervisor": "DR. RIZAL EFFENDY BIN MOHD NASIR",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2018/2019"
-        },
-        {
-          "matric": "2016292826",
-          "name": "MOHAMAD ZULFAZLI ARIEF BIN ABD LATIF",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "THE EFFECT OF TAIL SWEEP ANGLE TO THE AERODYNAMICS AND STABILITY OF A BLENDED WING BODY AIRCRAFT (BASELINE V)",
           "intake": "SESI 1 2016/2017",
           "intake_sem": "20164",
           "role": "MAIN",
@@ -73314,7 +75380,7 @@
     "grants_intl_active": 1,
     "grants_natl_completed": 13,
     "grants_natl_active": 2,
-    "pubs_indexed": 55,
+    "pubs_indexed": 56,
     "pubs_other": 14,
     "phd_graduated": 0,
     "phd_ongoing": 1,
@@ -73553,6 +75619,15 @@
       }
     ],
     "publications": [
+      {
+        "pub_id": 1550020,
+        "ref": "PB/2026/017214",
+        "title": "Graphene, graphene oxide, and reduced graphene oxide for sensing applications: a review of structural properties, reduction methods, and applications",
+        "date": "2026-11-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001932766400006"
+      },
       {
         "pub_id": 1540032,
         "ref": "PB/2026/007252",
@@ -74672,7 +76747,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 37,
-    "grants_natl_active": 8,
+    "grants_natl_active": 9,
     "pubs_indexed": 76,
     "pubs_other": 76,
     "phd_graduated": 6,
@@ -75135,6 +77210,18 @@
         "grant_code": "OTHER GRANTS",
         "role": "Project Member",
         "cost": "10000.00",
+        "status": "Active",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (042/2026)",
+        "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "108300.00",
         "status": "Active",
         "level": "National"
       },
@@ -77957,7 +80044,7 @@
     "grants_intl_completed": 1,
     "grants_intl_active": 0,
     "grants_natl_completed": 8,
-    "grants_natl_active": 2,
+    "grants_natl_active": 3,
     "pubs_indexed": 29,
     "pubs_other": 11,
     "phd_graduated": 0,
@@ -78073,6 +80160,18 @@
         "role": "Project Member",
         "cost": "84200.00",
         "status": "Completed",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (041/2026)",
+        "title": "LOW-COST GRAPHENE QUANTUM DOTS NANOFLUID THERMOELECTRIC SYSTEM FOR WASTE HEAT RECOVERY IN CARBON-NEUTRAL STEEL MANUFACTURING",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "136500.00",
+        "status": "Active",
         "level": "National"
       },
       {
@@ -81193,7 +83292,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 28,
-    "grants_natl_active": 0,
+    "grants_natl_active": 1,
     "pubs_indexed": 67,
     "pubs_other": 35,
     "phd_graduated": 4,
@@ -81537,6 +83636,18 @@
         "role": "Principal Investigator",
         "cost": "20000.00",
         "status": "Completed (Conditional)",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (041/2026)",
+        "title": "LOW-COST GRAPHENE QUANTUM DOTS NANOFLUID THERMOELECTRIC SYSTEM FOR WASTE HEAT RECOVERY IN CARBON-NEUTRAL STEEL MANUFACTURING",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "136500.00",
+        "status": "Active",
         "level": "National"
       }
     ],
@@ -88773,19 +90884,6 @@
       ],
       "phd_ongoing": [
         {
-          "matric": "2020683576",
-          "name": "MOHD SAIFUL BAHARI BIN SHAARI",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "A Kinetic Mechanism Based On Lens Law Concept Of Hybrid Generator To Produce Low Cost Electricity",
-          "intake": "SESI 1 2020/2021",
-          "intake_sem": "20204",
-          "role": "MAIN",
-          "main_supervisor": "ZULKIFLI BIN MOHAMED",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2025288072",
           "name": "MOHD FAUZY BIN MOHD NOR",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -88819,6 +90917,19 @@
           "title": "OPTIMIZATION OF MECHANICAL INFRASTRUCTURE OPERATIONS FOR FLOOD MANAGEMENT VIA MULTI-OBJECTIVE EVOLUTIONARY ALGORITHM",
           "intake": "SESI 2 2020/2021",
           "intake_sem": "20212",
+          "role": "MAIN",
+          "main_supervisor": "ZULKIFLI BIN MOHAMED",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2020683576",
+          "name": "MOHD SAIFUL BAHARI BIN SHAARI",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "A Kinetic Mechanism Based On Lens Law Concept Of Hybrid Generator To Produce Low Cost Electricity",
+          "intake": "SESI 1 2020/2021",
+          "intake_sem": "20204",
           "role": "MAIN",
           "main_supervisor": "ZULKIFLI BIN MOHAMED",
           "status": "SM",
@@ -91076,19 +93187,6 @@
           "graduated_sem": "Sesi 2 2022/2023"
         },
         {
-          "matric": "2018457108",
-          "name": "MUHAMMAD SYAFIQ BIN MD.NOR",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "THE AQUEOUS ENVIRONMENTAL EFFECTS ON CO-NI-FE COATED STAINLESS STEEL BOLTS",
-          "intake": "SESI 1 2018/2019",
-          "intake_sem": "20184",
-          "role": "MAIN",
-          "main_supervisor": "PROF.MADYA TS. DR. ZURAIDAH BT SALLEH",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2021/2022"
-        },
-        {
           "matric": "2016420738",
           "name": "NURUL SYAZMIMI BINTI HAMZAH",
           "programme": "MASTER OF SCIENCE (CHEMICAL ENGINEERING)",
@@ -91098,6 +93196,19 @@
           "intake_sem": "20164",
           "role": "MAIN",
           "main_supervisor": "PROF.MADYA IR DR SITI SHAWALLIAH BINTI IDRIS",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2021/2022"
+        },
+        {
+          "matric": "2018457108",
+          "name": "MUHAMMAD SYAFIQ BIN MD.NOR",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "THE AQUEOUS ENVIRONMENTAL EFFECTS ON CO-NI-FE COATED STAINLESS STEEL BOLTS",
+          "intake": "SESI 1 2018/2019",
+          "intake_sem": "20184",
+          "role": "MAIN",
+          "main_supervisor": "PROF.MADYA TS. DR. ZURAIDAH BT SALLEH",
           "status": "TM",
           "graduated_sem": "Sesi 2 2021/2022"
         },
