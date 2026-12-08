@@ -103,7 +103,7 @@ def main():
             "name":               p.get("name", ""),
             "email":              p.get("email", ""),
             "position":           p.get("position", ""),
-            "department":         p.get("department", ""),
+            "department":         "FAKULTI KEJURUTERAAN MEKANIKAL",
             "service_date":       p.get("service_date", ""),
             "h_scopus":           p.get("h_scopus"),
             "h_wos":              p.get("h_wos"),

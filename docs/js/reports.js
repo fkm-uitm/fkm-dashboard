@@ -193,7 +193,7 @@ function renderReport(d) {
     <span style="color:rgba(255,255,255,.55);font-size:11.5px">Generated ${esc(d.generated)}</span>
   </div>
   <div class="rpt-hero">
-    <div class="eb">Faculty of Computer &amp; Mathematical Sciences &mdash; UiTM</div>
+    <div class="eb">Fakulti Kejuruteraan Mekanikal &mdash; UiTM</div>
     <h1>Research Progress Report</h1>
     <p>Cumulative research performance as recorded in UiTM Expert portal, data as at ${esc(d.period_label)}.</p>
     ${d.report_type === 'retrospective' ? `<p class="rpt-datanote">${d.data_note ? esc(d.data_note) : 'Figures are calculated from current Expert portal records filtered by date and may change as staff update their profiles.'}</p>` : ''}
