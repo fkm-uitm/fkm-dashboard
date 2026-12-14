@@ -18,7 +18,7 @@
     "grants_natl_completed": 8,
     "grants_natl_active": 3,
     "pubs_indexed": 26,
-    "pubs_other": 18,
+    "pubs_other": 19,
     "phd_graduated": 0,
     "phd_ongoing": 0,
     "master_graduated": 2,
@@ -393,6 +393,15 @@
         "type": "JOURNAL",
         "group": "INDEXED PUBLICATION",
         "url": "http://www.tandf.co.uk/journals/titles/03602559.asp"
+      },
+      {
+        "pub_id": 1551368,
+        "ref": "PB/2026/018559",
+        "title": "ACOUSTIC PERFORMANCE IN EDUCATIONAL SPACES IN UNIVERSITI TEKNOLOGI MARA",
+        "date": "2026-11-30",
+        "type": "JOURNAL",
+        "group": "OTHER PUBLICATIONS",
+        "url": "https://journals.utm.my/aej/article/view/24967/9289"
       },
       {
         "pub_id": 1513159,
@@ -3875,7 +3884,7 @@
     "scopus_id": null,
     "scholar_id": "https://scholar.google.com/citations?user=HPiCmjgAAAAJ&hl=en&oi=ao",
     "orcid": "0000-0002-9812-4698",
-    "photo_url": "https://prime.uitm.edu.my/researcher_pics/ae0cb402.png",
+    "photo_url": "https://expert.uitm.edu.my/assets/images/profile_default.png",
     "grants_intl_completed": 1,
     "grants_intl_active": 0,
     "grants_natl_completed": 32,
@@ -3885,7 +3894,7 @@
     "phd_graduated": 2,
     "phd_ongoing": 4,
     "master_graduated": 6,
-    "master_ongoing": 0,
+    "master_ongoing": 1,
     "consultancy_appointed": 0,
     "consultancy_completed": 9,
     "grants": [
@@ -5381,7 +5390,21 @@
           "graduated_sem": "Sesi 2 2020/2021"
         }
       ],
-      "master_ongoing": []
+      "master_ongoing": [
+        {
+          "matric": "2023671656",
+          "name": "AINA SOFEA BINTI FAHIZAL",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "CHARACTERISATION AND BALLISTIC EVALUATION OF POTASSIUM NITRATE EPOXY-BASED HIGH ENERGY PROPELLANT",
+          "intake": "SESSION 1 2023/2024",
+          "intake_sem": "20234",
+          "role": "MAIN",
+          "main_supervisor": "ZURAIDAH BT SALLEH",
+          "status": "X1",
+          "graduated_sem": null
+        }
+      ]
     },
     "consultancy": {
       "appointed": [],
@@ -5849,8 +5872,8 @@
     "photo_url": "https://prime.uitm.edu.my/researcher_pics/aCMk37Zh.jpg",
     "grants_intl_completed": 2,
     "grants_intl_active": 0,
-    "grants_natl_completed": 82,
-    "grants_natl_active": 3,
+    "grants_natl_completed": 83,
+    "grants_natl_active": 2,
     "pubs_indexed": 128,
     "pubs_other": 157,
     "phd_graduated": 8,
@@ -5919,6 +5942,18 @@
         "cost": "30000.00",
         "status": "Completed",
         "level": "University"
+      },
+      {
+        "file_no": "600-RMC/FRGS 5/3 (017/2023)",
+        "title": "SUBSTITUTION MECHANISM OF ZINC ION (ZN2+) IN HYDROXYAPATITE BIOCERAMIC DERIVED FROM FISH BONE WASTE THROUGH GREEN AND SUSTAINABLE APPROACHES",
+        "year_start": 2023,
+        "year_end": 2026,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "82027.00",
+        "status": "Completed",
+        "level": "National"
       },
       {
         "file_no": "600-TNCPI  5/3/DDF (KPK) (001/2023)",
@@ -6873,8 +6908,8 @@
         "title": "STRUCTURAL STABILITY OF NO-FASTENER THERMOPLASTIC COMPOSITE JOINTS WITH CO-CONSOLIDATION AND EPOXY BASED JOINING METHOD VIA EXPERIMENTAL-NUMERICAL APPROACH",
         "year_start": 2026,
         "year_end": 2029,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "169117.00",
         "status": "Active",
@@ -6889,18 +6924,6 @@
         "grant_code": "OTHER GRANTS",
         "role": "Principal Investigator",
         "cost": "280000.00",
-        "status": "Active",
-        "level": "National"
-      },
-      {
-        "file_no": "600-RMC/FRGS 5/3 (017/2023)",
-        "title": "SUBSTITUTION MECHANISM OF ZINC ION (ZN2+) IN HYDROXYAPATITE BIOCERAMIC DERIVED FROM FISH BONE WASTE THROUGH GREEN AND SUSTAINABLE APPROACHES",
-        "year_start": 2023,
-        "year_end": 2026,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
-        "role": "Project Member",
-        "cost": "82027.00",
         "status": "Active",
         "level": "National"
       }
@@ -11443,8 +11466,8 @@
         "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "108300.00",
         "status": "Active",
@@ -12313,8 +12336,8 @@
         "title": "STRUCTURAL STABILITY OF NO-FASTENER THERMOPLASTIC COMPOSITE JOINTS WITH CO-CONSOLIDATION AND EPOXY BASED JOINING METHOD VIA EXPERIMENTAL-NUMERICAL APPROACH",
         "year_start": 2026,
         "year_end": 2029,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "169117.00",
         "status": "Active",
@@ -13318,10 +13341,10 @@
     "pubs_indexed": 38,
     "pubs_other": 52,
     "phd_graduated": 0,
-    "phd_ongoing": 1,
+    "phd_ongoing": 2,
     "master_graduated": 0,
     "master_ongoing": 0,
-    "consultancy_appointed": 0,
+    "consultancy_appointed": 1,
     "consultancy_completed": 19,
     "grants": [
       {
@@ -14297,6 +14320,19 @@
       "phd_graduated": [],
       "phd_ongoing": [
         {
+          "matric": "2023747323",
+          "name": "MUHAMMAD NOR IMRAN BIN MARMIN",
+          "programme": "DOCTOR OF PHILOSOPHY IN BUSINESS MANAGEMENT",
+          "level": "PHD",
+          "title": "INFLUENCING ORGANIZATIONAL DIGITAL READINESS IN MANUFACTURING INDUSTRY",
+          "intake": "SESSION 2 2022/2023",
+          "intake_sem": "20232",
+          "role": "MAIN",
+          "main_supervisor": "HADIJAH BT IBERAHIM",
+          "status": "TG",
+          "graduated_sem": null
+        },
+        {
           "matric": "2019912693",
           "name": "YASNI NURUL HUDA BINTI MOHD YASSIN",
           "programme": "DOCTOR OF PHILOSOPHY (BUSINESS MANAGEMENT)",
@@ -14314,7 +14350,19 @@
       "master_ongoing": []
     },
     "consultancy": {
-      "appointed": [],
+      "appointed": [
+        {
+          "file_no": "20261214005",
+          "title": "ROOT CAUSE ANALYSIS (RCA) AND CORRECTIVE AND PREVENTIVE ACTION (CAPA)",
+          "client": "JOHOR PLANTATIONS GROUP BERHAD",
+          "type": "TRAINING",
+          "role": "MEMBER",
+          "cost_rm": 5000,
+          "year_start": 2026,
+          "year_end": 2026,
+          "status": "APPOINTED"
+        }
+      ],
       "completed": [
         {
           "file_no": "20240618001",
@@ -16124,19 +16172,6 @@
           "graduated_sem": "Sesi 2 2023/2024"
         },
         {
-          "matric": "2017459664",
-          "name": "MUHAMMAD SAIFUDDIN BIN ABDUL RAHMAN",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "ANALYSIS OF PERMISSIBLE CAR PARK AREA FOR NATURAL SMOKE VENTILATION USING COMPUTATIONAL FLUID DYNAMICS (CFD)",
-          "intake": "SESI 1 2017/2018",
-          "intake_sem": "20174",
-          "role": "MAIN",
-          "main_supervisor": "IR. DR. TS. AZLI BIN ABD RAZAK",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2021/2022"
-        },
-        {
           "matric": "2019109137",
           "name": "MUHAMMAD FATIH BIN IBRAHIM",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -16148,6 +16183,19 @@
           "main_supervisor": "DR. MOHD FAIZAL BIN MOHAMAD",
           "status": "TM",
           "graduated_sem": "Sesi 2 2021/2022"
+        },
+        {
+          "matric": "2017459664",
+          "name": "MUHAMMAD SAIFUDDIN BIN ABDUL RAHMAN",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "ANALYSIS OF PERMISSIBLE CAR PARK AREA FOR NATURAL SMOKE VENTILATION USING COMPUTATIONAL FLUID DYNAMICS (CFD)",
+          "intake": "SESI 1 2017/2018",
+          "intake_sem": "20174",
+          "role": "MAIN",
+          "main_supervisor": "IR. DR. TS. AZLI BIN ABD RAZAK",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2021/2022"
         },
         {
           "matric": "2019851242",
@@ -16254,6 +16302,19 @@
           "graduated_sem": "Sesi 1 2019/2020"
         },
         {
+          "matric": "2011620686",
+          "name": "AMIRUDDIN BIN AMKAROMI",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "DEVELOPMENT OF ADAPTIVE CONTROLLED NATURAL GAS TRANSMISSION WATER BATH HEATER USING MATHEMATICAL MODEL",
+          "intake": "Semester 1 2011/2012",
+          "intake_sem": "20114",
+          "role": "MAIN",
+          "main_supervisor": "PROF. IR. DR ABDUL RAHMAN OMAR",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2017/2018"
+        },
+        {
           "matric": "2015449998",
           "name": "NOOR HAFIZ BIN NOORDIN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -16278,19 +16339,6 @@
           "main_supervisor": "DR. MOHD FAIZAL BIN MOHAMAD",
           "status": "TM",
           "graduated_sem": "Sesi 1 2018/2019"
-        },
-        {
-          "matric": "2011620686",
-          "name": "AMIRUDDIN BIN AMKAROMI",
-          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
-          "level": "MASTERS",
-          "title": "DEVELOPMENT OF ADAPTIVE CONTROLLED NATURAL GAS TRANSMISSION WATER BATH HEATER USING MATHEMATICAL MODEL",
-          "intake": "Semester 1 2011/2012",
-          "intake_sem": "20114",
-          "role": "MAIN",
-          "main_supervisor": "PROF. IR. DR ABDUL RAHMAN OMAR",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2017/2018"
         },
         {
           "matric": "2014455656",
@@ -17924,7 +17972,7 @@
     "grants_intl_active": 0,
     "grants_natl_completed": 22,
     "grants_natl_active": 2,
-    "pubs_indexed": 46,
+    "pubs_indexed": 47,
     "pubs_other": 67,
     "phd_graduated": 4,
     "phd_ongoing": 3,
@@ -18240,6 +18288,15 @@
         "type": "JOURNAL",
         "group": "INDEXED PUBLICATION",
         "url": "https://www-webofscience-com.ezaccess.remotexs.co/wos/woscc/full-record/WOS:001842675900031"
+      },
+      {
+        "pub_id": 1551747,
+        "ref": "PB/2026/018938",
+        "title": "Eco-Friendly Corrosion Mitigation of AISI 1020 Steel in Alkaline Media Using Arachis Hypogaea Shell Extract: Concentration and Immersion Time Effects",
+        "date": "2026-01-15",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105032472480?origin=resultslist"
       },
       {
         "pub_id": 1529336,
@@ -19365,19 +19422,6 @@
           "graduated_sem": "Sesi 2 2016/2017"
         },
         {
-          "matric": "2012977067",
-          "name": "MUHAMMAD HAFIZUDDIN BIN JUMADIN",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "EFFECT OF THE CARBURIZING PASTE CONCENTRATION ON THE CASE DEPTH OF CARBURIZED LOW CARBON STEEL",
-          "intake": "Semester 2 2012/2013",
-          "intake_sem": "20132",
-          "role": "MAIN",
-          "main_supervisor": "BULAN BINTI ABDULLAH (IR.)(DR.)",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2015/2016"
-        },
-        {
           "matric": "2012570805",
           "name": "RAZMI NOH BIN MOHD RAZALI",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -19389,6 +19433,19 @@
           "main_supervisor": "BULAN BINTI ABDULLAH (DR)",
           "status": "TM",
           "graduated_sem": "Sesi 1 2016/2017"
+        },
+        {
+          "matric": "2012977067",
+          "name": "MUHAMMAD HAFIZUDDIN BIN JUMADIN",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "EFFECT OF THE CARBURIZING PASTE CONCENTRATION ON THE CASE DEPTH OF CARBURIZED LOW CARBON STEEL",
+          "intake": "Semester 2 2012/2013",
+          "intake_sem": "20132",
+          "role": "MAIN",
+          "main_supervisor": "BULAN BINTI ABDULLAH (IR.)(DR.)",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2015/2016"
         },
         {
           "matric": "2010290414",
@@ -24411,19 +24468,6 @@
           "graduated_sem": "Sesi 2 2019/2020"
         },
         {
-          "matric": "2013983197",
-          "name": "KHAIRUNNISA BINTI JOHAR",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "CLASSIFICATION OF BRAIN ACTIVITY USING MUSCLE ACTIVATION MARKER FOR BCI CONTROLLED HAND PROSTHESIS",
-          "intake": "Semester 2 2013/2014",
-          "intake_sem": "20142",
-          "role": "MAIN",
-          "main_supervisor": "DR. NOOR AYUNI BINTI CHE ZAKARIA",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2017/2018"
-        },
-        {
           "matric": "2013831896",
           "name": "NORJASWEEN BINTI ABDUL MALIK",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -24433,6 +24477,19 @@
           "intake_sem": "20134",
           "role": "MAIN",
           "main_supervisor": "HANAFIAH BIN YUSSOF (DR.)",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2017/2018"
+        },
+        {
+          "matric": "2013983197",
+          "name": "KHAIRUNNISA BINTI JOHAR",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "CLASSIFICATION OF BRAIN ACTIVITY USING MUSCLE ACTIVATION MARKER FOR BCI CONTROLLED HAND PROSTHESIS",
+          "intake": "Semester 2 2013/2014",
+          "intake_sem": "20142",
+          "role": "MAIN",
+          "main_supervisor": "DR. NOOR AYUNI BINTI CHE ZAKARIA",
           "status": "TM",
           "graduated_sem": "Sesi 1 2017/2018"
         },
@@ -27716,7 +27773,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 56,
-    "grants_natl_active": 5,
+    "grants_natl_active": 6,
     "pubs_indexed": 189,
     "pubs_other": 110,
     "phd_graduated": 13,
@@ -28403,8 +28460,8 @@
         "title": "STRUCTURAL STABILITY OF NO-FASTENER THERMOPLASTIC COMPOSITE JOINTS WITH CO-CONSOLIDATION AND EPOXY BASED JOINING METHOD VIA EXPERIMENTAL-NUMERICAL APPROACH",
         "year_start": 2026,
         "year_end": 2029,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "169117.00",
         "status": "Active",
@@ -28421,6 +28478,18 @@
         "cost": "3000.00",
         "status": "Active",
         "level": "Private"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GET (038/2026)",
+        "title": "GOVERNING EIGENSYSTEM FORMULATION FOR SLENDER ULTRA-HIGH-PERFORMANCE REINFORCED CONCRETE STRUCTURES UNDER AMBIENT VIBRATION",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
+        "role": "Project Member",
+        "cost": "78800.00",
+        "status": "Active",
+        "level": "National"
       },
       {
         "file_no": "600-RMC/FRGS 5/3 (082/2024)",
@@ -35112,8 +35181,8 @@
     "photo_url": "https://prime.uitm.edu.my/researcher_pics/b24c9e43.png",
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
-    "grants_natl_completed": 13,
-    "grants_natl_active": 1,
+    "grants_natl_completed": 14,
+    "grants_natl_active": 0,
     "pubs_indexed": 20,
     "pubs_other": 20,
     "phd_graduated": 0,
@@ -35123,6 +35192,18 @@
     "consultancy_appointed": 0,
     "consultancy_completed": 0,
     "grants": [
+      {
+        "file_no": "600-RMC/FRGS 5/3 (017/2023)",
+        "title": "SUBSTITUTION MECHANISM OF ZINC ION (ZN2+) IN HYDROXYAPATITE BIOCERAMIC DERIVED FROM FISH BONE WASTE THROUGH GREEN AND SUSTAINABLE APPROACHES",
+        "year_start": 2023,
+        "year_end": 2026,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Principal Investigator",
+        "cost": "82027.00",
+        "status": "Completed",
+        "level": "National"
+      },
       {
         "file_no": "600-RMC/LESTARI SDG-T 5/3 (011/2021)",
         "title": "Granular biogenic calcium phosphate from solid state sintering process for nanomedicine application",
@@ -35277,18 +35358,6 @@
         "role": "Principal Investigator",
         "cost": "80000.00",
         "status": "Completed",
-        "level": "National"
-      },
-      {
-        "file_no": "600-RMC/FRGS 5/3 (017/2023)",
-        "title": "SUBSTITUTION MECHANISM OF ZINC ION (ZN2+) IN HYDROXYAPATITE BIOCERAMIC DERIVED FROM FISH BONE WASTE THROUGH GREEN AND SUSTAINABLE APPROACHES",
-        "year_start": 2023,
-        "year_end": 2026,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
-        "role": "Principal Investigator",
-        "cost": "82027.00",
-        "status": "Active",
         "level": "National"
       }
     ],
@@ -36628,8 +36697,8 @@
         "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "108300.00",
         "status": "Active",
@@ -41109,6 +41178,19 @@
           "graduated_sem": "Sesi 1 2018/2019"
         },
         {
+          "matric": "2014605354",
+          "name": "NOR AZELA BINTI TORMODI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "CHARACTERIZATION AND MODEL UPDATING OF MODAL PARAMETERS OF A RIVETED JOINTS STRUCTURE",
+          "intake": "SESI 1 2014/2015",
+          "intake_sem": "20144",
+          "role": "MAIN",
+          "main_supervisor": "MOHD AZMI BIN YUNUS (IR)(DR.)",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2017/2018"
+        },
+        {
           "matric": "2013729015",
           "name": "NOR IRWAN BIN ABD HALIM",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -41148,17 +41230,17 @@
           "graduated_sem": "Sesi 1 2017/2018"
         },
         {
-          "matric": "2014605354",
-          "name": "NOR AZELA BINTI TORMODI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "matric": "2013614178",
+          "name": "AHMAD IDZWAN BIN YUSUF",
+          "programme": "MASTER OF SCIENCE (CIVIL ENGINEERING)",
           "level": "MASTERS",
-          "title": "CHARACTERIZATION AND MODEL UPDATING OF MODAL PARAMETERS OF A RIVETED JOINTS STRUCTURE",
-          "intake": "SESI 1 2014/2015",
-          "intake_sem": "20144",
+          "title": "Evaluation of Rayleigh Damping Coefficients for Laminated Rubber Bearing Using Modal Analysis",
+          "intake": "Semester 1 2013/2014",
+          "intake_sem": "20134",
           "role": "MAIN",
-          "main_supervisor": "MOHD AZMI BIN YUNUS (IR)(DR.)",
+          "main_supervisor": "NORLIYATI BINTI HAJI MOHD AMIN (DR)",
           "status": "TM",
-          "graduated_sem": "Sesi 2 2017/2018"
+          "graduated_sem": "Sesi 1 2016/2017"
         },
         {
           "matric": "2015497232",
@@ -41198,19 +41280,6 @@
           "main_supervisor": "MOHD AZMI BIN YUNUS (IR)(DR.)",
           "status": "TM",
           "graduated_sem": "Sesi 1 2017/2018"
-        },
-        {
-          "matric": "2013614178",
-          "name": "AHMAD IDZWAN BIN YUSUF",
-          "programme": "MASTER OF SCIENCE (CIVIL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "Evaluation of Rayleigh Damping Coefficients for Laminated Rubber Bearing Using Modal Analysis",
-          "intake": "Semester 1 2013/2014",
-          "intake_sem": "20134",
-          "role": "MAIN",
-          "main_supervisor": "NORLIYATI BINTI HAJI MOHD AMIN (DR)",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2016/2017"
         }
       ],
       "master_ongoing": []
@@ -52092,6 +52161,19 @@
           "graduated_sem": "Sesi 1 2018/2019"
         },
         {
+          "matric": "2015626508",
+          "name": "WAN IMAAN IZHAN BIN WAN ISKANDAR MIRZA",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "\"THE FREQUENCY BASED SUBSTRUCTURING SCHEME FOR THE INVESTIGATION OF THE\r\nDYNAMIC BEHAVIOUR OF A STRUCTURE WITH BOLTED JOINTS\"",
+          "intake": "SESI 1 2015/2016",
+          "intake_sem": "20154",
+          "role": "MAIN",
+          "main_supervisor": "MUHAMAD NORHISHAM BIN ABDUL RANI (DR.)",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2016/2017"
+        },
+        {
           "matric": "2015497232",
           "name": "AHMAD BURHANI BIN AHMAD BASRI",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -52116,19 +52198,6 @@
           "main_supervisor": "NORLIYATI BINTI HAJI MOHD AMIN (DR)",
           "status": "TM",
           "graduated_sem": "Sesi 1 2016/2017"
-        },
-        {
-          "matric": "2015626508",
-          "name": "WAN IMAAN IZHAN BIN WAN ISKANDAR MIRZA",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "\"THE FREQUENCY BASED SUBSTRUCTURING SCHEME FOR THE INVESTIGATION OF THE\r\nDYNAMIC BEHAVIOUR OF A STRUCTURE WITH BOLTED JOINTS\"",
-          "intake": "SESI 1 2015/2016",
-          "intake_sem": "20154",
-          "role": "MAIN",
-          "main_supervisor": "MUHAMAD NORHISHAM BIN ABDUL RANI (DR.)",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2016/2017"
         }
       ],
       "master_ongoing": []
@@ -53457,8 +53526,8 @@
         "title": "LOW-COST GRAPHENE QUANTUM DOTS NANOFLUID THERMOELECTRIC SYSTEM FOR WASTE HEAT RECOVERY IN CARBON-NEUTRAL STEEL MANUFACTURING",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "136500.00",
         "status": "Active",
@@ -54224,7 +54293,7 @@
     "grants_intl_active": 0,
     "grants_natl_completed": 6,
     "grants_natl_active": 0,
-    "pubs_indexed": 12,
+    "pubs_indexed": 13,
     "pubs_other": 1,
     "phd_graduated": 0,
     "phd_ongoing": 0,
@@ -54307,6 +54376,15 @@
       }
     ],
     "publications": [
+      {
+        "pub_id": 1549820,
+        "ref": "PB/2026/017014",
+        "title": "Data-Driven Design of Fuzzy Membership Functions for Intelligent Irrigation Systems",
+        "date": "2026-10-19",
+        "type": "PROCEEDING",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://www-scopus-com.ezaccess.remotexs.co/pages/publications/105056791537?origin=resultslist"
+      },
       {
         "pub_id": 1534726,
         "ref": "PB/2026/001971",
@@ -55801,8 +55879,8 @@
         "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Principal Investigator",
         "cost": "108300.00",
         "status": "Active",
@@ -56454,8 +56532,8 @@
     "photo_url": "https://expert.uitm.edu.my/assets/images/profile_default.png",
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
-    "grants_natl_completed": 23,
-    "grants_natl_active": 1,
+    "grants_natl_completed": 24,
+    "grants_natl_active": 0,
     "pubs_indexed": 36,
     "pubs_other": 44,
     "phd_graduated": 2,
@@ -56465,6 +56543,18 @@
     "consultancy_appointed": 0,
     "consultancy_completed": 3,
     "grants": [
+      {
+        "file_no": "600-RMC/FRGS 5/3 (017/2023)",
+        "title": "SUBSTITUTION MECHANISM OF ZINC ION (ZN2+) IN HYDROXYAPATITE BIOCERAMIC DERIVED FROM FISH BONE WASTE THROUGH GREEN AND SUSTAINABLE APPROACHES",
+        "year_start": 2023,
+        "year_end": 2026,
+        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
+        "grant_code": "FRGS",
+        "role": "Project Member",
+        "cost": "82027.00",
+        "status": "Completed",
+        "level": "National"
+      },
       {
         "file_no": "100-TNCPI/PRI 16/6/2 (031/2022)",
         "title": "DEVELOPMENT OF CORROSION RESISTANT CO-NI-FE COATING PRODUCT FOR PIPING WORK",
@@ -56740,18 +56830,6 @@
         "cost": "0.00",
         "status": "Completed",
         "level": "Self-Funded"
-      },
-      {
-        "file_no": "600-RMC/FRGS 5/3 (017/2023)",
-        "title": "SUBSTITUTION MECHANISM OF ZINC ION (ZN2+) IN HYDROXYAPATITE BIOCERAMIC DERIVED FROM FISH BONE WASTE THROUGH GREEN AND SUSTAINABLE APPROACHES",
-        "year_start": 2023,
-        "year_end": 2026,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
-        "role": "Project Member",
-        "cost": "82027.00",
-        "status": "Active",
-        "level": "National"
       }
     ],
     "publications": [
@@ -57508,19 +57586,6 @@
       "phd_ongoing": [],
       "master_graduated": [
         {
-          "matric": "2015506857",
-          "name": "AIN ATHIRAH BINTI ROZALI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "THE ELECTROCHEMICAL BEHAVIOUR OF METALLIC BIOMATERIALS IN SIMULATED HUMAN BODY FLUID",
-          "intake": "SESI 2 2015/2016",
-          "intake_sem": "20162",
-          "role": "MAIN",
-          "main_supervisor": "DR. NIK ROZLIN BINTI NIK MOHD MASDEK",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2021/2022"
-        },
-        {
           "matric": "2017814302",
           "name": "NABILA NUJAIMI BINTI AB.BASIR",
           "programme": "MASTER OF SCIENCE (MATERIAL SCIENCE AND TECHNOLOGY)",
@@ -57530,6 +57595,19 @@
           "intake_sem": "20174",
           "role": "MAIN",
           "main_supervisor": "TS. DR. ROSMAMUHAMADANI BIN RAMLI",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2021/2022"
+        },
+        {
+          "matric": "2015506857",
+          "name": "AIN ATHIRAH BINTI ROZALI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "THE ELECTROCHEMICAL BEHAVIOUR OF METALLIC BIOMATERIALS IN SIMULATED HUMAN BODY FLUID",
+          "intake": "SESI 2 2015/2016",
+          "intake_sem": "20162",
+          "role": "MAIN",
+          "main_supervisor": "DR. NIK ROZLIN BINTI NIK MOHD MASDEK",
           "status": "TM",
           "graduated_sem": "Sesi 1 2021/2022"
         }
@@ -58817,19 +58895,6 @@
           "graduated_sem": "Sesi 2 2023/2024"
         },
         {
-          "matric": "2017833426",
-          "name": "NABILL BIN HIDZIR PAUZI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "DESIGN AND DEVELOPMENT OF RADIAL ARM BOARD",
-          "intake": "SESI 1 2017/2018",
-          "intake_sem": "20174",
-          "role": "MAIN",
-          "main_supervisor": "IR. DR. NOOR AZLINA BINTI MOHD SALLEH",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2020/2021"
-        },
-        {
           "matric": "2015267258",
           "name": "ARGUSTINA BINTI ZAINUDDIN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -58841,6 +58906,19 @@
           "main_supervisor": "DR. NOOR AZLINA BINTI MOHD SALLEH",
           "status": "TM",
           "graduated_sem": "Sesi 2 2019/2020"
+        },
+        {
+          "matric": "2017833426",
+          "name": "NABILL BIN HIDZIR PAUZI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "DESIGN AND DEVELOPMENT OF RADIAL ARM BOARD",
+          "intake": "SESI 1 2017/2018",
+          "intake_sem": "20174",
+          "role": "MAIN",
+          "main_supervisor": "IR. DR. NOOR AZLINA BINTI MOHD SALLEH",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2020/2021"
         },
         {
           "matric": "2017907247",
@@ -62166,19 +62244,6 @@
           "graduated_sem": null
         },
         {
-          "matric": "2025836472",
-          "name": "MOHAMAD HAZMAN BIN HALIM",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "A PREDICTIVE FRAMEWORK FOR NONLINEAR STATIC AND DYNAMIC STIFFNESS ASSESSMENT OF RAILWAY RAIL PADS USING FINITE ELEMENT ANALYSIS",
-          "intake": "SESSION 1 2025/2026",
-          "intake_sem": "20254",
-          "role": "MAIN",
-          "main_supervisor": "ABDUL MALEK BIN ABDUL WAHAB",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2025361929",
           "name": "MOHAMAD ADLIN BIN BADARUDIN",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -62201,6 +62266,19 @@
           "intake_sem": "20224",
           "role": "MAIN",
           "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2025836472",
+          "name": "MOHAMAD HAZMAN BIN HALIM",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "A PREDICTIVE FRAMEWORK FOR NONLINEAR STATIC AND DYNAMIC STIFFNESS ASSESSMENT OF RAILWAY RAIL PADS USING FINITE ELEMENT ANALYSIS",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "ABDUL MALEK BIN ABDUL WAHAB",
           "status": "SM",
           "graduated_sem": null
         }
@@ -65608,7 +65686,7 @@
     "grants_intl_completed": 0,
     "grants_intl_active": 0,
     "grants_natl_completed": 37,
-    "grants_natl_active": 3,
+    "grants_natl_active": 4,
     "pubs_indexed": 62,
     "pubs_other": 117,
     "phd_graduated": 4,
@@ -66071,6 +66149,18 @@
         "grant_code": "MOSTI",
         "role": "Principal Investigator",
         "cost": "300000.00",
+        "status": "Active",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GOV (069/2026)",
+        "title": "KAJIAN  AWAL KEPERLUAN KOMPETENSI DAN KESEDIAAN KEPIMPINAN BAKAL NAIB CANSELOR  (NC) DAN TIMBALAN NAIB CANSELOR (TNC) UNIVERSITI AWAM MALAYSIA : KE ARAH PEMBANGUNAN KERANGKA KOMPETENSI DAN LATIHAN PRA-PELANTIKAN",
+        "year_start": 2026,
+        "year_end": 2027,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "35000.00",
         "status": "Active",
         "level": "National"
       },
@@ -76295,19 +76385,6 @@
           "graduated_sem": "Sesi 2 2023/2024"
         },
         {
-          "matric": "2020674062",
-          "name": "MUHAMMAD HAZIQ BIN NOOR AKASHAH",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "SYNTHESIS OF 3D HYDROGEL GRAPHENE QUANTUM DOTS NANOCOMPOSITES MODIFIED FIBRE OPTIC FOR BIOSENSORS APPLICATION",
-          "intake": "SESI 1 2020/2021",
-          "intake_sem": "20204",
-          "role": "MAIN",
-          "main_supervisor": "DR. SITI RABIZAH BINTI MAKHSIN",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2022/2023"
-        },
-        {
           "matric": "2019868464",
           "name": "NUR LILI SURAYA BINTI NGADIMAN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -76317,6 +76394,19 @@
           "intake_sem": "20194",
           "role": "MAIN",
           "main_supervisor": "IR.TS.DR ROZINA BINTI ABDUL RANI",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2022/2023"
+        },
+        {
+          "matric": "2020674062",
+          "name": "MUHAMMAD HAZIQ BIN NOOR AKASHAH",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "SYNTHESIS OF 3D HYDROGEL GRAPHENE QUANTUM DOTS NANOCOMPOSITES MODIFIED FIBRE OPTIC FOR BIOSENSORS APPLICATION",
+          "intake": "SESI 1 2020/2021",
+          "intake_sem": "20204",
+          "role": "MAIN",
+          "main_supervisor": "DR. SITI RABIZAH BINTI MAKHSIN",
           "status": "TM",
           "graduated_sem": "Sesi 1 2022/2023"
         }
@@ -77218,8 +77308,8 @@
         "title": "UNVEILING MECHANISMS GOVERNING ELECTROTRIBOLOGICAL BEHAVIOUR OF NANO- ENHANCED E-FLUIDS FOR EV POWERTRAINS",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "108300.00",
         "status": "Active",
@@ -80036,7 +80126,7 @@
     "service_date": "04-January-2019",
     "h_scopus": 8,
     "h_wos": 6,
-    "h_gs": 9,
+    "h_gs": 10,
     "scopus_id": "48761634100",
     "scholar_id": "https://scholar.google.com/citations?user=YhnxmA0AAAAJ&hl=en",
     "orcid": "https://orcid.org/0000-0002-3458-9592",
@@ -80044,7 +80134,7 @@
     "grants_intl_completed": 1,
     "grants_intl_active": 0,
     "grants_natl_completed": 8,
-    "grants_natl_active": 3,
+    "grants_natl_active": 4,
     "pubs_indexed": 29,
     "pubs_other": 11,
     "phd_graduated": 0,
@@ -80167,10 +80257,22 @@
         "title": "LOW-COST GRAPHENE QUANTUM DOTS NANOFLUID THERMOELECTRIC SYSTEM FOR WASTE HEAT RECOVERY IN CARBON-NEUTRAL STEEL MANUFACTURING",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "136500.00",
+        "status": "Active",
+        "level": "National"
+      },
+      {
+        "file_no": "UiTM.800-3/2 GOV (059/2026)",
+        "title": "ENHANCING CHILLER PERFORMANCE USING GRAPHENE OXIDE (GO) NANOFLUID",
+        "year_start": 2026,
+        "year_end": 2028,
+        "grant_name": "OTHER GRANTS",
+        "grant_code": "OTHER GRANTS",
+        "role": "Project Member",
+        "cost": "360000.00",
         "status": "Active",
         "level": "National"
       },
@@ -80578,6 +80680,19 @@
           "graduated_sem": null
         },
         {
+          "matric": "2026164135",
+          "name": "MUHAMMAD FARHAN HAFIZ BIN MOHAMAD MUNIR",
+          "programme": "DOCTOR OF PHILOSOPHY (CIVIL ENGINEERING)",
+          "level": "PHD",
+          "title": "DEVELOPMENT AND PREDICTIVE EVALUATION OF GRAPHENE OXIDE–MODIFIED CEMENTITIOUS REPAIR SYSTEMS FOR STIFFNESS RECOVERY IN DAMAGED REINFORCED CONCRETE STRUCTURES USING VIBRATION-BASED ANALYSIS",
+          "intake": "SESI 2 2025/2026",
+          "intake_sem": "20262",
+          "role": "MAIN",
+          "main_supervisor": "SAKHIAH BINTI ABDUL KUDUS",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
           "matric": "2025637042",
           "name": "NORJASWEEN ABDUL MALIK",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -80600,19 +80715,6 @@
           "intake_sem": "20254",
           "role": "MAIN",
           "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
-          "matric": "2026164135",
-          "name": "MUHAMMAD FARHAN HAFIZ BIN MOHAMAD MUNIR",
-          "programme": "DOCTOR OF PHILOSOPHY (CIVIL ENGINEERING)",
-          "level": "PHD",
-          "title": "DEVELOPMENT AND PREDICTIVE EVALUATION OF GRAPHENE OXIDE–MODIFIED CEMENTITIOUS REPAIR SYSTEMS FOR STIFFNESS RECOVERY IN DAMAGED REINFORCED CONCRETE STRUCTURES USING VIBRATION-BASED ANALYSIS",
-          "intake": "SESI 2 2025/2026",
-          "intake_sem": "20262",
-          "role": "MAIN",
-          "main_supervisor": "SAKHIAH BINTI ABDUL KUDUS",
           "status": "SM",
           "graduated_sem": null
         }
@@ -82169,9 +82271,9 @@
     "position": "PROFESOR MADYA",
     "department": "FAKULTI KEJURUTERAAN MEKANIKAL",
     "service_date": "03-June-2002",
-    "h_scopus": 6,
+    "h_scopus": 8,
     "h_wos": 7,
-    "h_gs": 9,
+    "h_gs": 12,
     "scopus_id": "24437783100",
     "scholar_id": null,
     "orcid": "http://orcid.org/0000-0003-4128-5850",
@@ -83643,8 +83745,8 @@
         "title": "LOW-COST GRAPHENE QUANTUM DOTS NANOFLUID THERMOELECTRIC SYSTEM FOR WASTE HEAT RECOVERY IN CARBON-NEUTRAL STEEL MANUFACTURING",
         "year_start": 2026,
         "year_end": 2028,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
+        "grant_name": "GERAN PENYELIDIKAN EKSPLORATORI DAN TRANSFORMATIF (GET)",
+        "grant_code": "GET",
         "role": "Project Member",
         "cost": "136500.00",
         "status": "Active",
@@ -84628,19 +84730,6 @@
       ],
       "phd_ongoing": [
         {
-          "matric": "2023564559",
-          "name": "SITI UMRAH BINTI ZAINAL",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "INFLUENCE OF TRIPLY PERIODIC MINIMAL SURFACES (TPMS) LATTICE DESIGN ON CARBON CAPTURE PERFORMANCE OF DIRECT AIR CAPTURE (DAC) SYSTEM",
-          "intake": "SESSION 2 2022/2023",
-          "intake_sem": "20232",
-          "role": "MAIN",
-          "main_supervisor": "MOHD SHAHRIMAN BIN ADENAN",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2023257676",
           "name": "TAJUL FARHAN B. TAMIMUDDIN",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -84650,6 +84739,19 @@
           "intake_sem": "20234",
           "role": "MAIN",
           "main_supervisor": "WAN AHMAD NAJMI BIN WAN MOHAMED",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2023564559",
+          "name": "SITI UMRAH BINTI ZAINAL",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "INFLUENCE OF TRIPLY PERIODIC MINIMAL SURFACES (TPMS) LATTICE DESIGN ON CARBON CAPTURE PERFORMANCE OF DIRECT AIR CAPTURE (DAC) SYSTEM",
+          "intake": "SESSION 2 2022/2023",
+          "intake_sem": "20232",
+          "role": "MAIN",
+          "main_supervisor": "MOHD SHAHRIMAN BIN ADENAN",
           "status": "SM",
           "graduated_sem": null
         },
@@ -85187,19 +85289,6 @@
       ],
       "master_ongoing": [
         {
-          "matric": "2026121797",
-          "name": "FAREEZ BIN AHMAD TAUPIQ NASRI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "MULTI-LEVEL OPTIMIZATION OF LOCAL AND GLOBAL MOTION PLANNING FOR AUTONOMOUS NAVIGATION IN OIL PALM PLANTATION",
-          "intake": "SESI 2 2025/2026",
-          "intake_sem": "20262",
-          "role": "MAIN",
-          "main_supervisor": "WAN NURSHAZWANI BINTI WAN ZAKARIA",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2026928549",
           "name": "WAN ZAHRA' MARDIAH BINTI AMRAN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -85233,6 +85322,19 @@
           "title": "SLAM BASED AUTONMOUS LOCALIZATION AND NAVIGATION FOR LOOSE FRUIT COLLECTOR IN OIL PALM PLANTATION",
           "intake": "SESSION 2 2023/2024",
           "intake_sem": "20242",
+          "role": "MAIN",
+          "main_supervisor": "WAN NURSHAZWANI BINTI WAN ZAKARIA",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2026121797",
+          "name": "FAREEZ BIN AHMAD TAUPIQ NASRI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "MULTI-LEVEL OPTIMIZATION OF LOCAL AND GLOBAL MOTION PLANNING FOR AUTONOMOUS NAVIGATION IN OIL PALM PLANTATION",
+          "intake": "SESI 2 2025/2026",
+          "intake_sem": "20262",
           "role": "MAIN",
           "main_supervisor": "WAN NURSHAZWANI BINTI WAN ZAKARIA",
           "status": "SM",
@@ -88494,544 +88596,6 @@
     }
   },
   {
-    "slug": "zainoor",
-    "name": "ZAINOOR HAILMEE BIN SOLIHIN",
-    "email": "zainoor@uitm.edu.my",
-    "position": "PENSYARAH KANAN",
-    "department": "FAKULTI KEJURUTERAAN MEKANIKAL",
-    "service_date": "02-April-2009",
-    "h_scopus": 19,
-    "h_wos": 3,
-    "h_gs": 4,
-    "scopus_id": "55899574200",
-    "scholar_id": null,
-    "orcid": null,
-    "photo_url": "https://prime.uitm.edu.my/researcher_pics/GMuQKjSn.jpg",
-    "grants_intl_completed": 0,
-    "grants_intl_active": 0,
-    "grants_natl_completed": 7,
-    "grants_natl_active": 0,
-    "pubs_indexed": 14,
-    "pubs_other": 13,
-    "phd_graduated": 0,
-    "phd_ongoing": 4,
-    "master_graduated": 1,
-    "master_ongoing": 1,
-    "consultancy_appointed": 0,
-    "consultancy_completed": 8,
-    "grants": [
-      {
-        "file_no": "600-RMC/FRGS 5/3 (048/2022)",
-        "title": "CHARACTERIZATION OF DISPERSED-CONTINUOUS PHASE INTERACTIONS OF CRYO-CO2 FLOW UNDER CRYO-COOLING STRATEGY FOR HIGH-SPEED MILLING PROCESS",
-        "year_start": 2022,
-        "year_end": 2025,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
-        "role": "Project Member",
-        "cost": "148296.00",
-        "status": "Completed",
-        "level": "National"
-      },
-      {
-        "file_no": "600-RMC/KEPU 5/3 (014/2021)",
-        "title": "An Empirical Correlation of Thermally Enhanced Thermoelectric Heat Exchange with Metal Foam Plates for Harnessing Low-Grade Waste Heat",
-        "year_start": 2021,
-        "year_end": 2024,
-        "grant_name": "UITM RESEARCH ENTITY COLLABORATION GRANT",
-        "grant_code": "KEPU",
-        "role": "Project Member",
-        "cost": "40000.00",
-        "status": "Completed",
-        "level": "University"
-      },
-      {
-        "file_no": "600-RMC/MyRA 5/3/LESTARI (124/2020)",
-        "title": "The Effects of Moisture Content During Manufacturing on the Properties of Kenaf Epoxy Composites",
-        "year_start": 2020,
-        "year_end": 2024,
-        "grant_name": "LESTARI",
-        "grant_code": "LESTARI",
-        "role": "Project Member",
-        "cost": "20000.00",
-        "status": "Completed",
-        "level": "University"
-      },
-      {
-        "file_no": "600-IRMI/DANA 5/3/REI (003/2018)",
-        "title": "AUTOMOTIVE EXHAUST HEAT RECOVERY USING THERMOELECTRIC GENERATORS",
-        "year_start": 2018,
-        "year_end": 2021,
-        "grant_name": "RESEARCH ENTITY INITIATIVE",
-        "grant_code": "REI",
-        "role": "Project Member",
-        "cost": "32000.00",
-        "status": "Completed",
-        "level": "University"
-      },
-      {
-        "file_no": "600-RMI/ST/FRGS 5/3/Fst (38/2011)",
-        "title": "Parametric Theory Investigation Of Green Tower Using Solar Oven As A Heat Collector",
-        "year_start": 2011,
-        "year_end": 2013,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
-        "role": "Principal Investigator",
-        "cost": "132000.00",
-        "status": "Completed",
-        "level": "National"
-      },
-      {
-        "file_no": "600-RMI/ST/DANA 5/3/Dst (256/2009)",
-        "title": "The Characterisation Of Potential Solar Thermal In The Development Of Solar Oven In The Malaysia Climate",
-        "year_start": 2010,
-        "year_end": 2011,
-        "grant_name": "EXCELLENCE FUND",
-        "grant_code": "DKCM",
-        "role": "Principal Investigator",
-        "cost": "5000.00",
-        "status": "Completed",
-        "level": "University"
-      },
-      {
-        "file_no": "600-RMI/ST/FRGS 5/3/Fst (125/2010)",
-        "title": "New Configuration Of Meso-scale Hollow Cone Rocket Injectors For Improved Swirling Flow Characteristics",
-        "year_start": 2010,
-        "year_end": 2012,
-        "grant_name": "FUNDAMENTAL RESEARCH GRANT SCHEME",
-        "grant_code": "FRGS",
-        "role": "Project Member",
-        "cost": "40000.00",
-        "status": "Completed",
-        "level": "National"
-      }
-    ],
-    "publications": [
-      {
-        "pub_id": 1513201,
-        "ref": "PB/2025/004677",
-        "title": "Tribological Analysis of Treated Recycled  Vegetable Oil-Based Lubricants for MQL  Machining",
-        "date": "2025-03-01",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-105006911313&origin=resultslist&sort=plf-f&src=s&sot=b&sdt=b&s=TITLE-ABS-KEY%28Tribological+Analysis+of+Treated+Recycled+Vegetable%29"
-      },
-      {
-        "pub_id": 1513309,
-        "ref": "PB/2025/004785",
-        "title": "The SiO2:TiO2 hybrid biodegradable nanolubricant for sustainable machining: The stability, thermo-physical and tribology perspectives",
-        "date": "2025-02-26",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001444871200001"
-      },
-      {
-        "pub_id": 1509062,
-        "ref": "PB/2025/000541",
-        "title": "A computational fluid dynamics analysis of cryo-CO2 flow and thermal  behaviour in high-speed milling process",
-        "date": "2025-01-03",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001410305100001"
-      },
-      {
-        "pub_id": 1509059,
-        "ref": "PB/2025/000538",
-        "title": "Predictive Model and Optimisation of MQL Mist Flow Velocity Through CFD Analysis",
-        "date": "2024-12-29",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001419206000006"
-      },
-      {
-        "pub_id": 1490088,
-        "ref": "PB/2024/003915",
-        "title": "Low Velocity Impact Response of Kenaf/Epoxy Composites Exposed to Corrosive Solutions",
-        "date": "2024-04-15",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85191598650&origin=resultslist&sort=plf-f&src=s&sid=53280294c74a33fdd06519485b65d806&sot=b&sdt=b&s=TITLE-ABS-KEY%28Low+Velocity+Impact+Response+of+Kenaf%2FEpoxy+Composites+Exposed+to+Corrosive+Solutions%29&sl=100&sessionSearchId=53280294c74a33fdd06519485b65d806&relpos=0"
-      },
-      {
-        "pub_id": 1483793,
-        "ref": "PB/2023/018535",
-        "title": "Tensile properties and dynamic mechanical analysis of kenaf/epoxy composites",
-        "date": "2024-03-30",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001207222800003"
-      },
-      {
-        "pub_id": 1489165,
-        "ref": "PB/2024/002992",
-        "title": "Mesh Independence Study on CFD  for Cryo-CO2 Cooling Strategy",
-        "date": "2024-01-15",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85187944678&origin=resultslist&sort=plf-f&src=s&sid=a040973c47db9abea80a156f6a47cbb8&sot=b&sdt=b&s=TITLE-ABS-KEY%28Mesh+Independence+Study+on+CFD++for+Cryo-CO2+Cooling+Strategy%29&sl=76&sessionSearchId=a040973c47db9abea80a156f6a47cbb8&relpos=0"
-      },
-      {
-        "pub_id": 1484204,
-        "ref": "PB/2023/018943",
-        "title": "Characterization of Rubber Degradation in a Brake Wheel Cylinder under Cyclic Loading",
-        "date": "2023-11-15",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85182243271&origin=resultslist&sort=plf-f&src=s&sid=b4d9bb7fdfeffc936e0402557d7090ac&sot=b&sdt=b&s=TITLE-ABS-KEY%28Characterization+of+Rubber+Degradation+in+a+Brake+Wheel+Cylinder+under+Cyclic+Loading%29&sl=112&sessionSearchId=b4d9bb7fdfeffc936e0402557d7090ac&relpos=0"
-      },
-      {
-        "pub_id": 1477607,
-        "ref": "PB/2023/012429",
-        "title": "The analysis of grid independence study in continuous disperse of MQL  delivery system",
-        "date": "2023-09-28",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001138189000006"
-      },
-      {
-        "pub_id": 1460601,
-        "ref": "PB/2022/151170",
-        "title": "Validation of MQL Delivery System Through Simulation by Computational Fluid Dynamics (CFD) Analysis",
-        "date": "2023-06-01",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-webofscience-com.ezaccess.library.uitm.edu.my/wos/woscc/full-record/WOS:001018422200009"
-      },
-      {
-        "pub_id": 1454142,
-        "ref": "PB/2022/144763",
-        "title": "Analysis Of Palm Waste Boiler Performance  Via Numerical Modelling",
-        "date": "2022-04-08",
-        "type": "PROCEEDING",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85128576539&origin=resultslist&sort=plf-f&src=s&st1=%22Analysis+Of+Palm+Waste+Boiler+Performance+Via+Numerical+Modelling%22&sid=2a7c778f7a4322ba655577aeb0e7c859&sot=b&sdt=b&sl=82&s=TITLE-ABS-KEY%28%22Analysis+Of+Palm+Waste+Boiler+Performance+Via+Numerical+Modelling%22%29&relpos=0&citeCnt=0&searchTerm="
-      },
-      {
-        "pub_id": 1127059,
-        "ref": "PB/2018/089280",
-        "title": "The Study of Water Media in Green Tower's Solar Collector",
-        "date": "2018-11-11",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85056805599&origin=resultslist"
-      },
-      {
-        "pub_id": 1127055,
-        "ref": "PB/2018/089276",
-        "title": "Design and simulation of a rectangular solar collector for the Green Tower development",
-        "date": "2018-03-15",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85052599391&origin=resultslist&sort=plf-f&src=s&st1=Design+and+Simulation+of+a+Rectangular+Solar+Collector+for+the+Green+Tower+Development&st2=&sid=451801200c8e50a29e0e045409a92118&sot=b&sdt=b&sl=101&s=TITLE-ABS-KEY%28Design+and+Simulation+of+a+Rectangular+Solar+Collector+for+the+Green+Tower+Development%29&relpos=0&citeCnt=0&searchTerm="
-      },
-      {
-        "pub_id": 1410254,
-        "ref": "PB/2013/049536",
-        "title": "Theoretical and Experimental Analysis of Double Layer Quintuple Solar Oven",
-        "date": "2013-09-03",
-        "type": "JOURNAL",
-        "group": "INDEXED PUBLICATION",
-        "url": "http://www.scopus.com/record/display.url?eid=2-s2.0-84886256177&origin=resultslist&sort=plf-f&src=s&st1=wisnoe&nlo=&nlr=&nls=&sid=53A792DD6928B166B78A43E6E02A3937.euC1gMODexYlPkQec4u1Q%3a100&sot=b&sdt=b&sl=19&s=AUTHOR-NAME%28wisnoe%29&relpos=6&relpos=6&citeCnt=0&searchTerm=AUTHOR-NAME%28wisnoe%29"
-      },
-      {
-        "pub_id": 1518588,
-        "ref": "PB/2025/010052",
-        "title": "COOLTHERMOTRACK: BRIDGING THEORY AND PRACTICE IN REFRIGERATION CYCLE LEARNING AND CHILLER SYSTEM OPERATION",
-        "date": "2025-08-18",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1513111,
-        "ref": "PB/2025/004587",
-        "title": "Development and Performance Analysis of Treated Recycled Palm Oil-Based Lubricants for GREEN Machining",
-        "date": "2025-05-28",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1513159,
-        "ref": "PB/2025/004635",
-        "title": "ECODOOR: PIONEERING SUSTAINABLE BATHROOM SOLUTIONS WITH RICE HUSK BIOCOMPOSITE",
-        "date": "2025-05-28",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1513168,
-        "ref": "PB/2025/004644",
-        "title": "ECO SMART CRYO CO2 COOLING THROUGH CFD POWERED OPTIMIZATION FOR HIGH SPEED MILLING",
-        "date": "2025-05-28",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1512254,
-        "ref": "PB/2025/003730",
-        "title": "GREEN GATEWAY: INNOVATIVE SUSTAINABLE BATHROOM DOOR WITH RICE HUSK",
-        "date": "2025-03-08",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1513113,
-        "ref": "PB/2025/004589",
-        "title": "Development of Treated Recycled Palm Oil-Based Lubricants for MQL Machining",
-        "date": "2025-02-01",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1480093,
-        "ref": "PB/2023/014901",
-        "title": "RESILIENT DOORWAYS: A FUSION OF PLASTIC WASTE AND RICE HUSK FOR SUSTAINABLE LIVING",
-        "date": "2023-10-18",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1480082,
-        "ref": "PB/2023/014890",
-        "title": "SUSTAINABILITY IS NECESSSARY: TRANSFORMING WASTE TO SUSTAINABLE BATHROOM DOOR",
-        "date": "2023-08-14",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": null
-      },
-      {
-        "pub_id": 1144693,
-        "ref": "PB/2019/106914",
-        "title": "An Educational Kit For Visualizing And Measuring The Coriolis Effect",
-        "date": "2019-09-14",
-        "type": "EXHIBITION",
-        "group": "OTHER PUBLICATIONS",
-        "url": ""
-      },
-      {
-        "pub_id": 1419182,
-        "ref": "PB/2015/058464",
-        "title": "Experimental Field Study of Green Tower Setup",
-        "date": "2015-03-31",
-        "type": "JOURNAL",
-        "group": "OTHER PUBLICATIONS",
-        "url": ""
-      },
-      {
-        "pub_id": 1414053,
-        "ref": "PB/2014/053335",
-        "title": "An experimental metal material as heat absorbent material in the solar oven",
-        "date": "2014-07-01",
-        "type": "JOURNAL",
-        "group": "OTHER PUBLICATIONS",
-        "url": ""
-      },
-      {
-        "pub_id": 1332228,
-        "ref": "PB/2010/024773",
-        "title": "The Influence of Malaysian Climate in Varying the\nTemperatures on the Solar Oven Performance",
-        "date": "2010-12-02",
-        "type": "PROCEEDING",
-        "group": "OTHER PUBLICATIONS",
-        "url": ""
-      },
-      {
-        "pub_id": 1332305,
-        "ref": "PB/2009/024850",
-        "title": "The Effect of Temperature on the Extraction Rate of Palm Pressed Fiber Residue Using Press Machine",
-        "date": "2009-06-24",
-        "type": "PROCEEDING",
-        "group": "OTHER PUBLICATIONS",
-        "url": ""
-      }
-    ],
-    "supervision": {
-      "phd_graduated": [],
-      "phd_ongoing": [
-        {
-          "matric": "2025747229",
-          "name": "AMIRA SHAHIRAH BINTI MALEK AMIR AZMIN",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "THERMAL MANAGEMENT IMPROVEMENT USING NANOFLUIDS",
-          "intake": "SESSION 2 2024/2025",
-          "intake_sem": "20252",
-          "role": "MAIN",
-          "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
-          "matric": "2024107301",
-          "name": "NURLISA BINTI HAMZAN",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "HEAT DISSIPATION INTENSIFICATION MECHANISM OF SIO? : TIO? BIODEGRADABLE NANOLUBRICANT IN MINIMUM QUANTITY LUBRICATION TEXTURED TOOL",
-          "intake": "SESSION 2 2023/2024",
-          "intake_sem": "20242",
-          "role": "MAIN",
-          "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
-          "matric": "2024889052",
-          "name": "KHAIRUL NURLIYANA BINTI KHAIRUL SALLEH",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "HEAT TRANSFER AND TRIBOLOGY ADVANCEMENT  IN HYBRID TIO2:SIO2 IN BIODEGRADABLE  NANOLUBE",
-          "intake": "SESSION 1 2024/2025",
-          "intake_sem": "20244",
-          "role": "MAIN",
-          "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
-          "matric": "2023144855",
-          "name": "NURUL HUDA BINTI ABDUL AZID",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "AL2O3:SIO2 NANOLUBES FOR HIGH SPEED CRYO- MQL MACHINING",
-          "intake": "SESSION 2 2022/2023",
-          "intake_sem": "20232",
-          "role": "MAIN",
-          "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
-          "status": "TG",
-          "graduated_sem": null
-        }
-      ],
-      "master_graduated": [
-        {
-          "matric": "2021238094",
-          "name": "ZULAIKA BINTI ZULKIFLI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "\"OPTIMISING TRCO MINIMUM QUANTITY LUBRICANT (MQL) PARAMETERS: A SIMULATION STUDY OF MIST FLOW VELOCITY AND DISTANCE\"",
-          "intake": "SESI 1 2021/2022",
-          "intake_sem": "20214",
-          "role": "MAIN",
-          "main_supervisor": "NURUL HAYATI BINTI ABDUL HALIM",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2024/2025"
-        }
-      ],
-      "master_ongoing": [
-        {
-          "matric": "2024886132",
-          "name": "AHMAD AMIRUL HAKIM BIN SALMAN",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "COMBINED SIMULATION AND EXPERIMENTAL ANALYSIS OF SPRAY CHARACTERISTICS IN MINIMUM QUANTITY LUBRICATION (MQL) FOR HIGH-SPEED MILLING APPLICATION",
-          "intake": "SESSION 1 2024/2025",
-          "intake_sem": "20244",
-          "role": "MAIN",
-          "main_supervisor": "NURUL HAYATI BINTI ABDUL HALIM",
-          "status": "SM",
-          "graduated_sem": null
-        }
-      ]
-    },
-    "consultancy": {
-      "appointed": [],
-      "completed": [
-        {
-          "file_no": "20240104011",
-          "title": "TRAINING CONSULTANT BAGI PERALATAN MARCET BOILER DI POLITEKNIK TUN SYED NASIR, PAGOH, JOHOR",
-          "client": "MH DELIMA SDN BHD",
-          "type": "TRAINING",
-          "role": "HEAD",
-          "cost_rm": 1000,
-          "year_start": 2023,
-          "year_end": 2023,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20230526005",
-          "title": "CADANGAN PEMBANGUNAN LOT PERNIAGAAN DAN KIOSK           KEPADA PENIAGA-PENIAGA KECIL, NAIK TARAF LANDSKAP DAN PENCAHAYAAN SERTA KERJA-KERJA BERKAITAN DI BANDAR MACHANG-PAKEJ 2",
-          "client": "GHAZALI HAMZAH RESOURCES",
-          "type": "PROFESSIONAL SERVICES",
-          "role": "MEMBER",
-          "cost_rm": 27500,
-          "year_start": 2023,
-          "year_end": 2023,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20240104009",
-          "title": "ENERGY AUDIT FOR KEWPIE MALAYSIA SDN BHD",
-          "client": "TECHIKARA ENGINEERING SDN BHD",
-          "type": "PROFESSIONAL SERVICES",
-          "role": "HEAD",
-          "cost_rm": 2300,
-          "year_start": 2023,
-          "year_end": 2023,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20240104010",
-          "title": "ENERGY AUDIT REPORT AT KATO MANUFACTURING SDN. BHD.",
-          "client": "TECHIKARA ENGINEERING SDN BHD",
-          "type": "PROFESSIONAL SERVICES",
-          "role": "HEAD",
-          "cost_rm": 2400,
-          "year_start": 2023,
-          "year_end": 2023,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20210816007",
-          "title": "SMART ELECTRONIC GLASS MANUFACTURING FACILITY BY NEXTGLASS TECHNOLOGIES SDN BHD â€“ (PROJECT) - APPOINTMENT OF UITM AS SUBJECT MATTER EXPERT (SME)",
-          "client": "BANK PEMBANGUNAN MALAYSIA BERHAD",
-          "type": "PROFESSIONAL SERVICES",
-          "role": "MEMBER",
-          "cost_rm": 13000,
-          "year_start": 2021,
-          "year_end": 2021,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20210222001",
-          "title": "ANNUAL MAINTENANCE AUDIT GDC KLIA PLANT",
-          "client": "SCIENTIGE SDN. BHD.",
-          "type": "CONTRACT RESEARCH",
-          "role": "MEMBER",
-          "cost_rm": 32000,
-          "year_start": 2021,
-          "year_end": 2021,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20191227010",
-          "title": "SUBJECT MATTER EXPERT TO EVALUATE AND REVIEW THE TECHNICAL ASPECTS OF THE DEVELOPMENT OF SMART GLASS MANUFACTURING FACILITY IN KHTP, KEDAH",
-          "client": "BANK PEMBANGUNAN MALAYSIA BERHAD",
-          "type": "EXPERT PANEL",
-          "role": "MEMBER",
-          "cost_rm": 60900,
-          "year_start": 2019,
-          "year_end": 2019,
-          "status": "COMPLETED"
-        },
-        {
-          "file_no": "20160616027",
-          "title": "PRODUCTION PLANT FOR EDUCATIONAL TRAINING SYSTEM",
-          "client": "SOLUTION ENGINEERING SDN BHD",
-          "type": "PROFESSIONAL SERVICES",
-          "role": "MEMBER",
-          "cost_rm": 60000,
-          "year_start": 2016,
-          "year_end": 2017,
-          "status": "COMPLETED"
-        }
-      ]
-    }
-  },
-  {
     "slug": "zamriabd",
     "name": "ZAMRI BIN ABDUL RAHMAN",
     "email": "zamriabd@uitm.edu.my",
@@ -89460,7 +89024,7 @@
     "grants_intl_active": 0,
     "grants_natl_completed": 36,
     "grants_natl_active": 17,
-    "pubs_indexed": 47,
+    "pubs_indexed": 48,
     "pubs_other": 33,
     "phd_graduated": 3,
     "phd_ongoing": 6,
@@ -90119,6 +89683,15 @@
       }
     ],
     "publications": [
+      {
+        "pub_id": 1550645,
+        "ref": "PB/2026/017837",
+        "title": "Optimization of Surface Roughness by Design of Experiment Techniques during Wire EDM Machining",
+        "date": "2026-10-30",
+        "type": "JOURNAL",
+        "group": "INDEXED PUBLICATION",
+        "url": "https://deerhillpublishing.com/index.php/ijemm/article/view/342/294"
+      },
       {
         "pub_id": 1542740,
         "ref": "PB/2026/009954",
@@ -91561,7 +91134,7 @@
     "phd_graduated": 3,
     "phd_ongoing": 2,
     "master_graduated": 8,
-    "master_ongoing": 0,
+    "master_ongoing": 1,
     "consultancy_appointed": 0,
     "consultancy_completed": 9,
     "grants": [
@@ -93265,7 +92838,21 @@
           "graduated_sem": "Semester 1 2010/2011"
         }
       ],
-      "master_ongoing": []
+      "master_ongoing": [
+        {
+          "matric": "2023671656",
+          "name": "AINA SOFEA BINTI FAHIZAL",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "CHARACTERISATION AND BALLISTIC EVALUATION OF POTASSIUM NITRATE EPOXY-BASED HIGH ENERGY PROPELLANT",
+          "intake": "SESSION 1 2023/2024",
+          "intake_sem": "20234",
+          "role": "MAIN",
+          "main_supervisor": "ZURAIDAH BT SALLEH",
+          "status": "X1",
+          "graduated_sem": null
+        }
+      ]
     },
     "consultancy": {
       "appointed": [],
