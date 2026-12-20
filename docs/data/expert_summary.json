@@ -9,5 +9,7 @@
   "h_scopus_avg": 6.8,
   "phd_total": 358,
   "master_total": 518,
-  "consultancy_total": 591
+  "consultancy_total": 591,
+  "corr_author_total": 452,
+  "first_author_total": 93
 }
