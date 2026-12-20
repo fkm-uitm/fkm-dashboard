@@ -19644,6 +19644,19 @@
           "graduated_sem": "Sesi 1 2019/2020"
         },
         {
+          "matric": "2011620686",
+          "name": "AMIRUDDIN BIN AMKAROMI",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "DEVELOPMENT OF ADAPTIVE CONTROLLED NATURAL GAS TRANSMISSION WATER BATH HEATER USING MATHEMATICAL MODEL",
+          "intake": "Semester 1 2011/2012",
+          "intake_sem": "20114",
+          "role": "MAIN",
+          "main_supervisor": "PROF. IR. DR ABDUL RAHMAN OMAR",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2017/2018"
+        },
+        {
           "matric": "2015449998",
           "name": "NOOR HAFIZ BIN NOORDIN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -19668,19 +19681,6 @@
           "main_supervisor": "DR. MOHD FAIZAL BIN MOHAMAD",
           "status": "TM",
           "graduated_sem": "Sesi 1 2018/2019"
-        },
-        {
-          "matric": "2011620686",
-          "name": "AMIRUDDIN BIN AMKAROMI",
-          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
-          "level": "MASTERS",
-          "title": "DEVELOPMENT OF ADAPTIVE CONTROLLED NATURAL GAS TRANSMISSION WATER BATH HEATER USING MATHEMATICAL MODEL",
-          "intake": "Semester 1 2011/2012",
-          "intake_sem": "20114",
-          "role": "MAIN",
-          "main_supervisor": "PROF. IR. DR ABDUL RAHMAN OMAR",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2017/2018"
         },
         {
           "matric": "2014455656",
@@ -21128,19 +21128,6 @@
       ],
       "master_ongoing": [
         {
-          "matric": "2025607142",
-          "name": "MUHAMMAD ISKANDAR ZULQARNAIN BIN MAHAR AFFANDEY",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "DESIGN AND MODELLING OF FLOATING STRUCTURE USING FRP SYSTEM",
-          "intake": "SESSION 1 2025/2026",
-          "intake_sem": "20254",
-          "role": "MAIN",
-          "main_supervisor": "AIDAH BINTI JUMAHAT",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2025918951",
           "name": "MUHAMMAD AZFAR SHAMIL BIN ABD AZIZ",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -21150,6 +21137,19 @@
           "intake_sem": "20252",
           "role": "MAIN",
           "main_supervisor": "AZLIN BINTI MOHD AZMI",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2025607142",
+          "name": "MUHAMMAD ISKANDAR ZULQARNAIN BIN MAHAR AFFANDEY",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "DESIGN AND MODELLING OF FLOATING STRUCTURE USING FRP SYSTEM",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "AIDAH BINTI JUMAHAT",
           "status": "SM",
           "graduated_sem": null
         },
@@ -38512,6 +38512,19 @@
           "graduated_sem": "Sesi 1 2024/2025"
         },
         {
+          "matric": "2020690094",
+          "name": "MUHAMMAD AMIR AZHAN BIN ZULKIFLI",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "FAILURE ANALYSIS OF BORON/GLASS HYBRID COMPOSITE LAMINATES WITH VARIOUS CUTOUTS SHAPES AND SIZES UNDER BIAXIAL TENSION",
+          "intake": "SESI 1 2020/2021",
+          "intake_sem": "20204",
+          "role": "MAIN",
+          "main_supervisor": "PROF. IR. DR JAMALUDDIN BIN MAHMUD",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2022/2023"
+        },
+        {
           "matric": "2020270306",
           "name": "NUR AUNI IZZATI BINTI JUSOH",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -38530,19 +38543,6 @@
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
           "level": "MASTERS",
           "title": "NUMERICAL SIMULATION OF FAILURE PREDICTION ON COMPOSITE LAMINATES WITH VARIOUS CUTOUT SHAPES UNDER UNIAXIAL TENSION AND COMPRESSION",
-          "intake": "SESI 1 2020/2021",
-          "intake_sem": "20204",
-          "role": "MAIN",
-          "main_supervisor": "PROF. IR. DR JAMALUDDIN BIN MAHMUD",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2022/2023"
-        },
-        {
-          "matric": "2020690094",
-          "name": "MUHAMMAD AMIR AZHAN BIN ZULKIFLI",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "FAILURE ANALYSIS OF BORON/GLASS HYBRID COMPOSITE LAMINATES WITH VARIOUS CUTOUTS SHAPES AND SIZES UNDER BIAXIAL TENSION",
           "intake": "SESI 1 2020/2021",
           "intake_sem": "20204",
           "role": "MAIN",
@@ -38655,19 +38655,6 @@
           "graduated_sem": "Sesi 1 2018/2019"
         },
         {
-          "matric": "2011248378",
-          "name": "MASTURA BINTI ABDUL RAHIM",
-          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
-          "level": "MASTERS",
-          "title": "FINITE ELEMENT IMPLEMENTATION TO PREDICT FAILURE OF COMPOSITE LAMINATE",
-          "intake": "Semester 1 2011/2012",
-          "intake_sem": "20114",
-          "role": "MAIN",
-          "main_supervisor": "JAMALUDDIN BIN MAHMUD (DR)",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2015/2016"
-        },
-        {
           "matric": "2013261798",
           "name": "NURUL NADIAH BINTI AZMI",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -38679,6 +38666,19 @@
           "main_supervisor": "JAMALUDDIN BIN MAHMUD (DR)",
           "status": "TM",
           "graduated_sem": "Sesi 1 2016/2017"
+        },
+        {
+          "matric": "2011248378",
+          "name": "MASTURA BINTI ABDUL RAHIM",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "FINITE ELEMENT IMPLEMENTATION TO PREDICT FAILURE OF COMPOSITE LAMINATE",
+          "intake": "Semester 1 2011/2012",
+          "intake_sem": "20114",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD (DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2015/2016"
         },
         {
           "matric": "2012625822",
@@ -56676,6 +56676,19 @@
           "graduated_sem": null
         },
         {
+          "matric": "2025282264",
+          "name": "SCHUFEE AMANI BIN SUHAIME",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "PREDICTION AND OPTIMISATION OF NATURAL FREQUENCIES IN SIMPLY SUPPORTED HYBRID COMPOSITE LAMINATES USING FEA, RSM, AND ANN",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
           "matric": "2026828538",
           "name": "MUHAMMAD FIRDAUS BIN RASHIDY",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -56699,19 +56712,6 @@
           "role": "MAIN",
           "main_supervisor": "MOHD SHAHROM BIN ISMAIL",
           "status": null,
-          "graduated_sem": null
-        },
-        {
-          "matric": "2025282264",
-          "name": "SCHUFEE AMANI BIN SUHAIME",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "PREDICTION AND OPTIMISATION OF NATURAL FREQUENCIES IN SIMPLY SUPPORTED HYBRID COMPOSITE LAMINATES USING FEA, RSM, AND ANN",
-          "intake": "SESSION 1 2025/2026",
-          "intake_sem": "20254",
-          "role": "MAIN",
-          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
-          "status": "SM",
           "graduated_sem": null
         }
       ]
@@ -63383,19 +63383,6 @@
           "graduated_sem": "Sesi 1 2019/2020"
         },
         {
-          "matric": "2017305635",
-          "name": "MOHD NOOR HARIZ BIN MOHD HILMIN",
-          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
-          "level": "MASTERS",
-          "title": "THERMOELECTRIC POWER GENERATIONS FROM VEHICLE EXHAUST GAS BY USING TIO2 NANOFLUID COOLING",
-          "intake": "SESI 2 2017/2018",
-          "intake_sem": "20182",
-          "role": "MAIN",
-          "main_supervisor": "DR. MUHAMMAD FAIRUZ BIN REMELI",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2018/2019"
-        },
-        {
           "matric": "2017437702",
           "name": "DHIYAUDDIN ASYRAF BIN LAILI",
           "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
@@ -63407,6 +63394,19 @@
           "main_supervisor": "DR. MUHAMMAD FAIRUZ BIN REMELI",
           "status": "TM",
           "graduated_sem": "Sesi 1 2019/2020"
+        },
+        {
+          "matric": "2017305635",
+          "name": "MOHD NOOR HARIZ BIN MOHD HILMIN",
+          "programme": "MASTER OF SCIENCE IN MECHANICAL ENGINEERING",
+          "level": "MASTERS",
+          "title": "THERMOELECTRIC POWER GENERATIONS FROM VEHICLE EXHAUST GAS BY USING TIO2 NANOFLUID COOLING",
+          "intake": "SESI 2 2017/2018",
+          "intake_sem": "20182",
+          "role": "MAIN",
+          "main_supervisor": "DR. MUHAMMAD FAIRUZ BIN REMELI",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2018/2019"
         }
       ],
       "master_ongoing": []
@@ -66576,19 +66576,6 @@
           "graduated_sem": "Sesi 1 2022/2023"
         },
         {
-          "matric": "2015463276",
-          "name": "IZZUL ADLI BIN MOHD ARIF",
-          "programme": "DOCTOR OF PHILOSOPHY (SCIENCE)",
-          "level": "PHD",
-          "title": "EFFECT OF BORON AND CARBON-ADDED TITANIUM FILLER ON MICROSTRUCTURE AND MECHANICAL PROPERTIES OF B -TITANIUM ALLOY WELDMENTS",
-          "intake": "SESI 1 2015/2016",
-          "intake_sem": "20154",
-          "role": "MAIN",
-          "main_supervisor": "PROF MADYA DR MUHAMMAD HUSSAIN BIN ISMAIL",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2020/2021"
-        },
-        {
           "matric": "2014416314",
           "name": "SUFFIYANA BINTI AKHBAR",
           "programme": "DOCTOR OF PHILOSOPHY (CHEMICAL ENGINEERING)",
@@ -66600,6 +66587,19 @@
           "main_supervisor": "DR. ISTIKAMAH BINTI SUBUKI",
           "status": "TM",
           "graduated_sem": "Sesi 2 2020/2021"
+        },
+        {
+          "matric": "2015463276",
+          "name": "IZZUL ADLI BIN MOHD ARIF",
+          "programme": "DOCTOR OF PHILOSOPHY (SCIENCE)",
+          "level": "PHD",
+          "title": "EFFECT OF BORON AND CARBON-ADDED TITANIUM FILLER ON MICROSTRUCTURE AND MECHANICAL PROPERTIES OF B -TITANIUM ALLOY WELDMENTS",
+          "intake": "SESI 1 2015/2016",
+          "intake_sem": "20154",
+          "role": "MAIN",
+          "main_supervisor": "PROF MADYA DR MUHAMMAD HUSSAIN BIN ISMAIL",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2020/2021"
         },
         {
           "matric": "2015752509",
@@ -66615,19 +66615,6 @@
           "graduated_sem": "Sesi 2 2019/2020"
         },
         {
-          "matric": "2014649744",
-          "name": "NUR HIDAYATUL NADHIRAH BINTI ELMI AZHAM SHAH",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "FEASIBILITY STUDY OF TiNb ALLOYS AS MEDICAL IMPLANT USING DIFFERENT PROCESSING TECHNIQUES",
-          "intake": "SESI 1 2014/2015",
-          "intake_sem": "20144",
-          "role": "MAIN",
-          "main_supervisor": "DR. MUHAMMAD HUSSAIN BIN ISMAIL",
-          "status": "TM",
-          "graduated_sem": "Sesi 1 2019/2020"
-        },
-        {
           "matric": "2015286428",
           "name": "SITI HUMAIRAH BINTI KAMARUL BAHRAIN",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -66639,6 +66626,19 @@
           "main_supervisor": "PROF. IR. DR JAMALUDDIN BIN MAHMUD",
           "status": "APC",
           "graduated_sem": "Sesi 2 2018/2019"
+        },
+        {
+          "matric": "2014649744",
+          "name": "NUR HIDAYATUL NADHIRAH BINTI ELMI AZHAM SHAH",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "FEASIBILITY STUDY OF TiNb ALLOYS AS MEDICAL IMPLANT USING DIFFERENT PROCESSING TECHNIQUES",
+          "intake": "SESI 1 2014/2015",
+          "intake_sem": "20144",
+          "role": "MAIN",
+          "main_supervisor": "DR. MUHAMMAD HUSSAIN BIN ISMAIL",
+          "status": "TM",
+          "graduated_sem": "Sesi 1 2019/2020"
         },
         {
           "matric": "2013746823",
@@ -66682,6 +66682,19 @@
       ],
       "phd_ongoing": [
         {
+          "matric": "2025477148",
+          "name": "ROS ATIKAH ABDUL KADIR @ CHE ISMAIL",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "PREDICITION OF FATIGUE BEHAVIOR OF ADDITIVE MANUFACTURE 316 STAINLESS STEEL FOR BIOMEDICAL IMPLANT USING AN ARTIFICIAL NEURAL NETWORK (ANN)",
+          "intake": "SESSION 1 2025/2026",
+          "intake_sem": "20254",
+          "role": "MAIN",
+          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
           "matric": "2020281464",
           "name": "AFEEQA PUTERI BINTI MARZUKI",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -66704,19 +66717,6 @@
           "intake_sem": "20224",
           "role": "MAIN",
           "main_supervisor": "MUHAMMAD HUSSAIN BIN ISMAIL",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
-          "matric": "2025477148",
-          "name": "ROS ATIKAH ABDUL KADIR @ CHE ISMAIL",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "PREDICITION OF FATIGUE BEHAVIOR OF ADDITIVE MANUFACTURE 316 STAINLESS STEEL FOR BIOMEDICAL IMPLANT USING AN ARTIFICIAL NEURAL NETWORK (ANN)",
-          "intake": "SESSION 1 2025/2026",
-          "intake_sem": "20254",
-          "role": "MAIN",
-          "main_supervisor": "JAMALUDDIN BIN MAHMUD",
           "status": "SM",
           "graduated_sem": null
         }
@@ -66775,6 +66775,19 @@
           "graduated_sem": "Sesi 2 2017/2018"
         },
         {
+          "matric": "2013977885",
+          "name": "MUHAMAD HAFIZUDDIN BIN MOHAMAD BASIR",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "Enhancement of Wear properties 316L Stainless Steel through Shot Blasting Treatment and Paste Boronizing Process",
+          "intake": "Semester 2 2013/2014",
+          "intake_sem": "20142",
+          "role": "MAIN",
+          "main_supervisor": "BULAN BINTI ABDULLAH (DR)",
+          "status": "TM",
+          "graduated_sem": "Sesi 2 2016/2017"
+        },
+        {
           "matric": "2014473234",
           "name": "ROS ATIKAH BINTI ABDUL KADIR @ CHE ISMAIL",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -66814,17 +66827,17 @@
           "graduated_sem": "Sesi 2 2016/2017"
         },
         {
-          "matric": "2013977885",
-          "name": "MUHAMAD HAFIZUDDIN BIN MOHAMAD BASIR",
+          "matric": "2012977067",
+          "name": "MUHAMMAD HAFIZUDDIN BIN JUMADIN",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
           "level": "MASTERS",
-          "title": "Enhancement of Wear properties 316L Stainless Steel through Shot Blasting Treatment and Paste Boronizing Process",
-          "intake": "Semester 2 2013/2014",
-          "intake_sem": "20142",
+          "title": "EFFECT OF THE CARBURIZING PASTE CONCENTRATION ON THE CASE DEPTH OF CARBURIZED LOW CARBON STEEL",
+          "intake": "Semester 2 2012/2013",
+          "intake_sem": "20132",
           "role": "MAIN",
-          "main_supervisor": "BULAN BINTI ABDULLAH (DR)",
+          "main_supervisor": "BULAN BINTI ABDULLAH (IR.)(DR.)",
           "status": "TM",
-          "graduated_sem": "Sesi 2 2016/2017"
+          "graduated_sem": "Sesi 2 2015/2016"
         },
         {
           "matric": "2013683498",
@@ -66866,17 +66879,17 @@
           "graduated_sem": "Sesi 1 2016/2017"
         },
         {
-          "matric": "2012977067",
-          "name": "MUHAMMAD HAFIZUDDIN BIN JUMADIN",
+          "matric": "2012916907",
+          "name": "UMMU RAIHANAH BINTI HAJI HASHIM",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
           "level": "MASTERS",
-          "title": "EFFECT OF THE CARBURIZING PASTE CONCENTRATION ON THE CASE DEPTH OF CARBURIZED LOW CARBON STEEL",
+          "title": "Compressive Properties of Fibre Reinforced Polymer (FRP) Rod Filled with Aluminium Foam",
           "intake": "Semester 2 2012/2013",
           "intake_sem": "20132",
           "role": "MAIN",
-          "main_supervisor": "BULAN BINTI ABDULLAH (IR.)(DR.)",
+          "main_supervisor": "AIDAH BINTI JUMAHAT (DR)",
           "status": "TM",
-          "graduated_sem": "Sesi 2 2015/2016"
+          "graduated_sem": "Sesi 2 2014/2015"
         },
         {
           "matric": "2012986249",
@@ -66903,19 +66916,6 @@
           "main_supervisor": "NOR HAFIEZ BIN MOHAMAD NOR (DR)",
           "status": "TM",
           "graduated_sem": "Sesi 1 2015/2016"
-        },
-        {
-          "matric": "2012916907",
-          "name": "UMMU RAIHANAH BINTI HAJI HASHIM",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "Compressive Properties of Fibre Reinforced Polymer (FRP) Rod Filled with Aluminium Foam",
-          "intake": "Semester 2 2012/2013",
-          "intake_sem": "20132",
-          "role": "MAIN",
-          "main_supervisor": "AIDAH BINTI JUMAHAT (DR)",
-          "status": "TM",
-          "graduated_sem": "Sesi 2 2014/2015"
         }
       ],
       "master_ongoing": [
@@ -68877,19 +68877,6 @@
           "graduated_sem": null
         },
         {
-          "matric": "2026747781",
-          "name": "SHAKIR ZUFAYRI BIN SHAHRUM ZAMIR",
-          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
-          "level": "MASTERS",
-          "title": "INVESTIGATION OF HYDROTHERMAL PARAMETERS ON  MORPHOLOGY, COMPOSITION, AND APATITE GROWTH OF  SS316L SUBSTRATES INCORPORATING ZnO-HA",
-          "intake": "SESI 2 2025/2026",
-          "intake_sem": "20262",
-          "role": "MAIN",
-          "main_supervisor": "NATASHA BINTI AHMAD NAWAWI",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2025282264",
           "name": "SCHUFEE AMANI BIN SUHAIME",
           "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
@@ -68899,6 +68886,19 @@
           "intake_sem": "20254",
           "role": "MAIN",
           "main_supervisor": "JAMALUDDIN BIN MAHMUD",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2026747781",
+          "name": "SHAKIR ZUFAYRI BIN SHAHRUM ZAMIR",
+          "programme": "MASTER OF SCIENCE (MECHANICAL ENGINEERING)",
+          "level": "MASTERS",
+          "title": "INVESTIGATION OF HYDROTHERMAL PARAMETERS ON  MORPHOLOGY, COMPOSITION, AND APATITE GROWTH OF  SS316L SUBSTRATES INCORPORATING ZnO-HA",
+          "intake": "SESI 2 2025/2026",
+          "intake_sem": "20262",
+          "role": "MAIN",
+          "main_supervisor": "NATASHA BINTI AHMAD NAWAWI",
           "status": "SM",
           "graduated_sem": null
         }
@@ -107476,19 +107476,6 @@
           "graduated_sem": null
         },
         {
-          "matric": "2024889052",
-          "name": "KHAIRUL NURLIYANA BINTI KHAIRUL SALLEH",
-          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
-          "level": "PHD",
-          "title": "HEAT TRANSFER AND TRIBOLOGY ADVANCEMENT  IN HYBRID TIO2:SIO2 IN BIODEGRADABLE  NANOLUBE",
-          "intake": "SESSION 1 2024/2025",
-          "intake_sem": "20244",
-          "role": "MAIN",
-          "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
-          "status": "SM",
-          "graduated_sem": null
-        },
-        {
           "matric": "2024107301",
           "name": "NURLISA BINTI HAMZAN",
           "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
@@ -107496,6 +107483,19 @@
           "title": "HEAT DISSIPATION INTENSIFICATION MECHANISM OF SIO? : TIO? BIODEGRADABLE NANOLUBRICANT IN MINIMUM QUANTITY LUBRICATION TEXTURED TOOL",
           "intake": "SESSION 2 2023/2024",
           "intake_sem": "20242",
+          "role": "MAIN",
+          "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
+          "status": "SM",
+          "graduated_sem": null
+        },
+        {
+          "matric": "2024889052",
+          "name": "KHAIRUL NURLIYANA BINTI KHAIRUL SALLEH",
+          "programme": "DOCTOR OF PHILOSOPHY (MECHANICAL ENGINEERING)",
+          "level": "PHD",
+          "title": "HEAT TRANSFER AND TRIBOLOGY ADVANCEMENT  IN HYBRID TIO2:SIO2 IN BIODEGRADABLE  NANOLUBE",
+          "intake": "SESSION 1 2024/2025",
+          "intake_sem": "20244",
           "role": "MAIN",
           "main_supervisor": "IRNIE AZLIN @ NUR AQILAH BT ZAKARIA",
           "status": "SM",
