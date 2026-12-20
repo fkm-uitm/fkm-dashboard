@@ -14,6 +14,7 @@ import csv
 import json
 import sys
 import time
+from datetime import date
 from pathlib import Path
 
 import requests
@@ -189,12 +190,27 @@ def load_members(csv_path: Path) -> list[str]:
     return slugs
 
 
+def load_existing_profiles(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return {p["slug"]: p for p in data if isinstance(p, dict) and p.get("slug")}
+    except Exception as exc:
+        print(f"[warn] could not read existing {path}: {exc}", flush=True)
+        return {}
+
+
 def main():
     repo_root = Path(__file__).parent.parent
     out_path = repo_root / "data" / "profiles_raw.json"
     out_path.parent.mkdir(exist_ok=True)
 
-    if len(sys.argv) > 1:
+    today = date.today().isoformat()
+    existing_by_slug = load_existing_profiles(out_path)
+    single_mode = len(sys.argv) > 1
+
+    if single_mode:
         slugs = sys.argv[1:]
     else:
         members_csv = repo_root / "data" / "members.csv"
@@ -203,18 +219,50 @@ def main():
             sys.exit(1)
         slugs = load_members(members_csv)
 
-    print(f"Scraping {len(slugs)} staff member(s)…", flush=True)
-    results = []
+    print(f"Scraping {len(slugs)} staff member(s)… (existing preserved: {len(existing_by_slug)})", flush=True)
+    updated_by_slug = dict(existing_by_slug)
+    active_set = set(slugs)
+    scraped_ok = 0
+    preserved_on_fail = 0
+
     for i, slug in enumerate(slugs, 1):
         print(f"\n[{i}/{len(slugs)}] {slug}", flush=True)
         profile = scrape_profile(slug)
         if profile:
-            results.append(profile)
+            profile["profile_status"] = "active"
+            profile["last_scraped"] = today
+            profile.pop("archived_since", None)
+            updated_by_slug[slug] = profile
+            scraped_ok += 1
+        elif slug in existing_by_slug:
+            prev = dict(existing_by_slug[slug])
+            prev["profile_status"] = "archived"
+            prev.setdefault("archived_since", today)
+            updated_by_slug[slug] = prev
+            preserved_on_fail += 1
+            print(f"  [preserve] kept archived profile for {slug}", flush=True)
         if i < len(slugs):
             time.sleep(DELAY_PROFILE)
 
+    # In full scrape mode, preserve previously scraped profiles no longer in members.csv as archived
+    archived_removed = 0
+    if not single_mode:
+        for slug, prev in list(updated_by_slug.items()):
+            if slug not in active_set:
+                if prev.get("profile_status") != "archived":
+                    prev = dict(prev)
+                    prev["profile_status"] = "archived"
+                    prev.setdefault("archived_since", today)
+                    updated_by_slug[slug] = prev
+                archived_removed += 1
+
+    results = sorted(updated_by_slug.values(), key=lambda p: (p.get("name") or p.get("slug") or "").upper())
     out_path.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\nDone. {len(results)} profiles → {out_path}", flush=True)
+    print(
+        f"\nDone. Scraped OK: {scraped_ok} | Preserved on fail: {preserved_on_fail} | "
+        f"Archived (not in members.csv): {archived_removed} | Total saved: {len(results)} → {out_path}",
+        flush=True,
+    )
 
 
 if __name__ == "__main__":

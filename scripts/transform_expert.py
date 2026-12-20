@@ -18,6 +18,7 @@ from datetime import date
 
 REPO      = Path(__file__).parent.parent
 RAW       = REPO / "data" / "profiles_raw.json"
+PRESERVED = REPO / "data" / "preserved_non_expert.json"
 OUT       = REPO / "docs" / "data"
 PHOTO_DIR = REPO / "docs" / "images" / "staff"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -101,6 +102,7 @@ def main():
         staff_rows.append({
             "slug":               slug,
             "name":               p.get("name", ""),
+            "profile_status":     p.get("profile_status", "active"),
             "email":              p.get("email", ""),
             "position":           p.get("position", ""),
             "department":         "FAKULTI KEJURUTERAAN MEKANIKAL",
@@ -201,6 +203,68 @@ def main():
                 "status":     g.get("status", ""),
             })
 
+    # ── merge preserved non-Expert PRIME/IRES records (retired/former staff) ─
+    if PRESERVED.exists():
+        pres = json.loads(PRESERVED.read_text(encoding="utf-8"))
+        seen_pub_keys = {
+            (r.get("ref", "").strip().upper(), r.get("name", "").strip().upper())
+            for r in pub_rows if r.get("ref")
+        }
+        seen_grant_keys = {
+            (r.get("file_no", "").strip().upper(), r.get("name", "").strip().upper())
+            for r in grant_rows if r.get("file_no")
+        }
+        added_pubs = 0
+        for pp in pres.get("publications", []):
+            pk = (pp.get("ref", "").strip().upper(), pp.get("name", "").strip().upper())
+            if pk[0] and pk in seen_pub_keys:
+                continue
+            seen_pub_keys.add(pk)
+            idx_name = (pp.get("index_name") or "").strip().upper() or infer_index_name(pp.get("url", ""))
+            if "ERA" in idx_name:
+                idx_name = "ERA"
+            pub_rows.append({
+                "slug":         f"prime_{pp.get('staff_id') or 'unknown'}",
+                "name":         pp.get("name", ""),
+                "ref":          pp.get("ref", ""),
+                "title":        pp.get("title", ""),
+                "date":         pp.get("date", ""),
+                "type":         pp.get("type", ""),
+                "group":        pp.get("group", ""),
+                "indexed":      bool(pp.get("indexed")),
+                "index_name":   idx_name,
+                "url":          pp.get("url", ""),
+                "author_type":  pp.get("author_type", ""),
+                "jcr_quartile": pp.get("jcr_quartile", ""),
+                "doi":          pp.get("doi", ""),
+                "source":       "prime_preserved",
+            })
+            added_pubs += 1
+
+        added_grants = 0
+        for pg in pres.get("grants", []):
+            gk = (pg.get("file_no", "").strip().upper(), pg.get("name", "").strip().upper())
+            if gk[0] and gk in seen_grant_keys:
+                continue
+            seen_grant_keys.add(gk)
+            grant_rows.append({
+                "slug":       f"prime_{pg.get('staff_id') or 'unknown'}",
+                "name":       pg.get("name", ""),
+                "title":      pg.get("title", ""),
+                "level":      pg.get("level", ""),
+                "file_no":    pg.get("file_no", ""),
+                "year_start": pg.get("year_start"),
+                "year_end":   pg.get("year_end"),
+                "grant_name": pg.get("grant_name", ""),
+                "grant_code": "",
+                "role":       pg.get("role", "PRINCIPAL INVESTIGATOR"),
+                "cost":       pg.get("cost"),
+                "status":     pg.get("status", "ACTIVE"),
+                "source":     "prime_preserved",
+            })
+            added_grants += 1
+        _print(f"Merged preserved non-Expert PRIME records: +{added_pubs} pubs, +{added_grants} grants")
+
     # ── summary ───────────────────────────────────────────────────────────
     # Global unique counts (not sum of per-staff — avoids co-author double-counting)
     all_indexed_titles = {
@@ -222,8 +286,8 @@ def main():
         "pubs_indexed_total":        len(all_indexed_titles),
         "pubs_scopus_wos_era_total": len(all_swe_titles),
         "pubs_other_total":          sum(s["pubs_other"]   for s in staff_rows),
-        "grants_active":             sum(s["grants_active"] for s in staff_rows),
-        "grants_total":              sum(s["grants_total"]  for s in staff_rows),
+        "grants_active":             sum(1 for g in grant_rows if (g.get("status") or "").upper() == "ACTIVE"),
+        "grants_total":              len(grant_rows),
         "h_scopus_avg":              _avg([s["h_scopus"] for s in staff_rows if s["h_scopus"] is not None]),
         "phd_total":                 sum(s["phd_graduated"] + s["phd_ongoing"] for s in staff_rows),
         "master_total":              sum(s["master_graduated"] + s["master_ongoing"] for s in staff_rows),
