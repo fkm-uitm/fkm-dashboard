@@ -30,8 +30,8 @@ function renderOverview(s) {
     kpi('Indexed publications',  num(sweCount),          `Scopus/WoS/ERA · ${num(indexedCount)} incl. MyCite`, '#0891b2', 'doc'),
     kpi('Other publications',    num(otherCount),        'Non-indexed / proceedings',    '#059669', 'docs'),
     kpi('Total publications',    num(indexedCount+otherCount),'All publication types (unique)',  '#d97706', 'sum'),
-    kpi('Corresponding Author',  num(corrCount),         'Scopus &amp; WoS indexed only',  '#7c3aed', 'doc'),
-    kpi('First Author',          num(firstCount),        'Scopus &amp; WoS indexed only',  '#be185d', 'doc'),
+    kpi('Corresponding Author',  num(corrCount),         'Scopus & WoS indexed only',  '#7c3aed', 'doc'),
+    kpi('First Author',          num(firstCount),        'Scopus & WoS indexed only',  '#be185d', 'doc'),
   ].join('');
 
   const acqLabel = totalAcquisition > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY') : '--';
@@ -102,35 +102,8 @@ function drawCharts() {
     });
   });
 
-  // Grants bar — uses filtered data
-  const gVals = [
-    ovGrants.filter(g => g.level && g.level.toUpperCase().includes('INTERNATIONAL') && g.status && g.status.toUpperCase() === 'ACTIVE').length,
-    ovGrants.filter(g => g.level && g.level.toUpperCase().includes('INTERNATIONAL') && g.status && g.status.toUpperCase() !== 'ACTIVE').length,
-    ovGrants.filter(g => (!g.level || !g.level.toUpperCase().includes('INTERNATIONAL')) && g.status && g.status.toUpperCase() === 'ACTIVE').length,
-    ovGrants.filter(g => (!g.level || !g.level.toUpperCase().includes('INTERNATIONAL')) && g.status && g.status.toUpperCase() !== 'ACTIVE').length,
-  ];
-  const gColors = gVals.map((_,i) => GRANT_KEYS[i] === xf.grants_key ? '#1d4ed8' :
-    ['#2563eb','#93c5fd','#f59e0b','#fcd34d'][i]);
-  barChart('chart-grants', GRANT_SEGMENTS, gVals, gColors, true, (idx) => {
-    const key = GRANT_KEYS[idx];
-    xf.grants_key = xf.grants_key === key ? null : key;
-    if (xf.grants_key) {
-      document.getElementById('grants-filter-level').value  = xf.grants_key.startsWith('intl') ? 'international' : 'national';
-      document.getElementById('grants-filter-status').value = xf.grants_key.endsWith('active') ? 'active' : 'completed';
-    } else {
-      document.getElementById('grants-filter-level').value  = '';
-      document.getElementById('grants-filter-status').value = '';
-    }
-    pageState.grants = 1;
-    renderGrantsTable();
-    updateXfBadge('grants-xf-badge', xf.grants_key ? GRANT_SEGMENTS[idx] : null, () => {
-      xf.grants_key = null;
-      document.getElementById('grants-filter-level').value  = '';
-      document.getElementById('grants-filter-status').value = '';
-      pageState.grants=1; renderGrantsTable(); drawCharts();
-      updateXfBadge('grants-xf-badge', null, null);
-    });
-  });
+  // Grants grouped bar — Active vs Completed by year (last 10 years)
+  drawGrantsTrendChart(ovGrants);
 
   // Supervision bar
   const pg = STAFF.reduce((a,s) => a+(s.phd_graduated||0), 0);
@@ -147,16 +120,16 @@ function drawCharts() {
   drawDeptChart();
   _wireOvControls();
 
-  // Top 15 horizontal bar — uses filtered pubs data
+  // Top 15 lollipop — uses filtered pubs data
   const pubCountBySlug = new Map();
   for (const p of ovPubs) { if (p.indexed) pubCountBySlug.set(p.slug, (pubCountBySlug.get(p.slug)||0)+1); }
   const top15 = [...STAFF].filter(s => (pubCountBySlug.get(s.slug)||0) > 0)
     .sort((a,b) => (pubCountBySlug.get(b.slug)||0) - (pubCountBySlug.get(a.slug)||0)).slice(0,15);
-  const labels = top15.map(s => {
+  const lollipopLabels = top15.map(s => {
     const p = (s.name||'').split(' ').filter(Boolean);
     return p.length > 2 ? p[0] + ' ' + p[p.length-1] : s.name;
   });
-  hbarChart('chart-top-pubs', labels, top15.map(s => pubCountBySlug.get(s.slug)||0), '#2563eb', (idx) => {
+  lollipopChart('chart-top-pubs', lollipopLabels, top15.map(s => pubCountBySlug.get(s.slug)||0), '#2563eb', (idx) => {
     showPage('staff');
     setTimeout(() => openStaffProfile(top15[idx].slug), 60);
   });
@@ -281,55 +254,203 @@ function _wireOvControls() {
   });
 }
 
-// ── Publication trend by year ───────────────────────────────────────────────
+// ── Publication trend by year — stacked (SWE / MyCite / Non-indexed) ─────────
 function drawPubTrendChart() {
-  const SWE = new Set(['SCOPUS', 'WEB OF SCIENCE', 'ERA']);
-  const TYPES = new Set(['JOURNAL', 'PROCEEDING']);
-  const yrSwe = new Map(), yrAll = new Map();
+  const SWE    = new Set(['SCOPUS', 'WEB OF SCIENCE', 'ERA']);
+  const TYPES  = new Set(['JOURNAL', 'PROCEEDING']);
+
+  const yrSwe = new Map(), yrMycite = new Map(), yrNonIdx = new Map(), yrAll = new Map();
 
   for (const p of PUBS) {
-    if (!p.indexed || !TYPES.has((p.type||'').toUpperCase())) continue;
     const title = (p.title||'').trim().toLowerCase();
-    const yr = (p.date||'').slice(0, 4);
+    const yr    = (p.date||'').slice(0, 4);
     if (!title || !yr || yr < '2015') continue;
+
     if (!yrAll.has(yr)) yrAll.set(yr, new Set());
     yrAll.get(yr).add(title);
-    if (SWE.has(p.index_name)) {
+
+    if (!p.indexed) {
+      if (!yrNonIdx.has(yr)) yrNonIdx.set(yr, new Set());
+      yrNonIdx.get(yr).add(title);
+    } else if (SWE.has(p.index_name)) {
       if (!yrSwe.has(yr)) yrSwe.set(yr, new Set());
       yrSwe.get(yr).add(title);
+    } else {
+      // indexed but not SWE → MyCite / ERA-equivalent
+      if (!yrMycite.has(yr)) yrMycite.set(yr, new Set());
+      yrMycite.get(yr).add(title);
     }
   }
 
-  const years = [...new Set([...yrSwe.keys(), ...yrAll.keys()])].sort();
-  const dataSwe = years.map(y => yrSwe.get(y)?.size || 0);
-  const dataAll = years.map(y => yrAll.get(y)?.size || 0);
-  const data  = ovTrendMode === 'swe' ? dataSwe : dataAll;
-  const color = ovTrendMode === 'swe' ? '#2563eb' : '#7c3aed';
+  const years    = [...new Set([...yrSwe.keys(), ...yrMycite.keys(), ...yrNonIdx.keys()])].sort();
+  const dataSwe    = years.map(y => yrSwe.get(y)?.size    || 0);
+  const dataMycite = years.map(y => yrMycite.get(y)?.size || 0);
+  const dataNonIdx = years.map(y => yrNonIdx.get(y)?.size || 0);
+
+  // filter to 'swe' mode shows only SWE, 'all' shows stacked
+  const showAll = ovTrendMode === 'all';
 
   const id = 'chart-pub-trend';
   const el = document.getElementById(id); if (!el) return;
   const existing = charts.get(id);
+
+  const datasets = showAll ? [
+    { label: 'Scopus / WoS / ERA', data: dataSwe,    backgroundColor: '#2563eb', borderRadius: 3, maxBarThickness: 48, stack: 'pubs' },
+    { label: 'MyCite / Other idx',  data: dataMycite, backgroundColor: '#7c3aed', borderRadius: 0, maxBarThickness: 48, stack: 'pubs' },
+    { label: 'Non-indexed',          data: dataNonIdx, backgroundColor: '#d1d5db', borderRadius: 0, maxBarThickness: 48, stack: 'pubs' },
+  ] : [
+    { label: 'Scopus / WoS / ERA', data: dataSwe, backgroundColor: '#2563eb', borderRadius: 4, maxBarThickness: 48 },
+  ];
+
   if (existing) {
-    existing.data.labels = years;
-    existing.data.datasets[0].data = data;
-    existing.data.datasets[0].backgroundColor = data.map(() => color);
+    existing.data.labels   = years;
+    existing.data.datasets = datasets;
+    existing.options.plugins.legend.display = showAll;
+    existing.options.scales.x.stacked = showAll;
+    existing.options.scales.y.stacked = showAll;
     existing.update('none');
   } else {
     charts.set(id, new Chart(el, {
       type: 'bar',
-      data: { labels: years, datasets: [{ data, backgroundColor: color, borderRadius: 4, maxBarThickness: 48 }] },
+      data: { labels: years, datasets },
       options: {
         responsive: true, maintainAspectRatio: false, animation: false,
-        layout: { padding: { top: 20 } },
+        layout: { padding: { top: showAll ? 4 : 20 } },
         plugins: {
-          legend: { display: false },
-          tooltip: { callbacks: { label: c => ` ${c.raw} unique titles` } },
-          datalabels: { anchor: 'end', align: 'top', color: cssVar('--text2'), font: { size: 11, weight: '600' }, formatter: v => v > 0 ? v : '' },
+          legend: { display: showAll, position: 'bottom', labels: { boxWidth: 12, padding: 12, color: cssVar('--text'), font: { size: 12 } } },
+          tooltip: { mode: 'index', stacked: true, callbacks: { label: c => ` ${c.dataset.label}: ${c.raw}` } },
+          datalabels: { display: false },
         },
-        scales: { x: { grid: { display: false } }, y: { beginAtZero: true, ticks: { precision: 0 } } },
+        scales: {
+          x: { grid: { display: false }, stacked: showAll },
+          y: { beginAtZero: true, ticks: { precision: 0 }, stacked: showAll },
+        },
       }
     }));
   }
+}
+
+// ── Grants trend — grouped bar (Active vs Completed) by year ─────────────────
+function drawGrantsTrendChart(ovGrants) {
+  const yrActive    = new Map();
+  const yrCompleted = new Map();
+  for (const g of ovGrants) {
+    const yr = g.year_start ? String(g.year_start) : null;
+    if (!yr || yr < '2010') continue;
+    const isActive = (g.status||'').toUpperCase() === 'ACTIVE';
+    const m = isActive ? yrActive : yrCompleted;
+    m.set(yr, (m.get(yr)||0) + 1);
+  }
+  const years = [...new Set([...yrActive.keys(), ...yrCompleted.keys()])].sort();
+  const dataActive    = years.map(y => yrActive.get(y)    || 0);
+  const dataCompleted = years.map(y => yrCompleted.get(y) || 0);
+
+  const id = 'chart-grants';
+  const el = document.getElementById(id); if (!el) return;
+  const existing = charts.get(id);
+
+  const datasets = [
+    { label: 'Active',    data: dataActive,    backgroundColor: '#16a34a', borderRadius: 3, maxBarThickness: 20 },
+    { label: 'Completed', data: dataCompleted, backgroundColor: '#93c5fd', borderRadius: 3, maxBarThickness: 20 },
+  ];
+
+  if (existing) {
+    existing.data.labels   = years;
+    existing.data.datasets = datasets;
+    existing.update('none');
+  } else {
+    charts.set(id, new Chart(el, {
+      type: 'bar',
+      data: { labels: years, datasets },
+      options: {
+        responsive: true, maintainAspectRatio: false, animation: false,
+        plugins: {
+          legend: { display: true, position: 'bottom', labels: { boxWidth: 12, padding: 12, color: cssVar('--text'), font: { size: 12 } } },
+          tooltip: { mode: 'index', callbacks: { label: c => ` ${c.dataset.label}: ${c.raw}` } },
+          datalabels: { display: false },
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: { beginAtZero: true, ticks: { precision: 0 } },
+        },
+      }
+    }));
+  }
+}
+
+// ── Lollipop chart (horizontal) ───────────────────────────────────────────────
+function lollipopChart(id, labels, data, color, onClick) {
+  const el = document.getElementById(id); if (!el) return;
+  const existing = charts.get(id);
+
+  // Lollipop = scatter (dots) + floating bar (stems) combo
+  const stemData  = data.map((v, i) => ({ x: v, y: i }));
+  const dotData   = data.map((v, i) => ({ x: v, y: i }));
+
+  const cfg = {
+    type: 'scatter',
+    data: {
+      labels,
+      datasets: [
+        {
+          // stem: bar from 0 to value
+          type: 'bar',
+          data,
+          backgroundColor: color + '30',
+          borderColor: color + '70',
+          borderWidth: 1,
+          borderRadius: 0,
+          maxBarThickness: 3,
+          barPercentage: 0.3,
+          categoryPercentage: 1,
+          indexAxis: 'y',
+          order: 2,
+        },
+        {
+          // dot
+          type: 'scatter',
+          data: data.map((v, i) => ({ x: v, y: labels[i] })),
+          backgroundColor: color,
+          pointRadius: 7,
+          pointHoverRadius: 9,
+          order: 1,
+        },
+      ],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false, animation: false, indexAxis: 'y',
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          filter: item => item.datasetIndex === 1,
+          callbacks: { label: c => ` ${c.raw.x} indexed pubs` },
+        },
+        datalabels: {
+          display: ctx => ctx.datasetIndex === 1,
+          anchor: 'end', align: 'right',
+          color: cssVar('--text2'), font: { size: 11, weight: '600' },
+          formatter: (v) => v?.x ?? v,
+        },
+      },
+      layout: { padding: { right: 36 } },
+      scales: {
+        x: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: 'rgba(0,0,0,.05)' } },
+        y: { type: 'category', labels, grid: { display: false }, ticks: { font: { size: 11 } } },
+      },
+      onClick: onClick ? (_e, elements) => {
+        const bar = elements.find(e => e.datasetIndex === 0);
+        const dot = elements.find(e => e.datasetIndex === 1);
+        const idx = (bar || dot)?.index;
+        if (idx != null) onClick(idx);
+      } : undefined,
+    }
+  };
+  if (onClick) el.style.cursor = 'pointer';
+  if (existing) {
+    charts.delete(id);
+    existing.destroy();
+  }
+  charts.set(id, new Chart(el, cfg));
 }
 
 // ── Department activity ─────────────────────────────────────────────────────

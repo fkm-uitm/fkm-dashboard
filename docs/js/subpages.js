@@ -204,13 +204,16 @@ function _renderSpPubOverview(cfg, key) {
 
   const yCtx = document.getElementById('sp-chart-year')?.getContext('2d');
   if (yCtx) {
+    const grad = yCtx.createLinearGradient(0, 0, 0, 220);
+    grad.addColorStop(0, color + '55');
+    grad.addColorStop(1, color + '08');
     _spCharts.year = new Chart(yCtx, {
-      type: 'bar',
+      type: 'line',
       data: {
         labels: years,
-        datasets: [{ label: cfg.title, data: years.map(y => byYear[y] || 0), backgroundColor: color + 'aa', borderColor: color, borderWidth: 1, borderRadius: 3 }],
+        datasets: [{ label: cfg.title, data: years.map(y => byYear[y] || 0), fill: true, backgroundColor: grad, borderColor: color, borderWidth: 2, pointBackgroundColor: color, pointRadius: 4, pointHoverRadius: 6, tension: 0.35 }],
       },
-      options: chartDefaults,
+      options: { ...chartDefaults, plugins: { ...chartDefaults.plugins, datalabels: { anchor: 'end', align: 'top', color: cssVar('--text2'), font: { size: 10, weight: '600' }, formatter: v => v > 0 ? v : '' } } },
     });
   }
 
@@ -344,12 +347,13 @@ function _renderSpGrantOverview(cfg, key) {
   const totalRm = grants.reduce((s, g) => s + (g.cost ? +g.cost : 0), 0);
   const active = grants.filter(g => (g.status || '').toUpperCase() === 'ACTIVE').length;
 
-  const byYear = {}, byScheme = {}, byStaff = {};
+  const byYear = {}, byScheme = {}, byStaff = {}, schemeCost = {};
   for (const g of grants) {
     const yr = String(g.year_start || '');
     if (yr) byYear[yr] = (byYear[yr] || 0) + 1;
     const sch = (g.grant_name || 'Unknown').trim();
     byScheme[sch] = (byScheme[sch] || 0) + 1;
+    schemeCost[sch] = (schemeCost[sch] || 0) + (g.cost ? +g.cost : 0);
     if (g.slug) byStaff[g.slug] = (byStaff[g.slug] || 0) + 1;
   }
 
@@ -393,25 +397,57 @@ function _renderSpGrantOverview(cfg, key) {
 
   const yCtx = document.getElementById('sp-gchart-year')?.getContext('2d');
   if (yCtx) {
+    const grad = yCtx.createLinearGradient(0, 0, 0, 220);
+    grad.addColorStop(0, color + '55');
+    grad.addColorStop(1, color + '08');
     _spCharts.gyear = new Chart(yCtx, {
-      type: 'bar',
+      type: 'line',
       data: {
         labels: years,
-        datasets: [{ label: cfg.title, data: years.map(y => byYear[y] || 0), backgroundColor: color + 'aa', borderColor: color, borderWidth: 1, borderRadius: 3 }],
+        datasets: [{ label: cfg.title, data: years.map(y => byYear[y] || 0), fill: true, backgroundColor: grad, borderColor: color, borderWidth: 2, pointBackgroundColor: color, pointRadius: 4, pointHoverRadius: 6, tension: 0.35 }],
       },
-      options: chartDefaults,
+      options: { ...chartDefaults, plugins: { ...chartDefaults.plugins, datalabels: { anchor: 'end', align: 'top', color: cssVar('--text2'), font: { size: 10, weight: '600' }, formatter: v => v > 0 ? v : '' } } },
     });
   }
 
   const sCtx = document.getElementById('sp-gchart-scheme')?.getContext('2d');
   if (sCtx) {
+    // Bubble: x=count, y=avg grant value (RM), size=total RM (capped for readability)
+    const maxRM = Math.max(1, ...schemes.map(([s]) => schemeCost[s] || 0));
+    const bubbleData = schemes.map(([s, cnt]) => {
+      const rm = schemeCost[s] || 0;
+      return { x: cnt, y: Math.round(rm / cnt), r: Math.max(5, Math.round((rm / maxRM) * 28)), label: s, totalRm: rm };
+    });
     _spCharts.gscheme = new Chart(sCtx, {
-      type: 'bar',
+      type: 'bubble',
       data: {
-        labels: schemes.map(s => s[0].length > 30 ? s[0].slice(0, 28) + '…' : s[0]),
-        datasets: [{ label: 'Count', data: schemes.map(s => s[1]), backgroundColor: '#7c3aedaa', borderColor: '#7c3aed', borderWidth: 1, borderRadius: 3 }],
+        datasets: [{
+          data: bubbleData,
+          backgroundColor: '#7c3aed55',
+          borderColor: '#7c3aed',
+          borderWidth: 1.5,
+        }],
       },
-      options: { ...chartDefaults, indexAxis: 'y', scales: { x: { beginAtZero: true, grid: { color: 'rgba(0,0,0,.06)' } }, y: { grid: { display: false } } } },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          datalabels: { display: false },
+          tooltip: {
+            callbacks: {
+              label: c => {
+                const d = c.raw;
+                const rm = d.totalRm > 0 ? ` · RM ${d.totalRm.toLocaleString('en-MY', {maximumFractionDigits:0})}` : '';
+                return [`${d.label}`, `${d.x} grants${rm}`, `Avg: RM ${d.y.toLocaleString('en-MY', {maximumFractionDigits:0})}`];
+              },
+            },
+          },
+        },
+        scales: {
+          x: { title: { display: true, text: 'Number of Grants', color: cssVar('--text2'), font: { size: 11 } }, beginAtZero: true, ticks: { precision: 0 }, grid: { color: 'rgba(0,0,0,.05)' } },
+          y: { title: { display: true, text: 'Avg Grant Value (RM)', color: cssVar('--text2'), font: { size: 11 } }, beginAtZero: true, grid: { color: 'rgba(0,0,0,.05)' } },
+        },
+      },
     });
   }
 }

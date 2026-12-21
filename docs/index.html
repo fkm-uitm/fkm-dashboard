@@ -170,9 +170,8 @@
     <div class="chart-grid two">
       <div class="chart-card">
         <div class="chart-card-header">
-          <h3>Grants by Level and Status</h3>
-          <p>International and national, active vs. completed</p>
-          <p class="chart-hint">Click a bar to filter Grants</p>
+          <h3>Grants by Year</h3>
+          <p>Active vs. completed grants by year started</p>
         </div>
         <div class="chart-wrap"><canvas id="chart-grants"></canvas></div>
       </div>
@@ -235,6 +234,7 @@
       <button class="staff-subpage-tab active" data-stafftab="profiles" role="tab" aria-selected="true">Profiles</button>
       <button class="staff-subpage-tab" data-stafftab="matrix" role="tab" aria-selected="false">Matrix</button>
       <button class="staff-subpage-tab" data-stafftab="heatmap" role="tab" aria-selected="false">Heatmap</button>
+      <button class="staff-subpage-tab" data-stafftab="scatter" role="tab" aria-selected="false">Scatter</button>
     </div>
 
     <!-- Profiles subpage -->
@@ -263,6 +263,24 @@
         </div>
         <div id="staff-grid" class="staff-grid"></div>
         <div class="pagination" id="staff-pagination" style="padding:0 20px 16px"></div>
+      </div>
+    </div>
+
+    <!-- Scatter subpage -->
+    <div id="staff-subpage-scatter" hidden>
+      <div class="hm-card">
+        <div class="hm-toolbar">
+          <div>
+            <h3 class="hm-title">H-Index vs Indexed Publications</h3>
+            <p class="hm-desc">Each dot is a staff member. Click a dot to open their profile.</p>
+          </div>
+          <select id="scatter-metric" class="filter-select" aria-label="Y-axis metric">
+            <option value="pubs_indexed">Indexed Pubs (Y)</option>
+            <option value="pubs_total">Total Pubs (Y)</option>
+            <option value="grants_total">Total Grants (Y)</option>
+          </select>
+        </div>
+        <div style="padding:0 20px 20px;height:420px"><canvas id="chart-staff-scatter"></canvas></div>
       </div>
     </div>
 
@@ -698,11 +716,11 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-datalabels/2.2.0/chartjs-plugin-datalabels.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script src="js/data.js?v=3"></script>
-<script src="js/overview.js?v=3"></script>
+<script src="js/overview.js?v=4"></script>
 <script src="js/staff.js?v=4"></script>
 <script src="js/publications.js?v=3"></script>
 <script src="js/grants.js?v=3"></script>
-<script src="js/subpages.js?v=3"></script>
+<script src="js/subpages.js?v=4"></script>
 <script src="js/app.js?v=4"></script>
 <script src="js/reports.js?v=3"></script>
 <script src="js/about.js?v=3"></script>

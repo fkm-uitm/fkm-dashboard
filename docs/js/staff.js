@@ -281,6 +281,75 @@ function renderHeatmap() {
   </table>`;
 }
 
+// ── SCATTER: H-Index vs Publications ───────────────────────────────────────
+let _scatterChart = null;
+
+function renderStaffScatter() {
+  const el = document.getElementById('chart-staff-scatter'); if (!el) return;
+  const metric = document.getElementById('scatter-metric')?.value || 'pubs_indexed';
+
+  const metricLabel = { pubs_indexed: 'Indexed Pubs', pubs_total: 'Total Pubs', grants_total: 'Total Grants' }[metric];
+  const getY = s => metric === 'pubs_indexed' ? (s.pubs_indexed||0) :
+                    metric === 'pubs_total'   ? (s.pubs_indexed||0)+(s.pubs_other||0) :
+                    (s.grants_total||0);
+
+  const points = STAFF
+    .filter(s => s.h_scopus != null && s.h_scopus > 0)
+    .map(s => ({
+      x: s.h_scopus,
+      y: getY(s),
+      name: s.name,
+      slug: s.slug,
+      dept: s.department || '',
+    }));
+
+  // colour by department
+  const depts = [...new Set(STAFF.map(s => s.department||'Unknown'))].sort();
+  const palette = ['#2563eb','#7c3aed','#059669','#d97706','#dc2626','#0891b2','#be185d','#16a34a','#9333ea','#ea580c'];
+  const deptColor = new Map(depts.map((d, i) => [d, palette[i % palette.length]]));
+
+  if (_scatterChart) { _scatterChart.destroy(); _scatterChart = null; }
+
+  _scatterChart = new Chart(el, {
+    type: 'scatter',
+    data: {
+      datasets: [{
+        data: points,
+        backgroundColor: points.map(p => (deptColor.get(p.dept)||'#2563eb') + 'cc'),
+        borderColor:     points.map(p => deptColor.get(p.dept)||'#2563eb'),
+        borderWidth: 1,
+        pointRadius: 7,
+        pointHoverRadius: 10,
+      }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false, animation: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: c => {
+              const p = c.raw;
+              return [`${p.name}`, `H-Index: ${p.x}  ${metricLabel}: ${p.y}`, p.dept].filter(Boolean);
+            },
+          },
+        },
+        datalabels: { display: false },
+      },
+      scales: {
+        x: { title: { display: true, text: 'H-Index (Scopus)', color: cssVar('--text2'), font: { size: 12 } }, beginAtZero: true, ticks: { precision: 0 }, grid: { color: 'rgba(0,0,0,.05)' } },
+        y: { title: { display: true, text: metricLabel, color: cssVar('--text2'), font: { size: 12 } }, beginAtZero: true, ticks: { precision: 0 }, grid: { color: 'rgba(0,0,0,.05)' } },
+      },
+      onClick(_e, elements) {
+        if (!elements.length) return;
+        const p = points[elements[0].index];
+        switchToProfile(p.slug);
+      },
+    },
+  });
+  el.style.cursor = 'pointer';
+}
+
 function switchToProfile(slug) {
   // Switch to Profiles tab then open the profile
   document.querySelectorAll('.staff-subpage-tab').forEach(t => {
