@@ -335,8 +335,14 @@ document.querySelector('.staff-subpage-tabs').addEventListener('click', e => {
   });
   document.getElementById('staff-subpage-profiles').hidden = key !== 'profiles';
   document.getElementById('staff-subpage-matrix').hidden   = key !== 'matrix';
-  if (key === 'matrix') renderMatrixTable();
+  document.getElementById('staff-subpage-heatmap').hidden  = key !== 'heatmap';
+  if (key === 'matrix')  renderMatrixTable();
+  if (key === 'heatmap') renderHeatmap();
 });
+
+// Heatmap filters
+document.getElementById('hm-search')?.addEventListener('input',  () => renderHeatmap());
+document.getElementById('hm-metric')?.addEventListener('change', () => renderHeatmap());
 
 // Matrix search + sort header
 document.getElementById('matrix-search').addEventListener('input', () => { matrixPage=1; renderMatrixTable(); });

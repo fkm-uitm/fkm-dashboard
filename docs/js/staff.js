@@ -187,6 +187,100 @@ function renderMatrixTable() {
     : `<tr><td class="empty" colspan="11">No staff match.</td></tr>`;
 }
 
+// ── HEATMAP ────────────────────────────────────────────────────────────────
+function renderHeatmap() {
+  const wrap = document.getElementById('hm-wrap');
+  if (!wrap) return;
+
+  const q       = (document.getElementById('hm-search')?.value || '').trim().toLowerCase();
+  const metric  = document.getElementById('hm-metric')?.value || 'pubs_all';
+
+  // Year range: last 12 years up to current
+  const curYear = new Date().getFullYear();
+  const years   = Array.from({ length: 12 }, (_, i) => curYear - 11 + i); // oldest→newest
+
+  // Build per-staff per-year counts from PUBS / GRANTS
+  const pubsBySlugYear  = new Map(); // slug → Map(year → count)
+  const ipubsBySlugYear = new Map();
+  const grantsBySlugYear = new Map();
+
+  for (const p of PUBS) {
+    const yr = p.date ? +p.date.slice(0, 4) : null;
+    if (!yr || !years.includes(yr)) continue;
+    if (!pubsBySlugYear.has(p.slug))  pubsBySlugYear.set(p.slug, new Map());
+    if (!ipubsBySlugYear.has(p.slug)) ipubsBySlugYear.set(p.slug, new Map());
+    const m = pubsBySlugYear.get(p.slug);
+    m.set(yr, (m.get(yr) || 0) + 1);
+    if (p.indexed) {
+      const mi = ipubsBySlugYear.get(p.slug);
+      mi.set(yr, (mi.get(yr) || 0) + 1);
+    }
+  }
+
+  for (const g of GRANTS) {
+    const yr = g.year_start ? +g.year_start : null;
+    if (!yr || !years.includes(yr)) continue;
+    if (!grantsBySlugYear.has(g.slug)) grantsBySlugYear.set(g.slug, new Map());
+    const m = grantsBySlugYear.get(g.slug);
+    m.set(yr, (m.get(yr) || 0) + 1);
+  }
+
+  const getMap = slug => {
+    if (metric === 'pubs_indexed') return ipubsBySlugYear.get(slug) || new Map();
+    if (metric === 'grants')       return grantsBySlugYear.get(slug) || new Map();
+    return pubsBySlugYear.get(slug) || new Map();
+  };
+
+  // Filter staff and sort by total (desc)
+  let staff = STAFF.filter(s => !q || (s.name||'').toLowerCase().includes(q));
+  staff = staff.map(s => ({ s, vals: years.map(y => getMap(s.slug).get(y) || 0) }))
+               .sort((a, b) => b.vals.reduce((x,v)=>x+v,0) - a.vals.reduce((x,v)=>x+v,0));
+
+  // Global max for colour scale
+  const allVals = staff.flatMap(r => r.vals);
+  const maxVal  = Math.max(1, ...allVals);
+  document.getElementById('hm-leg-max').textContent = maxVal;
+
+  // Colour: 0 = #f0f4f8, max = #0369a1 (deep blue)
+  const colour = v => {
+    if (!v) return '#f0f4f8';
+    const t = Math.pow(v / maxVal, 0.55); // gamma compress so low values still show
+    // interpolate white → brand blue (#0891b2)
+    const r = Math.round(240 - t * (240 - 8));
+    const g = Math.round(244 - t * (244 - 145));
+    const b = Math.round(248 - t * (248 - 178));
+    return `rgb(${r},${g},${b})`;
+  };
+
+  // Build the HTML table (no Chart.js — pure DOM for performance with 134 rows)
+  const colW = 38;
+  const headerRow = `<tr class="hm-header-row">
+    <th class="hm-name-th">Staff</th>
+    ${years.map(y => `<th class="hm-yr-th" title="${y}">${y}</th>`).join('')}
+    <th class="hm-tot-th">Total</th>
+  </tr>`;
+
+  const bodyRows = staff.map(({ s, vals }) => {
+    const total = vals.reduce((a, v) => a + v, 0);
+    if (!total && q) return ''; // hide zero rows when filtering
+    const cells = vals.map((v, i) => {
+      const bg = colour(v);
+      const fg = v / maxVal > 0.55 ? '#fff' : '#1e293b';
+      return `<td class="hm-cell" style="background:${bg};color:${fg}" title="${years[i]}: ${v}">${v || ''}</td>`;
+    }).join('');
+    return `<tr class="hm-row">
+      <td class="hm-name-cell"><button class="name-btn" data-slug="${esc(s.slug)}" onclick="switchToProfile('${esc(s.slug)}')">${esc(s.name||s.slug)}</button></td>
+      ${cells}
+      <td class="hm-tot">${total || '<span style="color:var(--text3)">0</span>'}</td>
+    </tr>`;
+  }).join('');
+
+  wrap.innerHTML = `<table class="hm-table">
+    <thead>${headerRow}</thead>
+    <tbody>${bodyRows || '<tr><td colspan="' + (years.length + 2) + '" class="empty">No staff match.</td></tr>'}</tbody>
+  </table>`;
+}
+
 function switchToProfile(slug) {
   // Switch to Profiles tab then open the profile
   document.querySelectorAll('.staff-subpage-tab').forEach(t => {
