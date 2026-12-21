@@ -168,6 +168,23 @@ function _renderSpPubOverview(cfg, key) {
   const topStaff = Object.entries(byStaff).sort((a, b) => b[1] - a[1]).slice(0, 10);
   const color = cfg.color;
 
+  // For pages with no data (e.g. Q1/Q2), show a dedicated empty-state card
+  if (cfg.empty && total === 0) {
+    el.innerHTML = `
+      <div class="sp-empty-state">
+        <div class="sp-empty-icon">📊</div>
+        <h3 class="sp-empty-title">${esc(cfg.title)} — Data Not Available</h3>
+        <p class="sp-empty-body">${esc(cfg.empty)}</p>
+        <div class="sp-empty-hint">
+          <strong>What is Q1/Q2?</strong> Journal quartile rankings (Q1 = top 25%, Q2 = top 50%)
+          are assigned by Scimago Journal Rankings (SJR) and Clarivate Journal Citation Reports (JCR).
+          They are not currently published in the UiTM Expert Portal data feed.
+        </div>
+        <a href="https://www.scimagojr.com/" target="_blank" rel="noopener" class="sp-empty-link">Browse Scimago rankings ↗</a>
+      </div>`;
+    return;
+  }
+
   el.innerHTML = `
     <div class="sp-kpi-row">
       ${_spKpi(num(total), cfg.title, 'all time', color)}

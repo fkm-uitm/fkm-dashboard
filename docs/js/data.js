@@ -135,13 +135,52 @@ const SVG = {
   star:     `<svg viewBox="0 0 20 20" fill="currentColor" class="kpi-icon" aria-hidden="true"><path fill-rule="evenodd" d="M10.868 2.884c-.321-.772-1.415-.772-1.736 0l-1.83 4.401-4.753.381c-.833.067-1.171 1.107-.536 1.651l3.62 3.102-1.106 4.637c-.194.813.691 1.456 1.405 1.02L10 15.591l4.069 2.485c.713.436 1.598-.207 1.404-1.02l-1.106-4.637 3.62-3.102c.635-.544.297-1.584-.536-1.65l-4.752-.382-1.831-4.401Z" clip-rule="evenodd"/></svg>`,
 };
 
-function kpi(label, value, sub, color, iconKey) {
+// spark: array of numbers (oldest→newest), trend: {pct, dir} optional
+function kpi(label, value, sub, color, iconKey, spark, trend) {
+  const sparkSvg = spark && spark.length > 1 ? _kpiSparkSvg(spark, color) : '';
+  const trendBadge = trend ? _kpiTrend(trend) : '';
   return `<div class="kpi" style="--kpi-color:${color}">
     ${SVG[iconKey] || ''}
-    <div class="kpi-value num">${esc(String(value))}</div>
+    <div class="kpi-value-row">
+      <div class="kpi-value num">${esc(String(value))}</div>
+      ${trendBadge}
+    </div>
     <div class="kpi-label">${esc(label)}</div>
     <div class="kpi-sub">${esc(sub)}</div>
+    ${sparkSvg}
   </div>`;
+}
+
+function _kpiSparkSvg(vals, color) {
+  const W = 80, H = 24, PAD = 2;
+  const mn = Math.min(...vals), mx = Math.max(...vals);
+  const range = mx - mn || 1;
+  const pts = vals.map((v, i) => {
+    const x = PAD + (i / (vals.length - 1)) * (W - PAD * 2);
+    const y = H - PAD - ((v - mn) / range) * (H - PAD * 2);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  }).join(' ');
+  // fill polygon: close at bottom-right and bottom-left
+  const first = vals.map((v, i) => {
+    const x = PAD + (i / (vals.length - 1)) * (W - PAD * 2);
+    const y = H - PAD - ((v - mn) / range) * (H - PAD * 2);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  });
+  const fillPts = [...first.map((p,i,a) => i===0?p:p), `${(W-PAD).toFixed(1)},${(H-PAD).toFixed(1)}`, `${PAD},${(H-PAD).toFixed(1)}`].join(' ');
+  return `<svg class="kpi-spark" viewBox="0 0 ${W} ${H}" aria-hidden="true" preserveAspectRatio="none">
+    <polygon points="${fillPts}" fill="${color}" opacity="0.15"/>
+    <polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${first[first.length-1].split(',')[0]}" cy="${first[first.length-1].split(',')[1]}" r="2.5" fill="${color}"/>
+  </svg>`;
+}
+
+function _kpiTrend({ pct, dir }) {
+  if (pct == null) return '';
+  const isUp = dir === 'up';
+  const col = isUp ? '#16a34a' : '#dc2626';
+  const arrow = isUp ? '↑' : '↓';
+  const label = Math.abs(pct) >= 1 ? `${arrow}${Math.round(Math.abs(pct))}%` : `${arrow}<1%`;
+  return `<span class="kpi-trend" style="color:${col}">${label}</span>`;
 }
 
 // ── Year selects ──────────────────────────────────────────────────────────

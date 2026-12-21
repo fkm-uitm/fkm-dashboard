@@ -11,8 +11,7 @@ function renderOverview(s) {
   const hMedian = hVals.length ? [...hVals].sort((a,b)=>a-b)[Math.floor(hVals.length/2)] : 0;
 
   const { filteredPubs, filteredGrants } = getOvFilteredData();
-  // deduplicate by ref to count unique papers (a pub shared by multiple authors = 1 paper)
-  const uniqueRefs    = p => p.ref || p.title; // fall back to title if no ref
+  const uniqueRefs    = p => p.ref || p.title;
   const SWE_IDX = new Set(['SCOPUS', 'WEB OF SCIENCE', 'ERA']);
   const uniqIndexed   = new Set(filteredPubs.filter(p =>  p.indexed).map(uniqueRefs));
   const uniqSWE       = new Set(filteredPubs.filter(p =>  p.indexed && SWE_IDX.has(p.index_name)).map(uniqueRefs));
@@ -25,22 +24,56 @@ function renderOverview(s) {
   const activeGrants = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
   const totalAcquisition = filteredGrants.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
 
+  // ── Sparkline & trend data (last 8 years, all pubs — not date-filtered) ──
+  const curYear = new Date().getFullYear();
+  const sparkYears = Array.from({ length: 8 }, (_, i) => curYear - 7 + i);
+
+  const _sweByYr  = new Map(), _othByYr = new Map(), _corrByYr = new Map(),
+        _frstByYr = new Map(), _grByYr  = new Map();
+  for (const p of PUBS) {
+    const yr = p.date ? +p.date.slice(0, 4) : null;
+    if (!yr || !sparkYears.includes(yr)) continue;
+    if (p.indexed && SWE_IDX.has(p.index_name)) _sweByYr.set(yr, (_sweByYr.get(yr)||0)+1);
+    if (!p.indexed) _othByYr.set(yr, (_othByYr.get(yr)||0)+1);
+    if (p._is_corresponding) _corrByYr.set(yr, (_corrByYr.get(yr)||0)+1);
+    if (p._is_first_author)  _frstByYr.set(yr, (_frstByYr.get(yr)||0)+1);
+  }
+  for (const g of GRANTS) {
+    const yr = g.year_start ? +g.year_start : null;
+    if (!yr || !sparkYears.includes(yr)) continue;
+    _grByYr.set(yr, (_grByYr.get(yr)||0)+1);
+  }
+  const _spark = m => sparkYears.map(y => m.get(y) || 0);
+  const _trend = (vals) => {
+    const prev = vals[vals.length - 2], curr = vals[vals.length - 1];
+    if (!prev) return null;
+    const pct = ((curr - prev) / prev) * 100;
+    return { pct, dir: pct >= 0 ? 'up' : 'down' };
+  };
+
+  const sparkSwe  = _spark(_sweByYr);
+  const sparkOth  = _spark(_othByYr);
+  const sparkCorr = _spark(_corrByYr);
+  const sparkFrst = _spark(_frstByYr);
+  const sparkGr   = _spark(_grByYr);
+  const sparkTot  = sparkYears.map((y, i) => (sparkSwe[i]||0) + (sparkOth[i]||0));
+
   document.getElementById('kpi-row1').innerHTML = [
     kpi('Avg H-Index (Scopus)',  s.h_scopus_avg ?? '--', `Max: ${hMax}, Median: ${hMedian}`, '#7c3aed', 'chart'),
-    kpi('Indexed publications',  num(sweCount),          `Scopus/WoS/ERA · ${num(indexedCount)} incl. MyCite`, '#0891b2', 'doc'),
-    kpi('Other publications',    num(otherCount),        'Non-indexed / proceedings',    '#059669', 'docs'),
-    kpi('Total publications',    num(indexedCount+otherCount),'All publication types (unique)',  '#d97706', 'sum'),
-    kpi('Corresponding Author',  num(corrCount),         'Scopus & WoS indexed only',  '#7c3aed', 'doc'),
-    kpi('First Author',          num(firstCount),        'Scopus & WoS indexed only',  '#be185d', 'doc'),
+    kpi('Indexed publications',  num(sweCount),  `Scopus/WoS/ERA · ${num(indexedCount)} incl. MyCite`, '#0891b2', 'doc',  sparkSwe,  _trend(sparkSwe)),
+    kpi('Other publications',    num(otherCount),'Non-indexed / proceedings',  '#059669', 'docs', sparkOth,  _trend(sparkOth)),
+    kpi('Total publications',    num(indexedCount+otherCount),'All publication types (unique)', '#d97706', 'sum', sparkTot, _trend(sparkTot)),
+    kpi('Corresponding Author',  num(corrCount), 'Scopus & WoS indexed only',  '#7c3aed', 'doc',  sparkCorr, _trend(sparkCorr)),
+    kpi('First Author',          num(firstCount),'Scopus & WoS indexed only',  '#be185d', 'doc',  sparkFrst, _trend(sparkFrst)),
   ].join('');
 
   const acqLabel = totalAcquisition > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY') : '--';
   document.getElementById('kpi-row2').innerHTML = [
-    kpi('Active grants',      num(activeGrants),              `of ${num(filteredGrants.length)} total`, '#16a34a', 'beaker'),
-    kpi('Total grants',       num(filteredGrants.length),     'All levels and statuses',                '#dc2626', 'money'),
-    kpi('Grant cost',         acqLabel,                       'Self-reported total acquisition',        '#0891b2', 'handshake'),
-    kpi('PhD supervision',    num(s.phd_total),               'Graduated and ongoing',                  '#7c3aed', 'cap'),
-    kpi('Master supervision', num(s.master_total),            'Graduated and ongoing',                  '#2563eb', 'cap'),
+    kpi('Active grants',      num(activeGrants),          `of ${num(filteredGrants.length)} total`, '#16a34a', 'beaker',   sparkGr, _trend(sparkGr)),
+    kpi('Total grants',       num(filteredGrants.length), 'All levels and statuses',                '#dc2626', 'money',    sparkGr, null),
+    kpi('Grant cost',         acqLabel,                   'Self-reported total acquisition',        '#0891b2', 'handshake'),
+    kpi('PhD supervision',    num(s.phd_total),           'Graduated and ongoing',                  '#7c3aed', 'cap'),
+    kpi('Master supervision', num(s.master_total),        'Graduated and ongoing',                  '#2563eb', 'cap'),
   ].join('');
 
   drawCharts();
@@ -354,28 +387,55 @@ function drawGrantsTrendChart(ovGrants) {
     { label: 'Completed', data: dataCompleted, backgroundColor: '#93c5fd', borderRadius: 3, maxBarThickness: 20 },
   ];
 
-  if (existing) {
-    existing.data.labels   = years;
-    existing.data.datasets = datasets;
-    existing.update('none');
-  } else {
-    charts.set(id, new Chart(el, {
-      type: 'bar',
-      data: { labels: years, datasets },
-      options: {
-        responsive: true, maintainAspectRatio: false, animation: false,
-        plugins: {
-          legend: { display: true, position: 'bottom', labels: { boxWidth: 12, padding: 12, color: cssVar('--text'), font: { size: 12 } } },
-          tooltip: { mode: 'index', callbacks: { label: c => ` ${c.dataset.label}: ${c.raw}` } },
-          datalabels: { display: false },
-        },
-        scales: {
-          x: { grid: { display: false } },
-          y: { beginAtZero: true, ticks: { precision: 0 } },
-        },
-      }
-    }));
-  }
+  const makeChart = () => charts.set(id, new Chart(el, {
+    type: 'bar',
+    data: { labels: years, datasets },
+    options: {
+      responsive: true, maintainAspectRatio: false, animation: false,
+      cursor: 'pointer',
+      plugins: {
+        legend: { display: true, position: 'bottom', labels: { boxWidth: 12, padding: 12, color: cssVar('--text'), font: { size: 12 } } },
+        tooltip: { mode: 'index', callbacks: {
+          label: c => ` ${c.dataset.label}: ${c.raw}`,
+          footer: () => 'Click to filter grants list',
+        }},
+        datalabels: { display: false },
+      },
+      scales: {
+        x: { grid: { display: false } },
+        y: { beginAtZero: true, ticks: { precision: 0 } },
+      },
+      onClick(evt, elements) {
+        if (!elements.length) return;
+        const yr = years[elements[0].index];
+        // Navigate to grants list page filtered by this year
+        showPage('grants');
+        setTimeout(() => {
+          // Switch to list tab
+          const listTab = document.querySelector('[data-subtab="grants-list"]');
+          if (listTab) listTab.click();
+          // Set year filters
+          const yfEl = document.getElementById('grants-year-from');
+          const ytEl = document.getElementById('grants-year-to');
+          if (yfEl) yfEl.value = yr;
+          if (ytEl) ytEl.value = yr;
+          // Show xf badge on grants page
+          updateXfBadge('grants-xf-badge', `Year: ${yr}`, () => {
+            const f = document.getElementById('grants-year-from');
+            const t = document.getElementById('grants-year-to');
+            if (f) f.value = '';
+            if (t) t.value = '';
+            renderGrantsTable();
+            updateXfBadge('grants-xf-badge', null, null);
+          });
+          renderGrantsTable();
+        }, 50);
+      },
+    }
+  }));
+
+  if (existing) { existing.destroy(); charts.delete(id); }
+  makeChart();
 }
 
 // ── Lollipop chart (horizontal) ───────────────────────────────────────────────
