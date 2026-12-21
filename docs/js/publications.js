@@ -7,10 +7,12 @@ function getPubsList() {
   const yt = +document.getElementById('pubs-year-to').value   || null;
   const cat = getPubCat();
   let rows = [...PUBS];
-  if (xf.pubs_type === 'indexed')      rows = rows.filter(p =>  p.indexed);
-  else if (xf.pubs_type === 'other')   rows = rows.filter(p => !p.indexed);
-  else if (cat === 'indexed')          rows = rows.filter(p =>  p.indexed);
-  else if (cat === 'nonindexed')       rows = rows.filter(p => !p.indexed);
+  if (xf.pubs_type === 'indexed')           rows = rows.filter(p =>  p.indexed);
+  else if (xf.pubs_type === 'other')        rows = rows.filter(p => !p.indexed);
+  else if (cat === 'indexed')               rows = rows.filter(p =>  p.indexed);
+  else if (cat === 'nonindexed')            rows = rows.filter(p => !p.indexed);
+  else if (cat === 'corresponding')         rows = rows.filter(p =>  p._is_corresponding);
+  else if (cat === 'first')                 rows = rows.filter(p =>  p._is_first_author);
   const type = getPubType();
   if (type !== 'all') rows = rows.filter(p => (p.type||'').toUpperCase() === type.toUpperCase());
   if (yf) rows = rows.filter(p => p.date && +p.date.slice(0,4) >= yf);
@@ -126,6 +128,8 @@ function renderPubsOverview() {
     <div class="pov-kpi" style="--kpi-color:#2563eb"><div class="pk-v">${num(idxUq.size)}</div><div class="pk-k">All Indexed</div><div class="pk-s">Incl. MyCite &amp; others</div></div>
     <div class="pov-kpi" style="--kpi-color:#059669"><div class="pk-v">${num(nonIdx.length)}</div><div class="pk-k">Non-Indexed</div><div class="pk-s">Proceedings, books, etc.</div></div>
     <div class="pov-kpi" style="--kpi-color:#d97706"><div class="pk-v">${num(totalUq.size)}</div><div class="pk-k">Total Unique</div><div class="pk-s">All types combined</div></div>
+    <div class="pov-kpi" style="--kpi-color:#7c3aed"><div class="pk-v">${num(pubs.filter(p=>p._is_corresponding).length)}</div><div class="pk-k">Corresponding Author</div><div class="pk-s">Scopus &amp; WoS only</div></div>
+    <div class="pov-kpi" style="--kpi-color:#be185d"><div class="pk-v">${num(pubs.filter(p=>p._is_first_author).length)}</div><div class="pk-k">First Author</div><div class="pk-s">Scopus &amp; WoS only</div></div>
   </div>
 
   <div class="pov-charts">
@@ -413,23 +417,33 @@ function renderPubsTable() {
   const page  = rows.slice(start, start+PAGE_SIZE);
   const cat2 = getPubCat();
   const showCatHdr = cat2 === 'all' && !xf.pubs_type;
+  const showRoleCol = rows.some(p => p._is_corresponding || p._is_first_author);
   document.getElementById('pubs-th-cat').hidden = !showCatHdr;
+  document.getElementById('pubs-th-role').hidden = !showRoleCol;
   const tabLabel = cat2 === 'indexed' ? 'indexed publications' : cat2 === 'nonindexed' ? 'non-indexed publications' : 'publications';
   document.getElementById('pubs-count').textContent =
     `${rows.length.toLocaleString()} ${tabLabel}${q?` matching "${q}"`:''}`;
   document.getElementById('pubs-pagination').innerHTML = paginHTML(total, pageState.pubs, 'pubs');
 
   document.getElementById('pubs-tbody').innerHTML = page.length
-    ? page.map((p,i) => `
+    ? page.map((p,i) => {
+        const roleHtml = p._is_corresponding
+          ? '<span class="badge badge-corr">Corresponding</span>'
+          : p._is_first_author
+            ? '<span class="badge badge-first">First Author</span>'
+            : '';
+        return `
       <tr>
         <td class="muted">${start+i+1}</td>
         <td class="clip wide"><button class="title-btn" data-pubidx="${PUBS.indexOf(p)}" title="${esc(p.title)}">${esc(p.title||'(no title)')}</button></td>
         <td>${esc(nice(p.type))}</td>
         ${showCatHdr ? `<td>${p.indexed ? '<span class="badge badge-indexed">Indexed</span>' : '<span class="badge badge-other">Other</span>'}</td>` : ''}
+        ${showRoleCol ? `<td>${roleHtml}</td>` : ''}
         <td style="white-space:nowrap">${esc(p.date||'')}</td>
         <td style="white-space:nowrap">${esc(p.name||'')}</td>
-      </tr>`).join('')
-    : `<tr><td class="empty" colspan="${showCatHdr?6:5}">No publications match the current filters.</td></tr>`;
+      </tr>`;
+      }).join('')
+    : `<tr><td class="empty" colspan="${showCatHdr && showRoleCol ? 7 : showCatHdr || showRoleCol ? 6 : 5}">No publications match the current filters.</td></tr>`;
 }
 
 // ── PUB DETAIL DRAWER ──────────────────────────────────────────────────────
@@ -448,6 +462,11 @@ function openPubDrawer(pubIdx) {
       <dd>${esc(nice(p.type))}</dd>
       <dt>Category</dt>
       <dd>${p.indexed ? '<span class="badge badge-indexed">Indexed Publication</span>' : '<span class="badge badge-other">Other Publication</span>'}</dd>
+      ${p._is_corresponding || p._is_first_author ? `
+      <dt>Author Role</dt>
+      <dd>${p._is_corresponding ? '<span class="badge badge-corr">Corresponding Author</span>' : ''}${p._is_first_author ? ' <span class="badge badge-first">First Author</span>' : ''}</dd>
+      ${p._corr_email ? `<dt>Corr. Email</dt><dd style="font-size:12px">${esc(p._corr_email)}</dd>` : ''}
+      ` : ''}
       <dt>Group</dt>
       <dd>${esc(p.group || '--')}</dd>
       <dt>Author</dt>

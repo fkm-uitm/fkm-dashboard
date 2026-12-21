@@ -49,19 +49,43 @@
       Overview
     </button>
 
-    <button class="nav-item" data-page="pubs">
-      <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-        <path fill-rule="evenodd" d="M4 4a2 2 0 0 1 2-2h4.586A2 2 0 0 1 12 2.586L15.414 6A2 2 0 0 1 16 7.414V16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4Zm2 6a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1Zm1 3a1 1 0 1 0 0 2h4a1 1 0 1 0 0-2H7Z" clip-rule="evenodd"/>
-      </svg>
-      Publications
-    </button>
+    <!-- Publications expandable group -->
+    <div class="nav-group" id="navg-pubs">
+      <button class="nav-item" data-page="pubs" aria-expanded="false">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M4 4a2 2 0 0 1 2-2h4.586A2 2 0 0 1 12 2.586L15.414 6A2 2 0 0 1 16 7.414V16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4Zm2 6a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1Zm1 3a1 1 0 1 0 0 2h4a1 1 0 1 0 0-2H7Z" clip-rule="evenodd"/>
+        </svg>
+        Publications
+        <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 0 1 .02-1.06L11.168 10 7.23 6.29a.75.75 0 1 1 1.04-1.08l4.5 4.25a.75.75 0 0 1 0 1.08l-4.5 4.25a.75.75 0 0 1-1.06-.02Z" clip-rule="evenodd"/></svg>
+      </button>
+      <div class="nav-subitems" id="navs-pubs" hidden>
+        <button class="nav-subitem" data-page="pubs">Overview</button>
+        <button class="nav-subitem" data-page="pubs/corresponding">Corresponding Author</button>
+        <button class="nav-subitem" data-page="pubs/indexed-jp">Indexed Journal &amp; Proc.</button>
+        <button class="nav-subitem" data-page="pubs/co-author">Indexed Co-Author</button>
+        <button class="nav-subitem" data-page="pubs/q1q2">Q1 / Q2</button>
+        <button class="nav-subitem" data-page="pubs/mycite">MyCite</button>
+        <button class="nav-subitem" data-page="pubs/book">Book &amp; Chap. in Book</button>
+        <button class="nav-subitem" data-page="pubs/nonindexed-jp">Non-Indexed J &amp; P</button>
+        <button class="nav-subitem" data-page="pubs/other">Other Publication</button>
+      </div>
+    </div>
 
-    <button class="nav-item" data-page="grants">
-      <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-        <path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16ZM8.798 7.45c.512-.67 1.135-1.2 1.927-1.2.68 0 1.212.405 1.555.952.343.546.47 1.233.47 1.798 0 .68-.262 1.37-.752 1.86a3.45 3.45 0 0 1-.673.502v.138a1 1 0 1 1-2 0v-.6a1 1 0 0 1 1-1 1.45 1.45 0 0 0 .88-.316c.198-.194.345-.484.345-.784 0-.365-.077-.712-.22-.946-.143-.228-.295-.304-.405-.304-.277 0-.609.235-1.021.77a1 1 0 0 1-1.606-1.17ZM10 15a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" clip-rule="evenodd"/>
-      </svg>
-      Grants
-    </button>
+    <!-- Grants expandable group -->
+    <div class="nav-group" id="navg-grants">
+      <button class="nav-item" data-page="grants" aria-expanded="false">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16ZM8.798 7.45c.512-.67 1.135-1.2 1.927-1.2.68 0 1.212.405 1.555.952.343.546.47 1.233.47 1.798 0 .68-.262 1.37-.752 1.86a3.45 3.45 0 0 1-.673.502v.138a1 1 0 1 1-2 0v-.6a1 1 0 0 1 1-1 1.45 1.45 0 0 0 .88-.316c.198-.194.345-.484.345-.784 0-.365-.077-.712-.22-.946-.143-.228-.295-.304-.405-.304-.277 0-.609.235-1.021.77a1 1 0 0 1-1.606-1.17ZM10 15a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" clip-rule="evenodd"/>
+        </svg>
+        Grants
+        <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 0 1 .02-1.06L11.168 10 7.23 6.29a.75.75 0 1 1 1.04-1.08l4.5 4.25a.75.75 0 0 1 0 1.08l-4.5 4.25a.75.75 0 0 1-1.06-.02Z" clip-rule="evenodd"/></svg>
+      </button>
+      <div class="nav-subitems" id="navs-grants" hidden>
+        <button class="nav-subitem" data-page="grants">Overview</button>
+        <button class="nav-subitem" data-page="grants/pi">Principal Investigator</button>
+        <button class="nav-subitem" data-page="grants/acquisition">Grant Acquisition</button>
+      </div>
+    </div>
 
     <button class="nav-item" data-page="staff">
       <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
@@ -278,34 +302,39 @@
 
   <!-- ══ PUBLICATIONS ════════════════════════════════════════════════ -->
   <div id="page-pubs" class="content" hidden>
-    <div class="page-header">
-      <h2>Publications</h2>
-      <p>Publications from the Expert portal for FKM Shah Alam academic staff.</p>
-    </div>
-    <div class="sub-tabs" role="tablist" aria-label="Publications view">
-      <button class="sub-tab active" role="tab" data-subtab="pubs-overview" aria-selected="true">Overview</button>
-      <button class="sub-tab" role="tab" data-subtab="pubs-quality" aria-selected="false">Journal Quality</button>
-      <button class="sub-tab" role="tab" data-subtab="pubs-list" aria-selected="false">List</button>
-    </div>
 
-    <!-- Overview sub-page -->
-    <div id="pubs-overview" role="tabpanel">
-      <div id="pubs-ov-content"><!-- filled by renderPubsOverview() --></div>
-    </div>
+    <!-- MAIN pubs page (shown when no sub-page active) -->
+    <div id="pubs-main-content">
+      <div class="page-header">
+        <h2>Publications</h2>
+        <p>Publications from the Expert portal for FKM Shah Alam academic staff.</p>
+      </div>
+      <div class="sub-tabs" role="tablist" aria-label="Publications view">
+        <button class="sub-tab active" role="tab" data-subtab="pubs-overview" aria-selected="true">Overview</button>
+        <button class="sub-tab" role="tab" data-subtab="pubs-quality" aria-selected="false">Journal Quality</button>
+        <button class="sub-tab" role="tab" data-subtab="pubs-list" aria-selected="false">List</button>
+      </div>
 
-    <!-- Journal Quality sub-page -->
-    <div id="pubs-quality" role="tabpanel" hidden>
-      <div id="pubs-q-content"><!-- filled by renderPubsQuality() --></div>
-    </div>
+      <!-- Overview tab -->
+      <div id="pubs-overview" role="tabpanel">
+        <div id="pubs-ov-content"><!-- filled by renderPubsOverview() --></div>
+      </div>
 
-    <!-- List sub-page -->
-    <div id="pubs-list" role="tabpanel" hidden>
+      <!-- Journal Quality tab -->
+      <div id="pubs-quality" role="tabpanel" hidden>
+        <div id="pubs-q-content"><!-- filled by renderPubsQuality() --></div>
+      </div>
+
+      <!-- List tab -->
+      <div id="pubs-list" role="tabpanel" hidden>
       <div class="tbl-card">
         <div class="toolbar">
           <select class="filter-select" id="pubs-filter-cat" aria-label="Filter by category">
             <option value="all">All Publications</option>
             <option value="indexed">Indexed (Scopus / WoS / ERA)</option>
             <option value="nonindexed">Non-Indexed</option>
+            <option value="corresponding">Corresponding Author</option>
+            <option value="first">First Author</option>
           </select>
           <select class="filter-select" id="pubs-filter-type" aria-label="Filter by type">
             <option value="all">All Types</option>
@@ -336,6 +365,7 @@
                 <th class="sortable" data-sort="title">Title <span class="sort-icon">↕</span></th>
                 <th class="sortable" data-sort="type">Type <span class="sort-icon">↕</span></th>
                 <th class="sortable" id="pubs-th-cat" data-sort="indexed">Category <span class="sort-icon">↕</span></th>
+                <th id="pubs-th-role">Role</th>
                 <th class="sortable" data-sort="date">Date <span class="sort-icon">↕</span></th>
                 <th class="sortable" data-sort="name">Author <span class="sort-icon">↕</span></th>
               </tr>
@@ -346,26 +376,49 @@
         <div class="pagination" id="pubs-pagination"></div>
       </div>
     </div>
+    </div><!-- /#pubs-main-content -->
+
+    <!-- SUB-PAGE container (hidden until a sub-page is chosen) -->
+    <div id="pubs-subpage-content" hidden>
+      <div class="sp-breadcrumb">
+        <button class="sp-breadcrumb-btn" data-page="pubs">Publications</button>
+        <span class="sp-breadcrumb-sep">/</span>
+        <span id="pubs-sp-title"></span>
+      </div>
+      <div class="page-header" style="padding-top:6px">
+        <h2 id="pubs-sp-heading"></h2>
+        <p id="pubs-sp-desc"></p>
+      </div>
+      <div class="sub-tabs" role="tablist" id="pubs-sp-tabs">
+        <button class="sub-tab active" data-sptab="pubs-sp-overview" aria-selected="true">Overview</button>
+        <button class="sub-tab" data-sptab="pubs-sp-list" aria-selected="false">List</button>
+      </div>
+      <div id="pubs-sp-overview" role="tabpanel"></div>
+      <div id="pubs-sp-list" role="tabpanel" hidden></div>
+    </div>
   </div>
 
   <!-- ══ GRANTS ══════════════════════════════════════════════════════ -->
   <div id="page-grants" class="content" hidden>
-    <div class="page-header">
-      <h2>Grants</h2>
-      <p>Research grants from the Expert portal, international and national, active and completed.</p>
-    </div>
-    <div class="sub-tabs" role="tablist" aria-label="Grants view">
-      <button class="sub-tab active" role="tab" data-subtab="grants-overview" aria-selected="true">Overview</button>
-      <button class="sub-tab" role="tab" data-subtab="grants-list" aria-selected="false">List</button>
-    </div>
 
-    <!-- Overview sub-page -->
-    <div id="grants-overview" role="tabpanel">
-      <div id="grants-ov-content"><!-- filled by renderGrantsOverview() --></div>
-    </div>
+    <!-- MAIN grants page -->
+    <div id="grants-main-content">
+      <div class="page-header">
+        <h2>Grants</h2>
+        <p>Research grants from the Expert portal, international and national, active and completed.</p>
+      </div>
+      <div class="sub-tabs" role="tablist" aria-label="Grants view">
+        <button class="sub-tab active" role="tab" data-subtab="grants-overview" aria-selected="true">Overview</button>
+        <button class="sub-tab" role="tab" data-subtab="grants-list" aria-selected="false">List</button>
+      </div>
 
-    <!-- List sub-page -->
-    <div id="grants-list" role="tabpanel" hidden>
+      <!-- Overview tab -->
+      <div id="grants-overview" role="tabpanel">
+        <div id="grants-ov-content"><!-- filled by renderGrantsOverview() --></div>
+      </div>
+
+      <!-- List tab -->
+      <div id="grants-list" role="tabpanel" hidden>
       <div class="tbl-card">
         <div class="toolbar">
           <select class="filter-select" id="grants-filter-role" aria-label="Filter by role">
@@ -418,6 +471,26 @@
         </div>
         <div class="pagination" id="grants-pagination"></div>
       </div>
+    </div>
+    </div><!-- /#grants-main-content -->
+
+    <!-- GRANT SUB-PAGE container -->
+    <div id="grants-subpage-content" hidden>
+      <div class="sp-breadcrumb">
+        <button class="sp-breadcrumb-btn" data-page="grants">Grants</button>
+        <span class="sp-breadcrumb-sep">/</span>
+        <span id="grants-sp-title"></span>
+      </div>
+      <div class="page-header" style="padding-top:6px">
+        <h2 id="grants-sp-heading"></h2>
+        <p id="grants-sp-desc"></p>
+      </div>
+      <div class="sub-tabs" role="tablist" id="grants-sp-tabs">
+        <button class="sub-tab active" data-sptab="grants-sp-overview" aria-selected="true">Overview</button>
+        <button class="sub-tab" data-sptab="grants-sp-list" aria-selected="false">List</button>
+      </div>
+      <div id="grants-sp-overview" role="tabpanel"></div>
+      <div id="grants-sp-list" role="tabpanel" hidden></div>
     </div>
   </div>
 
@@ -597,13 +670,14 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-datalabels/2.2.0/chartjs-plugin-datalabels.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<script src="js/data.js"></script>
-<script src="js/overview.js"></script>
-<script src="js/staff.js"></script>
-<script src="js/publications.js"></script>
-<script src="js/grants.js"></script>
-<script src="js/app.js"></script>
-<script src="js/reports.js"></script>
-<script src="js/about.js"></script>
+<script src="js/data.js?v=3"></script>
+<script src="js/overview.js?v=3"></script>
+<script src="js/staff.js?v=3"></script>
+<script src="js/publications.js?v=3"></script>
+<script src="js/grants.js?v=3"></script>
+<script src="js/subpages.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+<script src="js/reports.js?v=3"></script>
+<script src="js/about.js?v=3"></script>
 </body>
 </html>

@@ -305,6 +305,8 @@ function openStaffProfile(slug) {
   const staffSv     = SUPERVISION.filter(e => e.slug === slug);
   const staffCon    = CONSULTANCY.filter(e => e.slug === slug);
   const idxPubs     = staffPubs.filter(p => p.indexed);
+  const corrPubs    = staffPubs.filter(p => p._is_corresponding);
+  const firstPubs   = staffPubs.filter(p => p._is_first_author);
 
   // Auto-detect current year from latest pub data
   const allYears = PUBS.map(p => p.date ? +p.date.slice(0,4) : 0).filter(y => y > 2000);
@@ -428,6 +430,8 @@ function openStaffProfile(slug) {
             <div class="profile-kpi"><div class="label">Other indexed</div><div class="val num">${careerOtherIdx.length}</div></div>
             <div class="profile-kpi"><div class="label">Non-indexed</div><div class="val num">${careerNonIdx.length}</div></div>
             <div class="profile-kpi"><div class="label">Total pubs</div><div class="val num">${staffPubs.length}</div></div>
+            ${corrPubs.length ? `<div class="profile-kpi" style="--kpi-accent:#7c3aed"><div class="label">Corr. Author</div><div class="val num" style="color:#7c3aed">${corrPubs.length}</div><div class="sub">Scopus/WoS</div></div>` : ''}
+            ${firstPubs.length ? `<div class="profile-kpi" style="--kpi-accent:#be185d"><div class="label">First Author</div><div class="val num" style="color:#be185d">${firstPubs.length}</div><div class="sub">Scopus/WoS</div></div>` : ''}
             <div class="profile-kpi"><div class="label">Total grants</div><div class="val num">${staffGrants.length}</div><div class="sub">${staffGrants.filter(g=>(g.status||'').toUpperCase()==='ACTIVE').length} active</div></div>
             <div class="profile-kpi"><div class="label">PhD grads</div><div class="val num">${svPhdGrad.length}</div></div>
             <div class="profile-kpi"><div class="label">MSc grads</div><div class="val num">${svMscGrad.length}</div></div>
@@ -443,6 +447,8 @@ function openStaffProfile(slug) {
               <option value="all">All</option>
               <option value="indexed">Indexed</option>
               <option value="nonindexed">Non-Indexed</option>
+              <option value="corresponding">Corresponding Author</option>
+              <option value="first">First Author</option>
             </select>
             <select class="filter-select" id="prof-pub-year" data-proffilter aria-label="Filter by year">
               <option value="">All years</option>
@@ -544,8 +550,10 @@ function openStaffProfile(slug) {
     const cs  = panel.querySelector('#prof-con-status')?.value || 'all';
 
     let p = [...staffPubs];
-    if (cat === 'indexed')    p = p.filter(x => x.indexed);
-    if (cat === 'nonindexed') p = p.filter(x => !x.indexed);
+    if (cat === 'indexed')       p = p.filter(x => x.indexed);
+    if (cat === 'nonindexed')    p = p.filter(x => !x.indexed);
+    if (cat === 'corresponding') p = p.filter(x => x._is_corresponding);
+    if (cat === 'first')         p = p.filter(x => x._is_first_author);
     if (yr) p = p.filter(x => x.date && +x.date.slice(0,4) === yr);
     if (q)  p = p.filter(x => (x.title||'').toLowerCase().includes(q));
 

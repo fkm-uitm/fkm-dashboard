@@ -13,22 +13,86 @@ function paginHTML(total, current, key) {
 }
 
 // ── NAVIGATION ─────────────────────────────────────────────────────────────
-const PAGE_TITLES = { overview:'Overview', pubs:'Publications', grants:'Grants', staff:'Staff Profiles', report:'Progress Report', about:'About' };
+const PAGE_TITLES = {
+  overview: 'Overview', pubs: 'Publications', grants: 'Grants',
+  staff: 'Staff Profiles', report: 'Progress Report', about: 'About',
+  'pubs/corresponding': 'Corresponding Author',
+  'pubs/indexed-jp':    'Indexed Journal & Proceeding',
+  'pubs/co-author':     'Indexed Co-Author',
+  'pubs/q1q2':          'Q1 / Q2',
+  'pubs/mycite':        'MyCite',
+  'pubs/book':          'Book & Chapter in Book',
+  'pubs/nonindexed-jp': 'Non-Indexed Journal & Proceeding',
+  'pubs/other':         'Other Publication',
+  'grants/pi':          'Principal Investigator',
+  'grants/acquisition': 'Grant Acquisition',
+};
 
 function showPage(id) {
+  const mainId = id.includes('/') ? id.split('/')[0] : id;
+  const subId  = id.includes('/') ? id.split('/').slice(1).join('/') : 'main';
+
+  // Update nav-item active state
   document.querySelectorAll('.nav-item').forEach(b => {
-    const on = b.dataset.page === id;
+    const on = b.dataset.page === mainId;
     b.classList.toggle('active', on);
     b.setAttribute('aria-current', on ? 'page' : 'false');
   });
-  document.querySelectorAll('[id^="page-"]').forEach(p => { p.hidden = p.id !== 'page-' + id; });
-  document.getElementById('topbar-title').textContent = PAGE_TITLES[id] || id;
+
+  // Update nav-subitem active state
+  document.querySelectorAll('.nav-subitem').forEach(b => {
+    b.classList.toggle('active', b.dataset.page === id);
+  });
+
+  // Ensure sidebar group is expanded when navigating into it
+  if (mainId === 'pubs')   { const s = document.getElementById('navs-pubs');   if (s) s.hidden = false; document.querySelector('.nav-item[data-page="pubs"]')?.setAttribute('aria-expanded','true'); }
+  if (mainId === 'grants') { const s = document.getElementById('navs-grants'); if (s) s.hidden = false; document.querySelector('.nav-item[data-page="grants"]')?.setAttribute('aria-expanded','true'); }
+
+  // Show the right page container
+  document.querySelectorAll('[id^="page-"]').forEach(p => {
+    p.hidden = p.id !== 'page-' + mainId;
+  });
+
+  document.getElementById('topbar-title').textContent = PAGE_TITLES[id] || PAGE_TITLES[mainId] || id;
+
+  // Show/hide sub-page vs main content
+  if (mainId === 'pubs') {
+    const isMain = subId === 'main';
+    document.getElementById('pubs-main-content').hidden  = !isMain;
+    document.getElementById('pubs-subpage-content').hidden = isMain;
+    if (isMain) {
+      renderPubsTable();
+      setTimeout(renderPubsOverview, 50);
+      setTimeout(renderPubsQuality, 100);
+    } else {
+      renderPubSubpage(subId);
+    }
+  }
+
+  if (mainId === 'grants') {
+    const isMain = subId === 'main';
+    document.getElementById('grants-main-content').hidden  = !isMain;
+    document.getElementById('grants-subpage-content').hidden = isMain;
+    if (isMain) {
+      renderGrantsTable();
+      setTimeout(renderGrantsOverview, 50);
+    } else {
+      renderGrantSubpage(subId);
+    }
+  }
+
   if (id === 'overview') setTimeout(drawCharts, 50);
   if (id === 'report')   initReportPage();
   if (id === 'about')  { showAboutStats(); showFlaggedStaff(); }
-  if (id === 'pubs')   { renderPubsTable(); setTimeout(renderPubsOverview, 50); setTimeout(renderPubsQuality, 100); }
-  if (id === 'grants') { renderGrantsTable(); setTimeout(renderGrantsOverview, 50); }
+
   closeSidebar();
+}
+
+function _expandNavGroup(subitmsId, mainPage) {
+  const el = document.getElementById(subitmsId);
+  const btn = document.querySelector(`.nav-item[data-page="${mainPage}"]`);
+  if (el) el.hidden = false;
+  if (btn) btn.setAttribute('aria-expanded', 'true');
 }
 
 const FLAGGED_STAFF = [
@@ -125,7 +189,25 @@ function showAboutStats() {
     `<p style="margin:12px 0 0;font-size:12px;color:var(--text3)">Last updated ${esc(SUMMARY.generated || 'unknown')}. Source: UiTM Expert Portal.</p>`;
 }
 
-document.querySelectorAll('.nav-item').forEach(b => {
+// Nav-item clicks (top-level: pubs/grants toggle expand only; others navigate)
+document.querySelectorAll('.nav-item[data-page]').forEach(b => {
+  b.addEventListener('click', () => {
+    const page = b.dataset.page;
+    if (page === 'pubs' || page === 'grants') {
+      // Toggle expand/collapse only — do NOT navigate
+      const subitmsId = page === 'pubs' ? 'navs-pubs' : 'navs-grants';
+      const sub = document.getElementById(subitmsId);
+      const nowOpen = sub.hidden;
+      sub.hidden = !nowOpen;
+      b.setAttribute('aria-expanded', nowOpen ? 'true' : 'false');
+    } else {
+      showPage(page);
+    }
+  });
+});
+
+// Nav-subitem clicks
+document.querySelectorAll('.nav-subitem[data-page]').forEach(b => {
   b.addEventListener('click', () => showPage(b.dataset.page));
 });
 
@@ -189,10 +271,23 @@ document.addEventListener('click', e => {
   const cb = e.target.closest('[data-conidx]');
   if (cb) return openConDrawer(+cb.dataset.conidx);
 
+  // Sub-page breadcrumb back button
+  const spBack = e.target.closest('.sp-breadcrumb-btn[data-page]');
+  if (spBack) return showPage(spBack.dataset.page);
+
+  // Sub-page tab switching
+  if (handleSpTabClick(e)) return;
+
   // Pagination
   const pb = e.target.closest('[data-page]');
   if (pb && pb.closest('.pagination')) {
     const [key, p] = pb.dataset.page.split(':');
+    // Sub-page pagination
+    if (key === 'sp-pub' || key === 'sp-grant') {
+      handleSpPagination(key, +p);
+      pb.closest('.tbl-card')?.scrollIntoView({ block:'start' });
+      return;
+    }
     pageState[key] = +p;
     if (key==='staff')  renderStaffTable();
     if (key==='matrix') { matrixPage = +p; renderMatrixTable(); }

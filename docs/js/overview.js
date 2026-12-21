@@ -20,6 +20,8 @@ function renderOverview(s) {
   const indexedCount  = uniqIndexed.size;
   const sweCount      = uniqSWE.size;
   const otherCount    = uniqOther.size;
+  const corrCount     = filteredPubs.filter(p => p._is_corresponding).length;
+  const firstCount    = filteredPubs.filter(p => p._is_first_author).length;
   const activeGrants = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
   const totalAcquisition = filteredGrants.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
 
@@ -28,6 +30,8 @@ function renderOverview(s) {
     kpi('Indexed publications',  num(sweCount),          `Scopus/WoS/ERA · ${num(indexedCount)} incl. MyCite`, '#0891b2', 'doc'),
     kpi('Other publications',    num(otherCount),        'Non-indexed / proceedings',    '#059669', 'docs'),
     kpi('Total publications',    num(indexedCount+otherCount),'All publication types (unique)',  '#d97706', 'sum'),
+    kpi('Corresponding Author',  num(corrCount),         'Scopus &amp; WoS indexed only',  '#7c3aed', 'doc'),
+    kpi('First Author',          num(firstCount),        'Scopus &amp; WoS indexed only',  '#be185d', 'doc'),
   ].join('');
 
   const acqLabel = totalAcquisition > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY') : '--';
