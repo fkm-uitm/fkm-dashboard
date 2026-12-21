@@ -143,6 +143,7 @@
       <span class="pov-filter-sep">–</span>
       <select class="filter-select" id="ov-to-m" aria-label="Until month"></select>
       <select class="filter-select" id="ov-to-y" aria-label="Until year"></select>
+      <button class="pov-reset-btn" id="ov-this-year">This Year</button>
       <button class="pov-reset-btn" id="ov-reset-range">All time</button>
       <span class="ov-period-note" id="ov-period-note"></span>
     </div>
@@ -398,6 +399,7 @@
             <span class="year-sep" aria-hidden="true">to</span>
             <label for="pubs-year-to" class="sr-only">To year</label>
             <select class="filter-select" id="pubs-year-to" aria-label="To year"></select>
+            <button class="pov-reset-btn" id="pubs-this-year">This Year</button>
           </div>
           <span id="pubs-xf-badge" hidden></span>
           <span class="count-badge" id="pubs-count"></span>
@@ -491,6 +493,7 @@
             <span class="year-sep" aria-hidden="true">to</span>
             <label for="grants-year-to" class="sr-only">To year</label>
             <select class="filter-select" id="grants-year-to" aria-label="To year"></select>
+            <button class="pov-reset-btn" id="grants-this-year">This Year</button>
           </div>
           <span id="grants-xf-badge" hidden></span>
           <span class="count-badge" id="grants-count"></span>
@@ -721,7 +724,7 @@
 <script src="js/publications.js?v=3"></script>
 <script src="js/grants.js?v=3"></script>
 <script src="js/subpages.js?v=5"></script>
-<script src="js/app.js?v=4"></script>
+<script src="js/app.js?v=5"></script>
 <script src="js/reports.js?v=3"></script>
 <script src="js/about.js?v=3"></script>
 </body>

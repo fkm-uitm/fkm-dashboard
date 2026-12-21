@@ -410,6 +410,28 @@ document.getElementById('ov-reset-range').addEventListener('click', () => {
   buildOvRangeSelects();
   renderOverview(SUMMARY);
 });
+document.getElementById('ov-this-year').addEventListener('click', () => {
+  const y = new Date().getFullYear();
+  ovFromYM = y * 100 + 1; ovToYM = y * 100 + 12;
+  buildOvRangeSelects();
+  renderOverview(SUMMARY);
+});
+document.getElementById('pubs-this-year').addEventListener('click', () => {
+  const y = String(new Date().getFullYear());
+  const f = document.getElementById('pubs-year-from');
+  const t = document.getElementById('pubs-year-to');
+  if (f && [...f.options].some(o => o.value === y)) f.value = y;
+  if (t && [...t.options].some(o => o.value === y)) t.value = y;
+  pageState.pubs = 1; renderPubsTable();
+});
+document.getElementById('grants-this-year').addEventListener('click', () => {
+  const y = String(new Date().getFullYear());
+  const f = document.getElementById('grants-year-from');
+  const t = document.getElementById('grants-year-to');
+  if (f && [...f.options].some(o => o.value === y)) f.value = y;
+  if (t && [...t.options].some(o => o.value === y)) t.value = y;
+  pageState.grants = 1; renderGrantsTable();
+});
 
 // Publications category filter
 document.getElementById('pubs-filter-cat').addEventListener('change', () => {
