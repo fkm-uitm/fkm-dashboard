@@ -32,10 +32,8 @@ function renderOverview(s) {
   }
   const uniqPubs = [...uniqPubMap.values()];
   const totalCitations = uniqPubs.reduce((s, p) => s + (p.citedby_count || p.wos_cited || 0), 0);
-  const q1q2Count = uniqPubs.filter(p => {
-    const q = p.quartile || p.wos_quartile;
-    return q === 'Q1' || q === 'Q2';
-  }).length;
+  const q1q2WosCount    = uniqPubs.filter(p => p.wos_quartile === 'Q1' || p.wos_quartile === 'Q2').length;
+  const q1q2ScopusCount = uniqPubs.filter(p => p.quartile    === 'Q1' || p.quartile    === 'Q2').length;
 
   // ── Sparkline & trend data (last 8 years, all pubs — not date-filtered) ──
   const curYear = new Date().getFullYear();
@@ -89,7 +87,8 @@ function renderOverview(s) {
     kpi('Other publications',    num(otherCount),'Non-indexed / proceedings',  '#059669', 'docs', sparkOth,  _trend(sparkOth)),
     kpi('Total publications',    num(indexedCount+otherCount),'All publication types (unique)', '#d97706', 'sum', sparkTot, _trend(sparkTot)),
     kpi('Total citations',       num(totalCitations), 'Scopus + WoS (unique papers)', '#1d6ef5', 'star', sparkCit, _trend(sparkCit)),
-    kpi('Q1 / Q2 papers',        num(q1q2Count), 'CiteScore (Scopus) · JCR (WoS)',  '#059669', 'chart', null, null),
+    kpi('Q1/Q2 — WoS JCR',       num(q1q2WosCount),    'JCR quartile · Data Pencapaian metric', '#0891b2', 'chart', null, null),
+    kpi('Q1/Q2 — CiteScore',     num(q1q2ScopusCount), 'CiteScore quartile (Scopus)',            '#d97706', 'chart', null, null),
   ].join('');
 
   const acqLabel = totalAcquisition > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY') : '--';

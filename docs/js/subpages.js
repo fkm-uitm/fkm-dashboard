@@ -22,10 +22,16 @@ const PUB_SUBPAGES = {
     filter: p => p.indexed && !p._is_corresponding && !p._is_first_author,
   },
   'q1q2': {
-    title: 'Q1 / Q2',
-    desc:  'Q1 and Q2 publications by CiteScore (Scopus) and JCR (Web of Science).',
+    title: 'Q1 / Q2 — WoS JCR',
+    desc:  'Q1 and Q2 publications by JCR quartile (Web of Science). This is the quartile tracked in Data Pencapaian.',
+    color: '#0891b2',
+    filter: p => p.wos_quartile === 'Q1' || p.wos_quartile === 'Q2',
+  },
+  'q1q2-scopus': {
+    title: 'Q1 / Q2 — CiteScore',
+    desc:  'Q1 and Q2 publications by CiteScore quartile (Scopus/Elsevier).',
     color: '#d97706',
-    filter: p => { const q = p.quartile || p.wos_quartile; return q === 'Q1' || q === 'Q2'; },
+    filter: p => p.quartile === 'Q1' || p.quartile === 'Q2',
   },
   'mycite': {
     title: 'MyCite',

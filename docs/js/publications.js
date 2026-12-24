@@ -131,7 +131,8 @@ function renderPubsOverview() {
     <div class="pov-kpi" style="--kpi-color:#7c3aed"><div class="pk-v">${num(pubs.filter(p=>p._is_corresponding).length)}</div><div class="pk-k">Corresponding Author</div><div class="pk-s">Scopus &amp; WoS only</div></div>
     <div class="pov-kpi" style="--kpi-color:#be185d"><div class="pk-v">${num(pubs.filter(p=>p._is_first_author).length)}</div><div class="pk-k">First Author</div><div class="pk-s">Scopus &amp; WoS only</div></div>
     <div class="pov-kpi" style="--kpi-color:#1d6ef5"><div class="pk-v">${num(pubs.reduce((s,p)=>s+(p.citedby_count||p.wos_cited||0),0))}</div><div class="pk-k">Total Citations</div><div class="pk-s">Scopus + WoS combined</div></div>
-    <div class="pov-kpi" style="--kpi-color:#059669"><div class="pk-v">${num(pubs.filter(p=>{const q=p.quartile||p.wos_quartile;return q==='Q1'||q==='Q2';}).length)}</div><div class="pk-k">Q1 / Q2 papers</div><div class="pk-s">CiteScore · JCR</div></div>
+    <div class="pov-kpi" style="--kpi-color:#0891b2"><div class="pk-v">${num(pubs.filter(p=>p.wos_quartile==='Q1'||p.wos_quartile==='Q2').length)}</div><div class="pk-k">Q1/Q2 — WoS JCR</div><div class="pk-s">Data Pencapaian metric</div></div>
+    <div class="pov-kpi" style="--kpi-color:#d97706"><div class="pk-v">${num(pubs.filter(p=>p.quartile==='Q1'||p.quartile==='Q2').length)}</div><div class="pk-k">Q1/Q2 — CiteScore</div><div class="pk-s">Scopus / Elsevier</div></div>
   </div>
 
   <div class="pov-charts">
