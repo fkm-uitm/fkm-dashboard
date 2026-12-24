@@ -28,8 +28,9 @@ function applySort(rows, tbl) {
   if (!key) return rows;
   return [...rows].sort((a, b) => {
     let av = a[key], bv = b[key];
-    if (key === 'indexed') { av = a.indexed ? 1 : 0; bv = b.indexed ? 1 : 0; }
-    if (key === 'cost')    { av = +(av||0); bv = +(bv||0); }
+    if (key === 'indexed')   { av = a.indexed ? 1 : 0; bv = b.indexed ? 1 : 0; }
+    if (key === 'cost')      { av = +(av||0); bv = +(bv||0); }
+    if (key === 'citations') { av = a.citedby_count ?? a.wos_cited ?? -1; bv = b.citedby_count ?? b.wos_cited ?? -1; }
     if (typeof av === 'number' || typeof bv === 'number') return dir * ((+av||0) - (+bv||0));
     return dir * String(av||'').localeCompare(String(bv||''));
   });
@@ -199,7 +200,7 @@ async function loadData() {
     const [sumRes, staffRes, pubsRes, grantsRes, svRes, conRes] = await Promise.all([
       fetch('data/expert_summary.json'),
       fetch('data/expert_staff.json'),
-      fetch('data/expert_pubs.json'),
+      fetch('data/expert_pubs_enriched.json'),
       fetch('data/expert_grants.json'),
       fetch('data/expert_supervision.json').catch(() => null),
       fetch('data/expert_consultancy.json').catch(() => null),

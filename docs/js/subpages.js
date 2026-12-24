@@ -23,10 +23,9 @@ const PUB_SUBPAGES = {
   },
   'q1q2': {
     title: 'Q1 / Q2',
-    desc:  'Quartile Q1 and Q2 publications. Quartile data is not yet available in the current dataset.',
+    desc:  'Q1 and Q2 publications by CiteScore (Scopus) and JCR (Web of Science).',
     color: '#d97706',
-    filter: () => false,
-    empty: 'Quartile (Q1/Q2) data is not currently available. This page will populate once journal quartile data is added to the dataset.',
+    filter: p => { const q = p.quartile || p.wos_quartile; return q === 'Q1' || q === 'Q2'; },
   },
   'mycite': {
     title: 'MyCite',

@@ -130,6 +130,8 @@ function renderPubsOverview() {
     <div class="pov-kpi" style="--kpi-color:#d97706"><div class="pk-v">${num(totalUq.size)}</div><div class="pk-k">Total Unique</div><div class="pk-s">All types combined</div></div>
     <div class="pov-kpi" style="--kpi-color:#7c3aed"><div class="pk-v">${num(pubs.filter(p=>p._is_corresponding).length)}</div><div class="pk-k">Corresponding Author</div><div class="pk-s">Scopus &amp; WoS only</div></div>
     <div class="pov-kpi" style="--kpi-color:#be185d"><div class="pk-v">${num(pubs.filter(p=>p._is_first_author).length)}</div><div class="pk-k">First Author</div><div class="pk-s">Scopus &amp; WoS only</div></div>
+    <div class="pov-kpi" style="--kpi-color:#1d6ef5"><div class="pk-v">${num(pubs.reduce((s,p)=>s+(p.citedby_count||p.wos_cited||0),0))}</div><div class="pk-k">Total Citations</div><div class="pk-s">Scopus + WoS combined</div></div>
+    <div class="pov-kpi" style="--kpi-color:#059669"><div class="pk-v">${num(pubs.filter(p=>{const q=p.quartile||p.wos_quartile;return q==='Q1'||q==='Q2';}).length)}</div><div class="pk-k">Q1 / Q2 papers</div><div class="pk-s">CiteScore · JCR</div></div>
   </div>
 
   <div class="pov-charts">
@@ -418,8 +420,12 @@ function renderPubsTable() {
   const cat2 = getPubCat();
   const showCatHdr = cat2 === 'all' && !xf.pubs_type;
   const showRoleCol = rows.some(p => p._is_corresponding || p._is_first_author);
-  document.getElementById('pubs-th-cat').hidden = !showCatHdr;
+  const showQCol   = rows.some(p => p.quartile || p.wos_quartile);
+  const showCitCol = rows.some(p => p.citedby_count != null || p.wos_cited != null);
+  document.getElementById('pubs-th-cat').hidden  = !showCatHdr;
   document.getElementById('pubs-th-role').hidden = !showRoleCol;
+  document.getElementById('pubs-th-q').hidden    = !showQCol;
+  document.getElementById('pubs-th-cit').hidden  = !showCitCol;
   const tabLabel = cat2 === 'indexed' ? 'indexed publications' : cat2 === 'nonindexed' ? 'non-indexed publications' : 'publications';
   document.getElementById('pubs-count').textContent =
     `${rows.length.toLocaleString()} ${tabLabel}${q?` matching "${q}"`:''}`;
@@ -432,6 +438,10 @@ function renderPubsTable() {
           : p._is_first_author
             ? '<span class="badge badge-first">First Author</span>'
             : '';
+        const q = p.quartile || p.wos_quartile;
+        const qHtml = q ? `<span class="badge badge-q${q.toLowerCase()}">${q}</span>` : '';
+        const cit = p.citedby_count ?? p.wos_cited ?? null;
+        const citHtml = cit != null ? `<span class="num">${cit}</span>` : '';
         return `
       <tr>
         <td class="muted">${start+i+1}</td>
@@ -439,6 +449,8 @@ function renderPubsTable() {
         <td>${esc(nice(p.type))}</td>
         ${showCatHdr ? `<td>${p.indexed ? '<span class="badge badge-indexed">Indexed</span>' : '<span class="badge badge-other">Other</span>'}</td>` : ''}
         ${showRoleCol ? `<td>${roleHtml}</td>` : ''}
+        ${showQCol   ? `<td style="white-space:nowrap">${qHtml}</td>` : ''}
+        ${showCitCol ? `<td class="num" style="white-space:nowrap">${citHtml}</td>` : ''}
         <td style="white-space:nowrap">${esc(p.date||'')}</td>
         <td style="white-space:nowrap">${esc(p.name||'')}</td>
       </tr>`;
@@ -462,6 +474,16 @@ function openPubDrawer(pubIdx) {
       <dd>${esc(nice(p.type))}</dd>
       <dt>Category</dt>
       <dd>${p.indexed ? '<span class="badge badge-indexed">Indexed Publication</span>' : '<span class="badge badge-other">Other Publication</span>'}</dd>
+      ${(p.quartile || p.wos_quartile) ? `
+      <dt>Quartile</dt>
+      <dd>
+        ${p.quartile ? `<span class="badge badge-q${p.quartile.toLowerCase()}">${p.quartile}</span> <span style="font-size:12px;color:#64748b">CiteScore (Scopus)</span>` : ''}
+        ${p.wos_quartile ? `${p.quartile ? '<br>' : ''}<span class="badge badge-q${p.wos_quartile.toLowerCase()}">${p.wos_quartile}</span> <span style="font-size:12px;color:#64748b">JCR (Web of Science)${p.wos_category ? ' — ' + p.wos_category : ''}</span>` : ''}
+      </dd>` : ''}
+      ${(p.citedby_count != null || p.wos_cited != null) ? `
+      <dt>Citations</dt>
+      <dd>${p.citedby_count != null ? `<strong>${p.citedby_count}</strong> <span style="font-size:12px;color:#64748b">Scopus</span>` : ''}
+          ${p.wos_cited != null ? `${p.citedby_count != null ? ' &nbsp;·&nbsp; ' : ''}<strong>${p.wos_cited}</strong> <span style="font-size:12px;color:#64748b">WoS</span>` : ''}</dd>` : ''}
       ${p._is_corresponding || p._is_first_author ? `
       <dt>Author Role</dt>
       <dd>${p._is_corresponding ? '<span class="badge badge-corr">Corresponding Author</span>' : ''}${p._is_first_author ? ' <span class="badge badge-first">First Author</span>' : ''}</dd>

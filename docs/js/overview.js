@@ -24,6 +24,19 @@ function renderOverview(s) {
   const activeGrants = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
   const totalAcquisition = filteredGrants.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
 
+  // ── Citation & quartile counts (dedup by ref/title) ───────────────
+  const uniqPubMap = new Map();
+  for (const p of filteredPubs) {
+    const key = p.ref || p.title;
+    if (!uniqPubMap.has(key)) uniqPubMap.set(key, p);
+  }
+  const uniqPubs = [...uniqPubMap.values()];
+  const totalCitations = uniqPubs.reduce((s, p) => s + (p.citedby_count || p.wos_cited || 0), 0);
+  const q1q2Count = uniqPubs.filter(p => {
+    const q = p.quartile || p.wos_quartile;
+    return q === 'Q1' || q === 'Q2';
+  }).length;
+
   // ── Sparkline & trend data (last 8 years, all pubs — not date-filtered) ──
   const curYear = new Date().getFullYear();
   const sparkYears = Array.from({ length: 8 }, (_, i) => curYear - 7 + i);
@@ -51,6 +64,18 @@ function renderOverview(s) {
     return { pct, dir: pct >= 0 ? 'up' : 'down' };
   };
 
+  // Citation sparkline (pub-level dedup by ref/title across PUBS)
+  const _citByYr2 = new Map();
+  for (const p of PUBS) {
+    const yr = p.date ? +p.date.slice(0, 4) : null;
+    if (!yr || !sparkYears.includes(yr)) continue;
+    const key = p.ref || p.title;
+    if (!_citByYr2.has(key)) _citByYr2.set(key, { yr, cit: p.citedby_count || p.wos_cited || 0 });
+  }
+  const _citYrMap = new Map();
+  for (const { yr, cit } of _citByYr2.values()) _citYrMap.set(yr, (_citYrMap.get(yr) || 0) + cit);
+  const sparkCit = sparkYears.map(y => _citYrMap.get(y) || 0);
+
   const sparkSwe  = _spark(_sweByYr);
   const sparkOth  = _spark(_othByYr);
   const sparkCorr = _spark(_corrByYr);
@@ -63,8 +88,8 @@ function renderOverview(s) {
     kpi('Indexed publications',  num(sweCount),  `Scopus/WoS/ERA · ${num(indexedCount)} incl. MyCite`, '#0891b2', 'doc',  sparkSwe,  _trend(sparkSwe)),
     kpi('Other publications',    num(otherCount),'Non-indexed / proceedings',  '#059669', 'docs', sparkOth,  _trend(sparkOth)),
     kpi('Total publications',    num(indexedCount+otherCount),'All publication types (unique)', '#d97706', 'sum', sparkTot, _trend(sparkTot)),
-    kpi('Corresponding Author',  num(corrCount), 'Scopus & WoS indexed only',  '#7c3aed', 'doc',  sparkCorr, _trend(sparkCorr)),
-    kpi('First Author',          num(firstCount),'Scopus & WoS indexed only',  '#be185d', 'doc',  sparkFrst, _trend(sparkFrst)),
+    kpi('Total citations',       num(totalCitations), 'Scopus + WoS (unique papers)', '#1d6ef5', 'star', sparkCit, _trend(sparkCit)),
+    kpi('Q1 / Q2 papers',        num(q1q2Count), 'CiteScore (Scopus) · JCR (WoS)',  '#059669', 'chart', null, null),
   ].join('');
 
   const acqLabel = totalAcquisition > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY') : '--';
