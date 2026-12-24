@@ -177,10 +177,10 @@ function _kpiSparkSvg(vals, color) {
 function _kpiTrend({ pct, dir }) {
   if (pct == null) return '';
   const isUp = dir === 'up';
-  const col = isUp ? '#16a34a' : '#dc2626';
+  const cls = isUp ? 'kpi-trend kpi-trend-up' : 'kpi-trend kpi-trend-dn';
   const arrow = isUp ? '↑' : '↓';
   const label = Math.abs(pct) >= 1 ? `${arrow}${Math.round(Math.abs(pct))}%` : `${arrow}<1%`;
-  return `<span class="kpi-trend" style="color:${col}">${label}</span>`;
+  return `<span class="${cls}">${label}</span>`;
 }
 
 // ── Year selects ──────────────────────────────────────────────────────────

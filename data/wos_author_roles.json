@@ -15,7 +15,10 @@
         "seq": 3,
         "name": "Solihin, ZH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 10
   },
   "WOS:001844849400001": {
     "corresponding_email": "menmtau@leeds.ac.uk",
@@ -33,7 +36,10 @@
         "seq": 3,
         "name": "Abdullah, AH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001207222800003": {
     "corresponding_email": "fshaida@uitm.edu.my",
@@ -51,7 +57,10 @@
         "seq": 3,
         "name": "Salleh, FM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:001824790600001": {
     "corresponding_email": "muhammad.hanif.ramlee@biomedical.utm.my",
@@ -69,7 +78,10 @@
         "seq": 3,
         "name": "Tuminoh, H"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001505348800005": {
     "corresponding_email": "halim471@uitm.edu.my",
@@ -87,7 +99,10 @@
         "seq": 3,
         "name": "Mazlan, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001460579400010": {
     "corresponding_email": "halim471@uitm.edu.my",
@@ -105,7 +120,10 @@
         "seq": 3,
         "name": "Ab Ghani, SM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001444365400009": {
     "corresponding_email": "shahrulhisyam@uitm.edu.my",
@@ -123,7 +141,10 @@
         "seq": 3,
         "name": "Saari, AB"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001338161100003": {
     "corresponding_email": "afzan341@uitm.edu.my",
@@ -141,7 +162,10 @@
         "seq": 3,
         "name": "Shuib, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001158487800016": {
     "corresponding_email": "halim471@uitm.edu.my",
@@ -159,7 +183,10 @@
         "seq": 3,
         "name": "Othman, AD"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001158487800015": {
     "corresponding_email": "sirhazwan@gmail.com",
@@ -177,7 +204,10 @@
         "seq": 3,
         "name": "Ramlee, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 13
   },
   "WOS:001147591400004": {
     "corresponding_email": "shahrulhisyam@uitm.edu.my",
@@ -195,7 +225,10 @@
         "seq": 3,
         "name": "Mazlan, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000987564300001": {
     "corresponding_email": "muhammad.hanif.ramlee@biomedical.utm.my",
@@ -213,7 +246,10 @@
         "seq": 3,
         "name": "Abdullah, NNAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 97
   },
   "WOS:000936829100001": {
     "corresponding_email": "macaulay.owen@uitm.edu.my",
@@ -231,7 +267,10 @@
         "seq": 3,
         "name": "Bin Shuib, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 42
   },
   "WOS:000918798200001": {
     "corresponding_email": "azeeb96@gmail.com",
@@ -249,7 +288,10 @@
         "seq": 3,
         "name": "Izmin, NAN"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 44
   },
   "WOS:001702900600002": {
     "corresponding_email": "hafizahburham@uitm.edu.my",
@@ -267,7 +309,10 @@
         "seq": 3,
         "name": "Zulkefle, H"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001159078800004": {
     "corresponding_email": "abdmalek@uitm.edu.my",
@@ -285,7 +330,10 @@
         "seq": 3,
         "name": "Manan, NFA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001079200200001": {
     "corresponding_email": "msukrihadi@uitm.edu.my",
@@ -303,7 +351,10 @@
         "seq": 3,
         "name": "Wahab, AMA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:001210285600001": {
     "corresponding_email": "syazwani@upm.edu.my",
@@ -321,7 +372,10 @@
         "seq": 3,
         "name": "Yusuf, B"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 31
   },
   "WOS:000970361500001": {
     "corresponding_email": "syazwani@upm.edu.my",
@@ -339,7 +393,10 @@
         "seq": 3,
         "name": "Zainal, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 21
   },
   "WOS:000757990600001": {
     "corresponding_email": "syazwani@upm.edu.my",
@@ -357,7 +414,10 @@
         "seq": 3,
         "name": "Musa, MA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 26
   },
   "WOS:000843480300001": {
     "corresponding_email": "abdmalek@uitm.edu.my",
@@ -375,7 +435,10 @@
         "seq": 3,
         "name": "Hadi, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 9
   },
   "WOS:000726656800001": {
     "corresponding_email": "syazwani@upm.edu.my",
@@ -393,7 +456,10 @@
         "seq": 3,
         "name": "Musa, MA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 12
   },
   "WOS:001713015300001": {
     "corresponding_email": "abdulmanaf@uitm.edu.my",
@@ -411,7 +477,10 @@
         "seq": 3,
         "name": "Bakhori, SKM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001905377500001": {
     "corresponding_email": "johariyap@usm.my",
@@ -429,7 +498,10 @@
         "seq": 3,
         "name": "Abdullah, AM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001744924100001": {
     "corresponding_email": "johariyap@usm.my",
@@ -447,7 +519,10 @@
         "seq": 3,
         "name": "Johari, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001653667900001": {
     "corresponding_email": "fatiha85@usm.my",
@@ -465,7 +540,10 @@
         "seq": 3,
         "name": "Rozaini, MZH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001627857900001": {
     "corresponding_email": "johariyap@usm.my",
@@ -483,7 +561,10 @@
         "seq": 3,
         "name": "Johari, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001592789300001": {
     "corresponding_email": "fshaida@uitm.edu.my",
@@ -501,7 +582,10 @@
         "seq": 3,
         "name": "Ismail, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 9
   },
   "WOS:001569329500001": {
     "corresponding_email": "2022417118@student.uitm.edu.my",
@@ -519,7 +603,10 @@
         "seq": 3,
         "name": "Ramli, MI"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001570827100007": {
     "corresponding_email": "fshaida@uitm.edu.my",
@@ -537,7 +624,10 @@
         "seq": 3,
         "name": "Abdullah, AM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001673747700004": {
     "corresponding_email": "johariyap@usm.my",
@@ -555,7 +645,10 @@
         "seq": 3,
         "name": "Johari, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001105649800001": {
     "corresponding_email": "abdulmanaf@uitm.edu.my",
@@ -573,7 +666,10 @@
         "seq": 3,
         "name": "Zaim, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 8
   },
   "WOS:001038518000001": {
     "corresponding_email": "johariyap@usm.my",
@@ -591,7 +687,10 @@
         "seq": 3,
         "name": "Radhi, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:000750779000059": {
     "corresponding_email": "dasmawati@usm.my",
@@ -609,7 +708,10 @@
         "seq": 3,
         "name": "Akil, HM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001915681400001": {
     "corresponding_email": "shuaib.saheed@utp.edu.my",
@@ -627,7 +729,10 @@
         "seq": 3,
         "name": "Kamal, SAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001840897800001": {
     "corresponding_email": "adelaldhahebi@uitm.edu.my",
@@ -645,7 +750,10 @@
         "seq": 3,
         "name": "Saheed, MSM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001863238100003": {
     "corresponding_email": "hussein@uitm.edu.my",
@@ -663,7 +771,10 @@
         "seq": 3,
         "name": "Ali, ZM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001863238100010": {
     "corresponding_email": "rizal524@uitm.edu.my",
@@ -681,7 +792,10 @@
         "seq": 3,
         "name": "Mohamad, F"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001658927500007": {
     "corresponding_email": "zulkiflighaffar@gmail.com",
@@ -699,7 +813,10 @@
         "seq": 3,
         "name": "Hamid, AHAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001640703900004": {
     "corresponding_email": "wannurfarhana@uitm.edu.my",
@@ -717,7 +834,10 @@
         "seq": 3,
         "name": "Hamid, AHA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001490037100009": {
     "corresponding_email": "hussein@uitm.edu.my",
@@ -735,7 +855,10 @@
         "seq": 3,
         "name": "Salleh, Z"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001490037100008": {
     "corresponding_email": "m.zakwan.azizi@gmail.com",
@@ -753,7 +876,10 @@
         "seq": 3,
         "name": "Salleh, Z"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001490387900015": {
     "corresponding_email": "hafiz669@uitm.edu.my",
@@ -767,7 +893,10 @@
         "seq": 2,
         "name": "Hamid, AHA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001275950300012": {
     "corresponding_email": "alif.abni@gmail.com",
@@ -785,7 +914,10 @@
         "seq": 3,
         "name": "Salleh, Z"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001278415000001": {
     "corresponding_email": "hussein@uitm.edu.my",
@@ -803,7 +935,10 @@
         "seq": 3,
         "name": "Yusof, MFNM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:001133290200006": {
     "corresponding_email": "ainramlan@uitm.edu.my",
@@ -821,7 +956,10 @@
         "seq": 3,
         "name": "Mahmood, NZN"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001095844000005": {
     "corresponding_email": "rizal524@uitm.edu.my",
@@ -839,7 +977,10 @@
         "seq": 3,
         "name": "Mohamad, F"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000710139900009": {
     "corresponding_email": "a_kzue@yahoo.com",
@@ -857,7 +998,10 @@
         "seq": 3,
         "name": "Hamid, AHA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000710139900004": {
     "corresponding_email": "hussein@uitm.edu.my",
@@ -875,7 +1019,10 @@
         "seq": 3,
         "name": "Mohamed, WMW"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001894551800005": {
     "corresponding_email": "ahmadkhushairy@uitm.edu.my",
@@ -893,7 +1040,10 @@
         "seq": 3,
         "name": "Wiyono, AS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001818243200007": {
     "corresponding_email": "afifahjuri@ukm.edu.my",
@@ -911,7 +1061,10 @@
         "seq": 3,
         "name": "Azid, NHA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001444871200001": {
     "corresponding_email": "irnieazlin@uitm.edu.my",
@@ -929,7 +1082,10 @@
         "seq": 3,
         "name": "Ghani, JA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 10
   },
   "WOS:001295529700032": {
     "corresponding_email": "mariam4528@uitm.edu.my",
@@ -947,7 +1103,10 @@
         "seq": 3,
         "name": "Zakaria, IA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001018422200009": {
     "corresponding_email": "hayatihalim@uitm.edu.my",
@@ -965,7 +1124,10 @@
         "seq": 3,
         "name": "Solihin, ZH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001744588700034": {
     "corresponding_email": "aidahjumahat@uitm.edu.my",
@@ -983,7 +1145,10 @@
         "seq": 3,
         "name": "Jumahat, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001250524600001": {
     "corresponding_email": "nurhidayati0955@uitm.edu.my",
@@ -1001,7 +1166,10 @@
         "seq": 3,
         "name": "Abd Razak, NA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000877517600013": {
     "corresponding_email": "aidahjumahat@uitm.edu.my",
@@ -1019,7 +1187,10 @@
         "seq": 3,
         "name": "Kushairi, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000741232300002": {
     "corresponding_email": "aidahjumahat@uitm.edu.my",
@@ -1037,7 +1208,10 @@
         "seq": 3,
         "name": "Jawaid, M"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 9
   },
   "WOS:000710139900005": {
     "corresponding_email": "aidahjumahat@uitm.edu.my",
@@ -1055,7 +1229,10 @@
         "seq": 3,
         "name": "Mubin, MN"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000710139900011": {
     "corresponding_email": "aidahjumahat@uitm.edu.my",
@@ -1073,7 +1250,10 @@
         "seq": 3,
         "name": "Hamid, NHA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:000664756400012": {
     "corresponding_email": "napisah@uitm.edu.my",
@@ -1091,7 +1271,10 @@
         "seq": 3,
         "name": "Shaari, N"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 22
   },
   "WOS:000710139900007": {
     "corresponding_email": "aidahjumahat@uitm.edu.my",
@@ -1109,7 +1292,10 @@
         "seq": 3,
         "name": "Shah, RMRA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000664764100006": {
     "corresponding_email": "norazean@unisel.edu.my",
@@ -1127,7 +1313,10 @@
         "seq": 3,
         "name": "Shaari, NS"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 17
   },
   "WOS:001504621500006": {
     "corresponding_email": "alhassan@uitm.edu.my",
@@ -1141,7 +1330,10 @@
         "seq": 2,
         "name": "Tijani, AS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 12
   },
   "WOS:001451572600001": {
     "corresponding_email": "ena.marlina@unisma.ac.id",
@@ -1159,7 +1351,10 @@
         "seq": 3,
         "name": "Siyamuddin, M"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001410333500001": {
     "corresponding_email": "alhassan@uitm.edu.my",
@@ -1177,7 +1372,10 @@
         "seq": 3,
         "name": "Tijani, AS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001033631400003": {
     "corresponding_email": "wanajmi@uitm.edu.my",
@@ -1195,7 +1393,10 @@
         "seq": 3,
         "name": "Tijani, AS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:000641359300001": {
     "corresponding_email": "alhassan@uitm.edu.my",
@@ -1213,7 +1414,10 @@
         "seq": 3,
         "name": "Kubenthiran, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 13
   },
   "WOS:000368679600012": {
     "corresponding_email": "suhadiyanahanapi@yahoo.com",
@@ -1231,7 +1435,10 @@
         "seq": 3,
         "name": "Rahim, AHA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 15
   },
   "WOS:000368679600011": {
     "corresponding_email": "suhadiyanahanapi@yahoo.com",
@@ -1249,7 +1456,10 @@
         "seq": 3,
         "name": "Rahim, AHA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001305791600001": {
     "corresponding_email": "ervina.noor@mmu.edu.my",
@@ -1267,7 +1477,10 @@
         "seq": 3,
         "name": "Arifin, NM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001863238100002": {
     "corresponding_email": "amanihsan@uitm.edu.my",
@@ -1281,7 +1494,10 @@
         "seq": 2,
         "name": "Mamat, AMI"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001816889000006": {
     "corresponding_email": "amanihsan@uitm.edu.my",
@@ -1295,7 +1511,10 @@
         "seq": 2,
         "name": "Mamat, AMI"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001525498900002": {
     "corresponding_email": "amanihsan@uitm.edu.my",
@@ -1313,7 +1532,10 @@
         "seq": 3,
         "name": "Mamat, AMIB"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001069798800010": {
     "corresponding_email": "amanihsan@uitm.edu.my",
@@ -1331,7 +1553,10 @@
         "seq": 3,
         "name": "Zakaria, Z"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000423893700041": {
     "corresponding_email": "wanazmi2010@gmail.com",
@@ -1349,7 +1574,10 @@
         "seq": 3,
         "name": "Azmi, WH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 67
   },
   "WOS:000433014700004": {
     "corresponding_email": "wanajmi@salam.uitm.edu.my",
@@ -1367,7 +1595,10 @@
         "seq": 3,
         "name": "Zakaria, IA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 55
   },
   "WOS:000350090800008": {
     "corresponding_email": "wanazmi2010@gmail.com",
@@ -1385,7 +1616,10 @@
         "seq": 3,
         "name": "Mohamed, WANW"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 166
   },
   "WOS:001601453300001": {
     "corresponding_email": "tongwah@hku.hk",
@@ -1403,7 +1637,10 @@
         "seq": 3,
         "name": "Chang, HC"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001185607600001": {
     "corresponding_email": "norzanah@uitm.edu.my",
@@ -1421,7 +1658,10 @@
         "seq": 3,
         "name": "Abd Rashid, A"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001149921000019": {
     "corresponding_email": "amirul2550@uitm.edu.my",
@@ -1439,7 +1679,10 @@
         "seq": 3,
         "name": "Ismail, MR"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001041377500010": {
     "corresponding_email": "ngsetfoong061@uitm.edu.my",
@@ -1457,7 +1700,10 @@
         "seq": 3,
         "name": "Ismail, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001331671200041": {
     "corresponding_email": "azianti106@uitm.edu.my",
@@ -1475,7 +1721,10 @@
         "seq": 3,
         "name": "Ismail, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001812799900001": {
     "corresponding_email": "faizal3744@uitm.edu.my",
@@ -1493,7 +1742,10 @@
         "seq": 3,
         "name": "Ikegaya, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001821676700001": {
     "corresponding_email": "faizal3744@uitm.edu.my",
@@ -1511,7 +1763,10 @@
         "seq": 3,
         "name": "Ikegaya, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001852867600001": {
     "corresponding_email": "priyo.as@ppns.ac.id",
@@ -1529,7 +1784,10 @@
         "seq": 3,
         "name": "Lukitadi, PPS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001607412700039": {
     "corresponding_email": "nurnida@uitm.edu.my",
@@ -1547,7 +1805,10 @@
         "seq": 3,
         "name": "Abd Razak, A"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001470412900013": {
     "corresponding_email": "azlirazak@uitm.edu.my",
@@ -1565,7 +1826,10 @@
         "seq": 3,
         "name": "Jerai, F"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001219146000001": {
     "corresponding_email": "faizal3744@uitm.edu.my",
@@ -1583,7 +1847,10 @@
         "seq": 3,
         "name": "Ikegaya, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 11
   },
   "WOS:001056134800019": {
     "corresponding_email": "fauziahjerai@uitm.edu.my",
@@ -1601,7 +1868,10 @@
         "seq": 3,
         "name": "Jerai, F"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000911115300001": {
     "corresponding_email": "faizal3744@uitm.edu.my",
@@ -1619,7 +1889,10 @@
         "seq": 3,
         "name": "Ikegaya, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 11
   },
   "WOS:001787446800001": {
     "corresponding_email": "PE21530@student.uniten.edu.my",
@@ -1637,7 +1910,10 @@
         "seq": 3,
         "name": "Mohamed, H"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000314371900007": {
     "corresponding_email": "azlirazak@salam.uitm.edu.my",
@@ -1655,7 +1931,10 @@
         "seq": 3,
         "name": "Ikegaya, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 217
   },
   "WOS:001612455300005": {
     "corresponding_email": "nofriyenita012@uitm.edu.my",
@@ -1673,7 +1952,10 @@
         "seq": 3,
         "name": "Azmi, AM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001134171500001": {
     "corresponding_email": "koksin.woon@xmu.edu.my",
@@ -1691,7 +1973,10 @@
         "seq": 3,
         "name": "Hoy, ZX"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 19
   },
   "WOS:000818068500054": {
     "corresponding_email": "azlinazmi@uitm.edu.my",
@@ -1709,7 +1994,10 @@
         "seq": 3,
         "name": "Dahlan, NY"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 26
   },
   "WOS:000805962500001": {
     "corresponding_email": "chenlin.sun@research.uwa.edu.au",
@@ -1727,7 +2015,10 @@
         "seq": 3,
         "name": "Hao, ZY"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 22
   },
   "WOS:000787787500002": {
     "corresponding_email": "nofriyenita012@uitm.edu.my",
@@ -1745,7 +2036,10 @@
         "seq": 3,
         "name": "Zaidi, MIA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001405557900001": {
     "corresponding_email": "hadramihamdan@gmail.com",
@@ -1763,7 +2057,10 @@
         "seq": 3,
         "name": "Aminudin, MA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001327432100001": {
     "corresponding_email": "jaa2000@hw.ac.uk",
@@ -1781,7 +2078,10 @@
         "seq": 3,
         "name": "Baljit, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000905487600008": {
     "corresponding_email": "j.appalanaidu@hw.ac.uk",
@@ -1799,7 +2099,10 @@
         "seq": 3,
         "name": "Baljit, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 43
   },
   "WOS:000701992100004": {
     "corresponding_email": "wanajmi@uitm.edu.my",
@@ -1817,7 +2120,10 @@
         "seq": 3,
         "name": "Hamani, MNF"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 26
   },
   "WOS:000419293900148": {
     "corresponding_email": "saufisulaiman91@gmail.com",
@@ -1835,7 +2141,10 @@
         "seq": 3,
         "name": "Singh, B"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 24
   },
   "WOS:001197111100002": {
     "corresponding_email": "fshaida@uitm.edu.my",
@@ -1853,7 +2162,10 @@
         "seq": 3,
         "name": "Salleh, FM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001842675900031": {
     "corresponding_email": "bulan_abd@uitm.edu.my",
@@ -1871,7 +2183,10 @@
         "seq": 3,
         "name": "Alias, SK"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001330733800008": {
     "corresponding_email": "khadijah.alias@uitm.edu.my",
@@ -1889,7 +2204,10 @@
         "seq": 3,
         "name": "Hairi, HM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001782427000001": {
     "corresponding_email": "c.k.l.tan@herts.ac.uk",
@@ -1907,7 +2225,10 @@
         "seq": 3,
         "name": "Munro, I"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000413893000055": {
     "corresponding_email": "l.coudron@herts.ac.uk",
@@ -1925,7 +2246,10 @@
         "seq": 3,
         "name": "McDonnell, MB"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 28
   },
   "WOS:001607347900010": {
     "corresponding_email": "fshaida@uitm.edu.my",
@@ -1943,7 +2267,10 @@
         "seq": 3,
         "name": "Sulong, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001299114700015": {
     "corresponding_email": "izdihar92@uitm.edu.my",
@@ -1961,7 +2288,10 @@
         "seq": 3,
         "name": "Salleh, FM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001331671200042": {
     "corresponding_email": "hayatihalim@uitm.edu.my",
@@ -1979,7 +2309,10 @@
         "seq": 3,
         "name": "Salleh, FM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001856182600005": {
     "corresponding_email": "norhayatimw@uitm.edu.my",
@@ -1997,7 +2330,10 @@
         "seq": 3,
         "name": "Siddig, O"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001771350200001": {
     "corresponding_email": "fauziahjerai@uitm.edu.my",
@@ -2015,7 +2351,10 @@
         "seq": 3,
         "name": "Yahaya, NA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001863238100009": {
     "corresponding_email": "rizal524@uitm.edu.my",
@@ -2033,7 +2372,10 @@
         "seq": 3,
         "name": "Mohamad, F"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000403992400015": {
     "corresponding_email": "abdmanaf@utm.my",
@@ -2051,7 +2393,10 @@
         "seq": 3,
         "name": "Hashim, AM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000383740302094": {
     "corresponding_email": "muhammad.izzat87@gmail.com",
@@ -2069,7 +2414,10 @@
         "seq": 3,
         "name": "Ahmad, IN"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 7
   },
   "WOS:001506454700037": {
     "corresponding_email": "edris_sd@uitm.edu.my",
@@ -2087,7 +2435,10 @@
         "seq": 3,
         "name": "Yusop, AF"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000400877600005": {
     "corresponding_email": null,
@@ -2101,7 +2452,10 @@
         "seq": 2,
         "name": "Saad, I"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001046712300001": {
     "corresponding_email": "muzakkir@uitm.edu.my",
@@ -2119,7 +2473,10 @@
         "seq": 3,
         "name": "Samion, MA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 33
   },
   "WOS:000384576000014": {
     "corresponding_email": "saiful.bari@unisa.edu.au",
@@ -2133,7 +2490,10 @@
         "seq": 2,
         "name": "Saad, I"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 6
   },
   "WOS:000379703500004": {
     "corresponding_email": null,
@@ -2147,7 +2507,10 @@
         "seq": 2,
         "name": "Saad, I"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000359960200035": {
     "corresponding_email": null,
@@ -2161,7 +2524,10 @@
         "seq": 2,
         "name": "Bari, S"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001898067500001": {
     "corresponding_email": "michelk@uj.ac.za",
@@ -2179,7 +2545,10 @@
         "seq": 3,
         "name": "Agarwal, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001410305100001": {
     "corresponding_email": "hayatihalim@uitm.edu.my",
@@ -2197,7 +2566,10 @@
         "seq": 3,
         "name": "Solihin, ZH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:001260214600002": {
     "corresponding_email": "irnieazlin@uitm.edu.my",
@@ -2215,7 +2587,10 @@
         "seq": 3,
         "name": "Makhsin, SR"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:001197312900001": {
     "corresponding_email": "irnieazlin@uitm.edu.my",
@@ -2233,7 +2608,10 @@
         "seq": 3,
         "name": "Azmi, WH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:000813247100021": {
     "corresponding_email": "hadramihamdan@gmail.com",
@@ -2251,7 +2629,10 @@
         "seq": 3,
         "name": "Zamri, NF"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000783041200002": {
     "corresponding_email": "irnieazlin@uitm.edu.my",
@@ -2269,7 +2650,10 @@
         "seq": 3,
         "name": "Johari, MNI"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:000790216300005": {
     "corresponding_email": "wanajmi@uitm.edu.my",
@@ -2287,7 +2671,10 @@
         "seq": 3,
         "name": "Azid, NHA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 43
   },
   "WOS:000798999300006": {
     "corresponding_email": "irnieazlin@uitm.edu.my",
@@ -2305,7 +2692,10 @@
         "seq": 3,
         "name": "Azmi, WH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 43
   },
   "WOS:000529469600002": {
     "corresponding_email": "irnieazlin@gmail.com",
@@ -2323,7 +2713,10 @@
         "seq": 3,
         "name": "Azmi, WH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 44
   },
   "WOS:001491908700012": {
     "corresponding_email": "abubakar@ukm.edu.my",
@@ -2341,7 +2734,10 @@
         "seq": 3,
         "name": "Radzuan, NAM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001302869600001": {
     "corresponding_email": "farah.atiqah@uniten.edu.my",
@@ -2359,7 +2755,10 @@
         "seq": 3,
         "name": "Sulong, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 21
   },
   "WOS:000919517300001": {
     "corresponding_email": "farahatiqahabdulazam@gmail.com",
@@ -2377,7 +2776,10 @@
         "seq": 3,
         "name": "Muhamad, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 14
   },
   "WOS:001895225900001": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -2395,7 +2797,10 @@
         "seq": 3,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001855376500002": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2413,7 +2818,10 @@
         "seq": 3,
         "name": "Nazri, NAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001804894700009": {
     "corresponding_email": "jm@uitm.my",
@@ -2431,7 +2839,10 @@
         "seq": 3,
         "name": "Bakar, NFA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001655641700040": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -2449,7 +2860,10 @@
         "seq": 3,
         "name": "Ifayefunmi, O"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 19
   },
   "WOS:001628128400027": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2467,7 +2881,10 @@
         "seq": 3,
         "name": "Patar, MNAA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001612550300009": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2485,7 +2902,10 @@
         "seq": 3,
         "name": "Patar, MNAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001555683400010": {
     "corresponding_email": "aliff.farhan6205@uitm.edu.my",
@@ -2499,7 +2919,10 @@
         "seq": 2,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001558902300006": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2517,7 +2940,10 @@
         "seq": 3,
         "name": "Patar, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001582022500002": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -2535,7 +2961,10 @@
         "seq": 3,
         "name": "al-Attas, SMM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 14
   },
   "WOS:001504646600007": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2553,7 +2982,10 @@
         "seq": 3,
         "name": "Rahman, WMNWA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001493723100008": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2571,7 +3003,10 @@
         "seq": 3,
         "name": "Patar, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001343703200013": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2589,7 +3024,10 @@
         "seq": 3,
         "name": "Jumaidin, R"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001242740300027": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2607,7 +3045,10 @@
         "seq": 3,
         "name": "Isa, MR"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001162391600001": {
     "corresponding_email": "mohdshahrom@psa.edu.my",
@@ -2625,7 +3066,10 @@
         "seq": 3,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 17
   },
   "WOS:001048273300001": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2639,7 +3083,10 @@
         "seq": 2,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 9
   },
   "WOS:000955317300001": {
     "corresponding_email": "mohdshahrom@psa.edu.my",
@@ -2657,7 +3104,10 @@
         "seq": 3,
         "name": "Jailani, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 41
   },
   "WOS:000877517600009": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2675,7 +3125,10 @@
         "seq": 3,
         "name": "Musa, NNSM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:000923080000011": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2693,7 +3146,10 @@
         "seq": 3,
         "name": "Hassan, MB"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000860757300014": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2711,7 +3167,10 @@
         "seq": 3,
         "name": "Zulkefli, AH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000850346900031": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2729,7 +3188,10 @@
         "seq": 3,
         "name": "Manssor, NAS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:000850346900044": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2747,7 +3209,10 @@
         "seq": 3,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 6
   },
   "WOS:000817633900001": {
     "corresponding_email": "mairah_36@yahoo.com",
@@ -2765,7 +3230,10 @@
         "seq": 3,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 24
   },
   "WOS:000810752600001": {
     "corresponding_email": "mairah_36@yahoo.com",
@@ -2783,7 +3251,10 @@
         "seq": 3,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 20
   },
   "WOS:000742840900018": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2801,7 +3272,10 @@
         "seq": 3,
         "name": "Mahmud, J"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000742840900028": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2819,7 +3293,10 @@
         "seq": 3,
         "name": "Redzuan, ANA"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000664764100010": {
     "corresponding_email": "jm@uitm.edu.my",
@@ -2837,7 +3314,10 @@
         "seq": 3,
         "name": "Mahadi, MF"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001716044200004": {
     "corresponding_email": "tee@utem.edu.my",
@@ -2855,7 +3335,10 @@
         "seq": 3,
         "name": "Sunkari, R"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001894551800036": {
     "corresponding_email": "syahar6595@uitm.edu.my",
@@ -2873,7 +3356,10 @@
         "seq": 3,
         "name": "Muhammad, HM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001095844000008": {
     "corresponding_email": "abdulmalikhussein@gmail.com",
@@ -2891,7 +3377,10 @@
         "seq": 3,
         "name": "Nasir, REB"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000802300300002": {
     "corresponding_email": "jurisaedon41@uitm.edu.my",
@@ -2909,7 +3398,10 @@
         "seq": 3,
         "name": "Adenan, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 11
   },
   "WOS:001760122000010": {
     "corresponding_email": "kausalyah@uitm.edu.my",
@@ -2927,7 +3419,10 @@
         "seq": 3,
         "name": "Sivaguru, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001451176300015": {
     "corresponding_email": "kausalyah@uitm.edu.my",
@@ -2945,7 +3440,10 @@
         "seq": 3,
         "name": "Sivaguru, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000521047500001": {
     "corresponding_email": "s.sivaguru@hw.ac.uk",
@@ -2959,7 +3457,10 @@
         "seq": 2,
         "name": "Kausalyah, V"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:000454508700227": {
     "corresponding_email": null,
@@ -2977,7 +3478,10 @@
         "seq": 3,
         "name": "Shasthri, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000346958200003": {
     "corresponding_email": "kausalyah@hotmail.com",
@@ -2995,7 +3499,10 @@
         "seq": 3,
         "name": "Abdullah, KA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000345206900001": {
     "corresponding_email": "shasthri@unisel.edu.my",
@@ -3013,7 +3520,10 @@
         "seq": 3,
         "name": "Shah, QH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000334046900005": {
     "corresponding_email": "kausalyah@salam.uitm.edu.my",
@@ -3031,7 +3541,10 @@
         "seq": 3,
         "name": "Abdullah, KA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 19
   },
   "WOS:001786906200001": {
     "corresponding_email": "m.kamal@qu.edu.qa",
@@ -3049,7 +3562,10 @@
         "seq": 3,
         "name": "Faiz, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000962633400001": {
     "corresponding_email": "mardziah31@uitm.edu.my",
@@ -3067,7 +3583,10 @@
         "seq": 3,
         "name": "Chandran, H"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 12
   },
   "WOS:000708571600003": {
     "corresponding_email": "ramesh79@um.edu.my",
@@ -3085,7 +3604,10 @@
         "seq": 3,
         "name": "Tan, CY"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 14
   },
   "WOS:001733701100002": {
     "corresponding_email": "samihah096@uitm.edu.my",
@@ -3103,7 +3625,10 @@
         "seq": 3,
         "name": "El Pebrian, D"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001733701100006": {
     "corresponding_email": "mohama9383@uitm.edu.my",
@@ -3121,7 +3646,10 @@
         "seq": 3,
         "name": "Ghani, JA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000915975600001": {
     "corresponding_email": "afzan341@uitm.edu.my",
@@ -3139,7 +3667,10 @@
         "seq": 3,
         "name": "Anuar, MA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001217620900003": {
     "corresponding_email": "rajmech03@gmail.com",
@@ -3157,7 +3688,10 @@
         "seq": 3,
         "name": "Reddy, DM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 6
   },
   "WOS:001079918800002": {
     "corresponding_email": "mayunus@uitm.edu.my",
@@ -3175,7 +3709,10 @@
         "seq": 3,
         "name": "Rani, MNA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000777542900013": {
     "corresponding_email": "mayunus@uitm.edu.my",
@@ -3193,7 +3730,10 @@
         "seq": 3,
         "name": "Rani, MNA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000744196300008": {
     "corresponding_email": "mayunus@uitm.edu.my",
@@ -3211,7 +3751,10 @@
         "seq": 3,
         "name": "Rani, MNA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000744196300016": {
     "corresponding_email": "mayunus@uitm.edu.my",
@@ -3229,7 +3772,10 @@
         "seq": 3,
         "name": "Shah, MASA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001897427700001": {
     "corresponding_email": "faizal3744@uitm.edu.my",
@@ -3247,7 +3793,10 @@
         "seq": 3,
         "name": "Ikegaya, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001737914000001": {
     "corresponding_email": "wang.wei.530@m.kyushu-u.ac.jp",
@@ -3265,7 +3814,10 @@
         "seq": 3,
         "name": "Hirose, C"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001734616300007": {
     "corresponding_email": "mnafiqwitri@utm.my",
@@ -3283,7 +3835,10 @@
         "seq": 3,
         "name": "Mohamad, MF"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001338853700001": {
     "corresponding_email": "tongt@kyudai.jp",
@@ -3301,7 +3856,10 @@
         "seq": 3,
         "name": "Wang, W"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 8
   },
   "WOS:001135004100001": {
     "corresponding_email": "ikegaya@cm.kyushu-u.ac.jp",
@@ -3319,7 +3877,10 @@
         "seq": 3,
         "name": "Hirose, C"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001157147500008": {
     "corresponding_email": "nurzaki@uitm.edu.my",
@@ -3337,7 +3898,10 @@
         "seq": 3,
         "name": "Mat, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001291237000023": {
     "corresponding_email": "nurulsyuhadah2089@uitm.edu.my",
@@ -3355,7 +3919,10 @@
         "seq": 3,
         "name": "Mohamed, Z"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001364045900005": {
     "corresponding_email": "noorazlinamohdsalleh@uitm.edu.my",
@@ -3373,7 +3940,10 @@
         "seq": 3,
         "name": "Rusli, MHM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001295529700028": {
     "corresponding_email": "hazrirusli@uitm.edu.my",
@@ -3391,7 +3961,10 @@
         "seq": 3,
         "name": "Muhamud-Kayat, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001743298000001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3409,7 +3982,10 @@
         "seq": 3,
         "name": "Siregar, I"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001637010100001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3427,7 +4003,10 @@
         "seq": 3,
         "name": "Manurung, YHP"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001475751800001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3445,7 +4024,10 @@
         "seq": 3,
         "name": "Fateri, M"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 18
   },
   "WOS:001215380500004": {
     "corresponding_email": "mshahriman.adenan@gmail.com",
@@ -3463,7 +4045,10 @@
         "seq": 3,
         "name": "Adenan, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 10
   },
   "WOS:001226079200001": {
     "corresponding_email": "farazila@um.edu.my",
@@ -3481,7 +4066,10 @@
         "seq": 3,
         "name": "Yusof, F"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 103
   },
   "WOS:001040590700001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3499,7 +4087,10 @@
         "seq": 3,
         "name": "Rahaman, WEWA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 21
   },
   "WOS:000852112500001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3517,7 +4108,10 @@
         "seq": 3,
         "name": "Chang, B"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000818856300001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3535,7 +4129,10 @@
         "seq": 3,
         "name": "Akma, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:000757774000003": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3553,7 +4150,10 @@
         "seq": 3,
         "name": "Muhammad, N"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000680810600001": {
     "corresponding_email": "yupiter.manurung@gmail.com",
@@ -3571,7 +4171,10 @@
         "seq": 3,
         "name": "Adenan, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 6
   },
   "WOS:001924277800001": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -3589,7 +4192,10 @@
         "seq": 3,
         "name": "Nazri, NAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001845329600001": {
     "corresponding_email": "judha.purbolaksono@gmail.com",
@@ -3607,7 +4213,10 @@
         "seq": 3,
         "name": "Dirgantara, T"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001755381300001": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -3621,7 +4230,10 @@
         "seq": 2,
         "name": "Blachut, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 7
   },
   "WOS:001793641600001": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -3631,7 +4243,10 @@
         "seq": 1,
         "name": "Ismail, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001741924700001": {
     "corresponding_email": "mohdshahrom@uitm.edu.my",
@@ -3641,7 +4256,10 @@
         "seq": 1,
         "name": "Ismail, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:000906405700001": {
     "corresponding_email": "sakhiah@uitm.edu.my",
@@ -3659,7 +4277,10 @@
         "seq": 3,
         "name": "Jamadin, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 45
   },
   "WOS:001611790100001": {
     "corresponding_email": "syahar6595@uitm.edu.my",
@@ -3677,7 +4298,10 @@
         "seq": 3,
         "name": "Kaiser, SA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:000905011800001": {
     "corresponding_email": "adiza@uitm.edu.my",
@@ -3695,7 +4319,10 @@
         "seq": 3,
         "name": "Kudus, SA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 100
   },
   "WOS:000809709400005": {
     "corresponding_email": "sakhiah@uitm.edu.my",
@@ -3713,7 +4340,10 @@
         "seq": 3,
         "name": "Jamadin, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 52
   },
   "WOS:001251452200007": {
     "corresponding_email": "mohdhazri@ptss.edu.my",
@@ -3731,7 +4361,10 @@
         "seq": 3,
         "name": "Rejab, MNAM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001025660800001": {
     "corresponding_email": "rajmech03@gmail.com",
@@ -3749,7 +4382,10 @@
         "seq": 3,
         "name": "Kirty, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:001152594300004": {
     "corresponding_email": "mathussin@utm.my",
@@ -3767,7 +4403,10 @@
         "seq": 3,
         "name": "Darus, IZM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000927986900002": {
     "corresponding_email": "mathussin@utm.my",
@@ -3785,7 +4424,10 @@
         "seq": 3,
         "name": "Samin, PM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 15
   },
   "WOS:000670433400004": {
     "corresponding_email": "msukrihadi@uitm.edu.my",
@@ -3803,7 +4445,10 @@
         "seq": 3,
         "name": "Shaari, ANS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 3
   },
   "WOS:000680998000001": {
     "corresponding_email": "msukrihadi@uitm.edu.my",
@@ -3821,7 +4466,10 @@
         "seq": 3,
         "name": "Ab Talib, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 10
   },
   "WOS:000541057700003": {
     "corresponding_email": "mathussin@utm.my",
@@ -3839,7 +4487,10 @@
         "seq": 3,
         "name": "Samin, PM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 78
   },
   "WOS:000636600500014": {
     "corresponding_email": "ctkhadijah@upm.edu.my",
@@ -3857,7 +4508,10 @@
         "seq": 3,
         "name": "Hadi, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001349935700003": {
     "corresponding_email": "asyamil98@gmail.com",
@@ -3875,7 +4529,10 @@
         "seq": 3,
         "name": "Rahim, AHA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001138342800001": {
     "corresponding_email": "drrohana@uitm.edu.my",
@@ -3893,7 +4550,10 @@
         "seq": 3,
         "name": "Khushaini, MAA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:000773481200001": {
     "corresponding_email": "yupiter.manurung@uitm.edu.my",
@@ -3911,7 +4571,10 @@
         "seq": 3,
         "name": "Leitner, M"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 17
   },
   "WOS:001364045900012": {
     "corresponding_email": "natashanawawi@uitm.edu.my",
@@ -3929,7 +4592,10 @@
         "seq": 3,
         "name": "Shahedan, NF"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001768024000001": {
     "corresponding_email": "normunira@uitm.edu.my",
@@ -3947,7 +4613,10 @@
         "seq": 3,
         "name": "Ismail, TNHT"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001207222800008": {
     "corresponding_email": "roselina_roseley@uitm.edu.my",
@@ -3965,7 +4634,10 @@
         "seq": 3,
         "name": "Saad, NH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:001807286900004": {
     "corresponding_email": "nikrozlin@uitm.edu.my",
@@ -3983,7 +4655,10 @@
         "seq": 3,
         "name": "Hyie, KM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001521461500006": {
     "corresponding_email": "normonica@uitm.edu.my",
@@ -4001,7 +4676,10 @@
         "seq": 3,
         "name": "Masdek, NRN"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001396690700001": {
     "corresponding_email": "aishahnh@uitm.edu.my",
@@ -4019,7 +4697,10 @@
         "seq": 3,
         "name": "Yasin, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000709217000001": {
     "corresponding_email": "natiara@uitm.edu.my",
@@ -4037,7 +4718,10 @@
         "seq": 3,
         "name": "Othman, NA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001815956900006": {
     "corresponding_email": "norsalwa071@uitm.edu.my",
@@ -4055,7 +4739,10 @@
         "seq": 3,
         "name": "Asri, NHM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001258287100029": {
     "corresponding_email": "falah@uitm.edu.my",
@@ -4073,7 +4760,10 @@
         "seq": 3,
         "name": "Mohamad, M"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001432441800001": {
     "corresponding_email": "norsalwa071@uitm.edu.my",
@@ -4091,7 +4781,10 @@
         "seq": 3,
         "name": "Othman, NA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001007478100001": {
     "corresponding_email": "azlan253@uitm.edu.my",
@@ -4109,7 +4802,10 @@
         "seq": 3,
         "name": "Damanhuri, NS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000830082000005": {
     "corresponding_email": "norsalwa071@uitm.edu.my",
@@ -4127,7 +4823,10 @@
         "seq": 3,
         "name": "Othman, NA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 6
   },
   "WOS:000736349500001": {
     "corresponding_email": "norsalwa071@uitm.edu.my",
@@ -4145,7 +4844,10 @@
         "seq": 3,
         "name": "Othman, NA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 7
   },
   "WOS:000864521500003": {
     "corresponding_email": "Christopher.Ang@monash.edu",
@@ -4163,7 +4865,10 @@
         "seq": 3,
         "name": "Chiew, YS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 14
   },
   "WOS:000829756000001": {
     "corresponding_email": "hanapiah801@uitm.edu.my",
@@ -4181,7 +4886,10 @@
         "seq": 3,
         "name": "Radzali, R"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 8
   },
   "WOS:000673639500001": {
     "corresponding_email": "qing.ng@monash.edu",
@@ -4199,7 +4907,10 @@
         "seq": 3,
         "name": "Wang, X"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 28
   },
   "WOS:001515628100007": {
     "corresponding_email": "wshazwani@uitm.edu.my",
@@ -4217,7 +4928,10 @@
         "seq": 3,
         "name": "Wu, JP"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001628128400002": {
     "corresponding_email": "nurnida@uitm.edu.my",
@@ -4235,7 +4949,10 @@
         "seq": 3,
         "name": "Abd Razak, A"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001845555200001": {
     "corresponding_email": "hakimahlazim@uitm.edu.my",
@@ -4249,7 +4966,10 @@
         "seq": 2,
         "name": "Shamsudin, SA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001419206000006": {
     "corresponding_email": "hayatihalim@uitm.edu.my",
@@ -4267,7 +4987,10 @@
         "seq": 3,
         "name": "Solihin, ZH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001331671200026": {
     "corresponding_email": "chase@ukm.edu.my",
@@ -4285,7 +5008,10 @@
         "seq": 3,
         "name": "Ghani, JA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000967423700002": {
     "corresponding_email": "hayatihalim@uitm.edu.my",
@@ -4303,7 +5029,10 @@
         "seq": 3,
         "name": "Ghani, JA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000740936000001": {
     "corresponding_email": "chase@ukm.edu.my",
@@ -4321,7 +5050,10 @@
         "seq": 3,
         "name": "Ghani, JA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 18
   },
   "WOS:000660735700001": {
     "corresponding_email": "nurzaki@uitm.edu.my",
@@ -4339,7 +5071,10 @@
         "seq": 3,
         "name": "Ramli, R"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 27
   },
   "WOS:001381465500002": {
     "corresponding_email": "rizal524@uitm.edu.my",
@@ -4357,7 +5092,10 @@
         "seq": 3,
         "name": "Kuntjoro, W"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001880060700009": {
     "corresponding_email": "roshakimah@uitm.edu.my",
@@ -4375,7 +5113,10 @@
         "seq": 3,
         "name": "Nazri, NIH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001932766400006": {
     "corresponding_email": "ahmad074@uitm.edu.my",
@@ -4393,7 +5134,10 @@
         "seq": 3,
         "name": "Rani, RA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001196481000001": {
     "corresponding_email": "ahmad074@uitm.edu.my",
@@ -4411,7 +5155,10 @@
         "seq": 3,
         "name": "Zain, MNM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 7
   },
   "WOS:001142194100006": {
     "corresponding_email": "ahmad074@uitm.edu.my",
@@ -4429,7 +5176,10 @@
         "seq": 3,
         "name": "Kadir, RA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 9
   },
   "WOS:001067433000001": {
     "corresponding_email": "sitirabizah@uitm.edu.my",
@@ -4447,7 +5197,10 @@
         "seq": 3,
         "name": "Akashah, MHN"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 7
   },
   "WOS:000743024700008": {
     "corresponding_email": "rozina7370@uitm.edu.my",
@@ -4465,7 +5218,10 @@
         "seq": 3,
         "name": "Makhsin, SR"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 5
   },
   "WOS:000320555800033": {
     "corresponding_email": "jianzhen.ou@rmit.edu.au",
@@ -4483,7 +5239,10 @@
         "seq": 3,
         "name": "Ou, JZ"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 29
   },
   "WOS:001721214300023": {
     "corresponding_email": "yazeedalkosa@gmail.com",
@@ -4501,7 +5260,10 @@
         "seq": 3,
         "name": "Yusof, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001439260600001": {
     "corresponding_email": "zafiah@uthm.edu.my",
@@ -4519,7 +5281,10 @@
         "seq": 3,
         "name": "Saif, Y"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001423766900027": {
     "corresponding_email": "syazwani_mohdzaki@iium.edu.my",
@@ -4537,7 +5302,10 @@
         "seq": 3,
         "name": "Zulkifli, AA"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001689754000001": {
     "corresponding_email": "drrohana@uitm.edu.my",
@@ -4555,7 +5323,10 @@
         "seq": 3,
         "name": "Izra'ai, SI"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001605875500007": {
     "corresponding_email": "drrohana@uitm.edu.my",
@@ -4573,7 +5344,10 @@
         "seq": 3,
         "name": "Altarawneh, HMD"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:000820904600001": {
     "corresponding_email": "shafini.mohamad@uitm.edu.my",
@@ -4591,7 +5365,10 @@
         "seq": 3,
         "name": "Mahmud, MH"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 12
   },
   "WOS:000988770300001": {
     "corresponding_email": "nurluqmansaleh@gmail.com",
@@ -4609,7 +5386,10 @@
         "seq": 3,
         "name": "Yusri, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 16
   },
   "WOS:001918877300001": {
     "corresponding_email": "sirajudeen@uniten.edu.my",
@@ -4627,7 +5407,10 @@
         "seq": 3,
         "name": "Annuar, MSM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001830109700001": {
     "corresponding_email": "damex052001@yahoo.com",
@@ -4645,7 +5428,10 @@
         "seq": 3,
         "name": "Anuar, MS"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001819679900002": {
     "corresponding_email": "sirajudeen@uniten.edu.my",
@@ -4663,7 +5449,10 @@
         "seq": 3,
         "name": "Ibrahim, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001794247400001": {
     "corresponding_email": "sirajudeen@uniten.edu.my",
@@ -4681,7 +5470,10 @@
         "seq": 3,
         "name": "Annuar, MSM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001857347300001": {
     "corresponding_email": "sirajudeen@uniten.edu.my",
@@ -4699,7 +5491,10 @@
         "seq": 3,
         "name": "Ibrahim, S"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001745331800001": {
     "corresponding_email": "mohammed.sabah@uokerbala.edu.iq",
@@ -4717,7 +5512,10 @@
         "seq": 3,
         "name": "Dele-Afolabi, TT"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001734096900009": {
     "corresponding_email": "deleafolabitemitope@uitm.edu.my",
@@ -4735,7 +5533,10 @@
         "seq": 3,
         "name": "Ojo-Kupoluyi, OJ"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001702388900001": {
     "corresponding_email": "deleafolabitemitope@uitm.edu.my",
@@ -4753,7 +5554,10 @@
         "seq": 3,
         "name": "Adeleke, AO"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001553537500013": {
     "corresponding_email": "draliorozi@gmail.com",
@@ -4771,7 +5575,10 @@
         "seq": 3,
         "name": "Dele-Afolabi, TT"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 9
   },
   "WOS:001538624700022": {
     "error": "Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href^=\\\"mailto:\\\"], [class*=\\\"aut"
@@ -4792,7 +5599,10 @@
         "seq": 3,
         "name": "David, NV"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001918325900001": {
     "corresponding_email": "02230262.cst@rub.edu.bt",
@@ -4810,7 +5620,10 @@
         "seq": 3,
         "name": "David, NV"
       }
-    ]
+    ],
+    "jcr_quartile": "Q3",
+    "jcr_category": null,
+    "times_cited": 0
   },
   "WOS:001694146000008": {
     "corresponding_email": "davidfkm@uitm.edu.my",
@@ -4828,7 +5641,10 @@
         "seq": 3,
         "name": "Lawrence, J"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001388279400001": {
     "corresponding_email": "agarwala.cst@rub.edu.bt",
@@ -4846,7 +5662,10 @@
         "seq": 3,
         "name": "Agarwal, A"
       }
-    ]
+    ],
+    "jcr_quartile": "Q4",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:000382794100048": {
     "corresponding_email": "wanajmi@salam.uitm.edu.my",
@@ -4860,7 +5679,10 @@
         "seq": 2,
         "name": "Kamil, MHM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 63
   },
   "WOS:000359170400024": {
     "corresponding_email": "wanajmi@salam.uitm.edu.my",
@@ -4874,7 +5696,10 @@
         "seq": 2,
         "name": "Atan, R"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 29
   },
   "WOS:000366929600063": {
     "corresponding_email": "wanajmi@salam.uitm.edu.my",
@@ -4884,7 +5709,10 @@
         "seq": 1,
         "name": "Mohamed, WANW"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:000329232800040": {
     "corresponding_email": "rizuwan.mustaffa@yahoo.com",
@@ -4898,7 +5726,10 @@
         "seq": 2,
         "name": "Mohamed, WANBW"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 1
   },
   "WOS:001582895600004": {
     "corresponding_email": "himsar@usu.ac.id",
@@ -4916,7 +5747,10 @@
         "seq": 3,
         "name": "Manurung, YHP"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001589369900005": {
     "corresponding_email": "triyono74@staff.uns.ac.id",
@@ -4934,7 +5768,10 @@
         "seq": 3,
         "name": "Kusharjanta, B"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 4
   },
   "WOS:001791338900001": {
     "corresponding_email": "surajudeen@uitm.edu.my",
@@ -4952,7 +5789,10 @@
         "seq": 3,
         "name": "Mahat, MM"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 2
   },
   "WOS:001701345100001": {
     "corresponding_email": "surajudeen86@gmail.com",
@@ -4970,7 +5810,10 @@
         "seq": 3,
         "name": "Olutoki, JO"
       }
-    ]
+    ],
+    "jcr_quartile": "Q1",
+    "jcr_category": null,
+    "times_cited": 18
   },
   "WOS:001460938500001": {
     "corresponding_email": "surajudeen86@gmail.com",
@@ -4988,7 +5831,10 @@
         "seq": 3,
         "name": "Olutoki, JO"
       }
-    ]
+    ],
+    "jcr_quartile": "Q2",
+    "jcr_category": null,
+    "times_cited": 27
   },
   "WOS:001291237000019": {
     "corresponding_email": "2022345979@studentu.itm.edu.my",
@@ -5006,6 +5852,9 @@
         "seq": 3,
         "name": "Aziz, MR"
       }
-    ]
+    ],
+    "jcr_quartile": null,
+    "jcr_category": null,
+    "times_cited": 0
   }
 }

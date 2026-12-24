@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design C — Bold Header + Card Grid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f1f4f8;
+  --surface:#fff;
+  --border:#e3e8ef;
+  --brand:#003399;
+  --brand2:#0044cc;
+  --brand-soft:#eef2ff;
+  --accent:#e63946;
+  --text:#0a1628;
+  --text2:#5c6b82;
+  --text3:#98a8bc;
+  --ok:#0d9488;--ok-bg:#f0fdfa;
+  --warn:#ea580c;--warn-bg:#fff7ed;
+  --r:12px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);font-size:14px;min-height:100vh}
+
+/* Hero header */
+.hero{background:linear-gradient(135deg,var(--brand) 0%,var(--brand2) 100%);padding:0;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;right:-80px;top:-80px;width:400px;height:400px;border-radius:50%;background:rgba(255,255,255,.04)}
+.hero-nav{display:flex;align-items:center;padding:0 32px;height:52px;border-bottom:1px solid rgba(255,255,255,.1)}
+.hero-logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.hero-badge{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.2);border-radius:7px;padding:4px 10px;color:#fff;font-size:12px;font-weight:700;letter-spacing:.02em}
+.hero-title{color:rgba(255,255,255,.7);font-size:13px;font-weight:500}
+.hero-tabs{display:flex;height:100%;gap:0}
+.hero-tab{padding:0 16px;border:none;background:none;color:rgba(255,255,255,.55);font-size:13px;font-weight:500;cursor:pointer;border-bottom:2px solid transparent;transition:all .15s;white-space:nowrap}
+.hero-tab:hover{color:#fff}
+.hero-tab.active{color:#fff;border-bottom-color:#fff}
+.hero-body{padding:24px 32px 28px}
+.hero-h{color:#fff;font-size:22px;font-weight:800;letter-spacing:-.3px;margin-bottom:4px}
+.hero-sub{color:rgba(255,255,255,.55);font-size:13px}
+.hero-kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(255,255,255,.1);border-radius:var(--r);overflow:hidden;margin-top:20px}
+.hkpi{background:rgba(255,255,255,.07);padding:14px 16px;position:relative}
+.hkpi:hover{background:rgba(255,255,255,.12)}
+.hkpi-label{font-size:10px;font-weight:600;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.hkpi-val{font-size:22px;font-weight:800;color:#fff;letter-spacing:-.5px;line-height:1}
+.hkpi-row{display:flex;align-items:center;gap:5px;margin-top:4px}
+.hkpi-sub{font-size:11px;color:rgba(255,255,255,.4)}
+.hkpi-badge{font-size:10px;font-weight:600;padding:1px 5px;border-radius:3px}
+.up{color:#4ade80;background:rgba(74,222,128,.15)}
+.dn{color:#fb923c;background:rgba(251,146,60,.15)}
+
+/* Filter bar */
+.fbar{background:var(--surface);border-bottom:1px solid var(--border);padding:0 32px;height:44px;display:flex;align-items:center;gap:12px}
+.fbar label{font-size:12px;color:var(--text2)}
+.fbar select{border:1px solid var(--border);border-radius:6px;padding:4px 8px;font-size:12px;color:var(--text);background:var(--bg)}
+.fbar .sep{width:1px;height:16px;background:var(--border)}
+.yr-btn{padding:4px 10px;border-radius:5px;font-size:12px;border:1px solid var(--brand2);background:var(--brand-soft);color:var(--brand2);font-weight:500;cursor:pointer}
+
+/* Content */
+.content{padding:24px 32px}
+
+/* Grid layouts */
+.g2{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+
+/* Cards */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+.card-title{font-size:13px;font-weight:600;color:var(--text)}
+.card-sub{font-size:11px;color:var(--text3);margin-top:1px}
+.card-more{font-size:11px;color:var(--brand2);cursor:pointer;white-space:nowrap;margin-left:8px;flex-shrink:0;padding-top:1px}
+
+/* Accent cards */
+.accent-card{background:var(--brand);border-radius:var(--r);padding:18px 20px;color:#fff}
+.accent-card .card-title{color:rgba(255,255,255,.65);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.accent-num{font-size:32px;font-weight:800;color:#fff;letter-spacing:-.5px;line-height:1.1;margin-top:4px}
+.accent-sub{font-size:11px;color:rgba(255,255,255,.5);margin-top:4px}
+.accent-badge{display:inline-block;background:rgba(255,255,255,.15);color:#fff;font-size:10px;font-weight:600;padding:2px 7px;border-radius:4px;margin-top:8px}
+
+/* Bar chart */
+.bars{display:flex;align-items:flex-end;gap:3px;height:100px}
+.bg{flex:1;display:flex;flex-direction:column}
+.bw{display:flex;align-items:flex-end;gap:1.5px;flex:1}
+.b{border-radius:2px 2px 0 0;width:100%}
+.by{font-size:9px;color:var(--text3);text-align:center;margin-top:3px}
+
+/* Horizontal bars */
+.hbar-row{display:flex;align-items:center;gap:8px;padding:5px 0}
+.hbar-label{font-size:11px;color:var(--text2);width:28px;flex-shrink:0;font-weight:500}
+.hbar-track{flex:1;height:6px;background:var(--bg);border-radius:3px;overflow:hidden}
+.hbar-fill{height:100%;border-radius:3px}
+.hbar-val{font-size:11px;font-weight:600;color:var(--text);width:36px;text-align:right}
+
+/* Table */
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.04em;padding:0 0 8px;border-bottom:1px solid var(--border);text-align:left}
+.tbl td{font-size:12px;padding:8px 0;border-bottom:1px solid var(--bg);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:none}
+.tag{display:inline-block;padding:1px 6px;border-radius:4px;font-size:10px;font-weight:600}
+.tq1{background:#dbeafe;color:#1e40af}
+.tq2{background:#d1fae5;color:#065f46}
+.tq3{background:#fef3c7;color:#92400e}
+
+/* Staff */
+.sitem{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--bg)}
+.sitem:last-child{border:none}
+.av{width:28px;height:28px;border-radius:50%;background:var(--brand-soft);color:var(--brand2);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sn{font-size:12px;font-weight:500}
+.sd{font-size:10px;color:var(--text3)}
+.sm{margin-left:auto;text-align:right}
+.sv{font-size:13px;font-weight:700;color:var(--text)}
+.sl{font-size:9px;color:var(--text3)}
+
+/* Mini stats */
+.mstat{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--bg)}
+.mstat:last-child{border:none}
+.ms-left{font-size:12px;color:var(--text2);display:flex;align-items:center;gap:7px}
+.ms-dot{width:7px;height:7px;border-radius:50%}
+.ms-right{font-size:13px;font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-nav">
+    <div class="hero-logo">
+      <div class="hero-badge">FKM</div>
+      <div class="hero-title">Research Analytics · UiTM Shah Alam</div>
+    </div>
+    <div class="hero-tabs">
+      <button class="hero-tab active">Overview</button>
+      <button class="hero-tab">Publications</button>
+      <button class="hero-tab">Grants</button>
+      <button class="hero-tab">Staff</button>
+      <button class="hero-tab">Reports</button>
+      <button class="hero-tab">About</button>
+    </div>
+    <div style="margin-left:16px;font-size:11px;color:rgba(255,255,255,.35)">Updated 21 Dec 2026</div>
+  </div>
+  <div class="hero-body">
+    <div class="hero-h">Faculty Research Performance</div>
+    <div class="hero-sub">Fakulti Kejuruteraan Mekanikal — All time</div>
+    <div class="hero-kpis">
+      <div class="hkpi">
+        <div class="hkpi-label">Staff</div>
+        <div class="hkpi-val">134</div>
+        <div class="hkpi-row"><div class="hkpi-sub">Active members</div></div>
+      </div>
+      <div class="hkpi">
+        <div class="hkpi-label">Publications</div>
+        <div class="hkpi-val">7,015</div>
+        <div class="hkpi-row"><span class="hkpi-badge up">↑ 12%</span></div>
+      </div>
+      <div class="hkpi">
+        <div class="hkpi-label">Total citations</div>
+        <div class="hkpi-val">15,078</div>
+        <div class="hkpi-row"><span class="hkpi-badge up">↑ 8%</span></div>
+      </div>
+      <div class="hkpi">
+        <div class="hkpi-label">Q1/Q2 papers</div>
+        <div class="hkpi-val">325</div>
+        <div class="hkpi-row"><span class="hkpi-badge up">↑ 18%</span><div class="hkpi-sub">CiteScore</div></div>
+      </div>
+      <div class="hkpi">
+        <div class="hkpi-label">Active grants</div>
+        <div class="hkpi-val">313</div>
+        <div class="hkpi-row"><div class="hkpi-sub">RM 26.6M</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="fbar">
+  <label>Period</label>
+  <select><option>All time</option></select>
+  <div class="sep"></div>
+  <label>From</label><select><option>2019</option></select>
+  <label>To</label><select><option>2026</option></select>
+  <button class="yr-btn">This Year</button>
+  <button style="border:none;background:none;font-size:12px;color:var(--text3);cursor:pointer;margin-left:4px">Reset</button>
+</div>
+
+<div class="content">
+
+  <div class="g2">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title">Publication output</div>
+          <div class="card-sub">By year and index type</div>
+        </div>
+      </div>
+      <div class="bars">
+        <script>
+        const d=[{y:'19',s:30,o:80},{y:'20',s:38,o:90},{y:'21',s:55,o:110},{y:'22',s:62,o:120},{y:'23',s:78,o:135},{y:'24',s:85,o:140},{y:'25',s:72,o:120},{y:'26',s:45,o:70}];
+        const mx=160;
+        d.forEach(r=>{
+          document.write(`<div class="bg">
+            <div class="bw">
+              <div class="b" style="height:${r.o/mx*100}%;background:#dbeafe"></div>
+              <div class="b" style="height:${r.s/mx*100}%;background:#003399"></div>
+            </div>
+            <div class="by">${r.y}</div>
+          </div>`);
+        });
+        </script>
+      </div>
+      <div style="display:flex;gap:16px;margin-top:8px">
+        <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div style="width:8px;height:8px;border-radius:2px;background:#003399"></div>Scopus</div>
+        <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div style="width:8px;height:8px;border-radius:2px;background:#dbeafe"></div>Other</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="accent-card">
+        <div class="card-title">Total citations</div>
+        <div class="accent-num">15,078</div>
+        <div class="accent-sub">Scopus-indexed papers</div>
+        <div class="accent-badge">↑ 8% vs last year</div>
+      </div>
+      <div class="card" style="flex:1">
+        <div class="card-head">
+          <div>
+            <div class="card-title">CiteScore quartile</div>
+            <div class="card-sub">2,040 papers classified</div>
+          </div>
+        </div>
+        <div class="hbar-row"><div class="hbar-label">Q1</div><div class="hbar-track"><div class="hbar-fill" style="width:6%;background:#003399"></div></div><div class="hbar-val">128</div></div>
+        <div class="hbar-row"><div class="hbar-label">Q2</div><div class="hbar-track"><div class="hbar-fill" style="width:10%;background:#0066cc"></div></div><div class="hbar-val">197</div></div>
+        <div class="hbar-row"><div class="hbar-label">Q3</div><div class="hbar-track"><div class="hbar-fill" style="width:29%;background:#f59e0b"></div></div><div class="hbar-val">597</div></div>
+        <div class="hbar-row"><div class="hbar-label">Q4</div><div class="hbar-track"><div class="hbar-fill" style="width:55%;background:#e5e7eb"></div></div><div class="hbar-val">1,118</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="g3">
+    <div class="card">
+      <div class="card-head">
+        <div><div class="card-title">Top cited papers</div><div class="card-sub">Scopus publications</div></div>
+        <div class="card-more">View all →</div>
+      </div>
+      <table class="tbl">
+        <tr><th>Paper</th><th>Cited</th><th>Q</th></tr>
+        <tr><td style="max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Tensile properties of kenaf composite…</td><td>87</td><td><span class="tag tq1">Q1</span></td></tr>
+        <tr><td>Low velocity impact response…</td><td>74</td><td><span class="tag tq2">Q2</span></td></tr>
+        <tr><td>Mechanical properties of rice husk…</td><td>63</td><td><span class="tag tq1">Q1</span></td></tr>
+        <tr><td>Numerical analysis of heat transfer…</td><td>58</td><td><span class="tag tq3">Q3</span></td></tr>
+        <tr><td>Analysis of palm waste boiler…</td><td>51</td><td><span class="tag tq2">Q2</span></td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div><div class="card-title">Top contributors</div><div class="card-sub">By publication count</div></div>
+        <div class="card-more">View all →</div>
+      </div>
+      <div class="sitem"><div class="av">MA</div><div><div class="sn">Mohd Azmir</div><div class="sd">Manufacturing</div></div><div class="sm"><div class="sv">42</div><div class="sl">pubs</div></div></div>
+      <div class="sitem"><div class="av">JM</div><div><div class="sn">Jamaluddin M.</div><div class="sd">Solid Mechanics</div></div><div class="sm"><div class="sv">38</div><div class="sl">pubs</div></div></div>
+      <div class="sitem"><div class="av">NH</div><div><div class="sn">Nurul Hayati</div><div class="sd">Composite</div></div><div class="sm"><div class="sv">35</div><div class="sl">pubs</div></div></div>
+      <div class="sitem"><div class="av">RI</div><div><div class="sn">Rusmawati I.</div><div class="sd">Thermal</div></div><div class="sm"><div class="sv">31</div><div class="sl">pubs</div></div></div>
+      <div class="sitem"><div class="av">AH</div><div><div class="sn">Abdul Hakim</div><div class="sd">Materials</div></div><div class="sm"><div class="sv">28</div><div class="sl">pubs</div></div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div><div class="card-title">Grant portfolio</div><div class="card-sub">All 2,001 grants</div></div>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:14px">
+        <div style="flex:1;background:var(--bg);border-radius:8px;padding:10px;text-align:center">
+          <div style="font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:var(--text3);margin-bottom:3px">Active</div>
+          <div style="font-size:18px;font-weight:800;color:var(--ok)">313</div>
+        </div>
+        <div style="flex:1;background:var(--bg);border-radius:8px;padding:10px;text-align:center">
+          <div style="font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:var(--text3);margin-bottom:3px">Total value</div>
+          <div style="font-size:14px;font-weight:800;color:var(--text)">RM 129M</div>
+        </div>
+      </div>
+      <div class="mstat"><div class="ms-left"><div class="ms-dot" style="background:#6366f1"></div>International</div><div class="ms-right">100</div></div>
+      <div class="mstat"><div class="ms-left"><div class="ms-dot" style="background:#003399"></div>National</div><div class="ms-right">830</div></div>
+      <div class="mstat"><div class="ms-left"><div class="ms-dot" style="background:#0891b2"></div>University</div><div class="ms-right">755</div></div>
+      <div class="mstat"><div class="ms-left"><div class="ms-dot" style="background:#f59e0b"></div>Private</div><div class="ms-right">265</div></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

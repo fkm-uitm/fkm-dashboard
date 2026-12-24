@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design B — Clean Light Academic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;
+  --bg2:#f7f8fa;
+  --border:#eaecf0;
+  --brand:#1a56db;
+  --brand-soft:#eff6ff;
+  --text:#111827;
+  --text2:#6b7280;
+  --text3:#9ca3af;
+  --ok:#059669;--ok-bg:#ecfdf5;
+  --warn:#d97706;--warn-bg:#fffbeb;
+  --r:8px;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg2);color:var(--text);font-size:14px;min-height:100vh}
+
+/* Top nav */
+.topnav{background:var(--bg);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 32px;height:56px;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:10px;margin-right:40px}
+.logo-mark{width:30px;height:30px;background:var(--brand);border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700}
+.logo-text{font-size:14px;font-weight:600;color:var(--text)}
+.logo-text span{color:var(--text2);font-weight:400}
+.nav-tabs{display:flex;height:100%;gap:2px}
+.nav-tab{padding:0 14px;border:none;background:none;font-size:13px;font-weight:500;color:var(--text2);cursor:pointer;border-bottom:2px solid transparent;transition:all .15s;white-space:nowrap}
+.nav-tab:hover{color:var(--text)}
+.nav-tab.active{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.update-pill{font-size:11px;color:var(--text3);background:var(--bg2);border:1px solid var(--border);padding:4px 10px;border-radius:20px}
+.btn{padding:6px 14px;border-radius:6px;font-size:12px;font-weight:500;border:none;cursor:pointer}
+.btn-primary{background:var(--brand);color:#fff}
+
+/* Sub nav / filter row */
+.subnav{background:var(--bg);border-bottom:1px solid var(--border);padding:0 32px;display:flex;align-items:center;gap:16px;height:44px}
+.subnav label{font-size:12px;color:var(--text2)}
+.subnav select{border:1px solid var(--border);border-radius:5px;padding:4px 8px;font-size:12px;color:var(--text);background:var(--bg)}
+.subnav .sep{width:1px;height:16px;background:var(--border)}
+.yr-btn{padding:4px 10px;border-radius:5px;font-size:12px;border:1px solid var(--brand);background:var(--brand-soft);color:var(--brand);font-weight:500;cursor:pointer}
+.reset-btn{padding:4px 10px;border-radius:5px;font-size:12px;border:1px solid var(--border);background:none;color:var(--text2);cursor:pointer}
+
+/* Page content */
+.page{padding:28px 32px;max-width:1400px}
+
+/* Section heading */
+.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.section-title{font-size:13px;font-weight:600;color:var(--text);display:flex;align-items:center;gap:8px}
+.section-title::before{content:'';width:3px;height:16px;background:var(--brand);border-radius:2px}
+.section-hint{font-size:11px;color:var(--text3)}
+
+/* KPI strip */
+.kpi-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:24px}
+.kpi{background:var(--bg);padding:16px 20px}
+.kpi-label{font-size:11px;color:var(--text3);margin-bottom:6px;font-weight:500}
+.kpi-val{font-size:24px;font-weight:700;color:var(--text);letter-spacing:-.5px}
+.kpi-row{display:flex;align-items:center;gap:6px;margin-top:4px}
+.kpi-sub{font-size:11px;color:var(--text2)}
+.kpi-badge{font-size:10px;font-weight:600;padding:1px 5px;border-radius:3px}
+.up{color:var(--ok);background:var(--ok-bg)}
+.dn{color:var(--warn);background:var(--warn-bg)}
+
+/* Grid */
+.grid-2{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin-bottom:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px}
+.card-title{font-size:12px;font-weight:600;color:var(--text);margin-bottom:4px}
+.card-sub{font-size:11px;color:var(--text3);margin-bottom:14px}
+
+/* Bar chart */
+.bar-area{display:flex;align-items:flex-end;gap:4px;height:110px;padding-bottom:4px}
+.b-group{display:flex;align-items:flex-end;gap:2px;flex:1}
+.b{border-radius:2px 2px 0 0;width:100%}
+.b-year{font-size:9px;color:var(--text3);text-align:center;margin-top:4px}
+
+/* Table */
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-size:10px;font-weight:600;color:var(--text3);text-transform:uppercase;letter-spacing:.04em;padding:0 0 8px;border-bottom:1px solid var(--border);text-align:left}
+.tbl td{font-size:12px;padding:9px 0;border-bottom:1px solid var(--bg2);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:none}
+.tag{display:inline-block;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:600}
+.tq1{background:#dbeafe;color:#1e40af}
+.tq2{background:#d1fae5;color:#065f46}
+.tq3{background:#fef3c7;color:#92400e}
+
+/* Staff list */
+.staff-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--bg2)}
+.staff-item:last-child{border:none}
+.av{width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.sn{font-size:12px;font-weight:500}
+.sd{font-size:10px;color:var(--text3)}
+.sp{margin-left:auto;text-align:right}
+.sp-val{font-size:13px;font-weight:600;color:var(--text)}
+.sp-lbl{font-size:9px;color:var(--text3)}
+
+/* Stats mini */
+.stat-row{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--bg2)}
+.stat-row:last-child{border:none}
+.stat-label{font-size:12px;color:var(--text2);display:flex;align-items:center;gap:6px}
+.stat-dot{width:8px;height:8px;border-radius:50%}
+.stat-val{font-size:13px;font-weight:600;color:var(--text)}
+.stat-bar-wrap{flex:1;margin:0 10px;height:4px;background:var(--bg2);border-radius:2px}
+.stat-bar{height:100%;border-radius:2px}
+
+/* Progress ring */
+.ring-wrap{display:flex;flex-direction:column;align-items:center;padding:4px 0 12px}
+.ring-label{font-size:11px;color:var(--text3);margin-top:8px}
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="logo">
+    <div class="logo-mark">FKM</div>
+    <div class="logo-text">Research Analytics <span>· UiTM Shah Alam</span></div>
+  </div>
+  <div class="nav-tabs">
+    <button class="nav-tab active">Overview</button>
+    <button class="nav-tab">Publications</button>
+    <button class="nav-tab">Grants</button>
+    <button class="nav-tab">Staff</button>
+    <button class="nav-tab">Reports</button>
+    <button class="nav-tab">About</button>
+  </div>
+  <div class="nav-right">
+    <div class="update-pill">Updated 21 Dec 2026</div>
+    <button class="btn btn-primary">Export</button>
+  </div>
+</nav>
+
+<div class="subnav">
+  <label>Period</label>
+  <select><option>All time</option><option selected>2019 – 2026</option></select>
+  <div class="sep"></div>
+  <label>From</label><select><option>2019</option></select>
+  <label>To</label><select><option>2026</option></select>
+  <button class="yr-btn">This Year</button>
+  <button class="reset-btn">Reset</button>
+</div>
+
+<div class="page">
+
+  <div class="kpi-strip">
+    <div class="kpi">
+      <div class="kpi-label">Staff</div>
+      <div class="kpi-val">134</div>
+      <div class="kpi-row"><div class="kpi-sub">Active members</div></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Publications</div>
+      <div class="kpi-val">7,015</div>
+      <div class="kpi-row"><span class="kpi-badge up">↑ 12%</span><div class="kpi-sub">vs last year</div></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Total Citations</div>
+      <div class="kpi-val">15,078</div>
+      <div class="kpi-row"><span class="kpi-badge up">↑ 8%</span><div class="kpi-sub">Scopus papers</div></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Q1/Q2 Papers</div>
+      <div class="kpi-val">325</div>
+      <div class="kpi-row"><span class="kpi-badge up">↑ 18%</span><div class="kpi-sub">CiteScore</div></div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Active Grants</div>
+      <div class="kpi-val">313</div>
+      <div class="kpi-row"><div class="kpi-sub">RM 26.6M value</div></div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">Publication output by year</div>
+      <div class="card-sub">Scopus vs other indexes</div>
+      <div class="bar-area">
+        <script>
+        const data=[{y:'2019',s:30,o:80},{y:'2020',s:38,o:90},{y:'2021',s:55,o:110},{y:'2022',s:62,o:120},{y:'2023',s:78,o:135},{y:'2024',s:85,o:140},{y:'2025',s:72,o:120},{y:'2026',s:45,o:70}];
+        const mx=160;
+        data.forEach(d=>{
+          document.write(`<div style="flex:1;display:flex;flex-direction:column">
+            <div style="display:flex;align-items:flex-end;gap:2px;flex:1">
+              <div class="b" style="height:${d.o/mx*100}%;background:#dbeafe"></div>
+              <div class="b" style="height:${d.s/mx*100}%;background:#1a56db"></div>
+            </div>
+            <div class="b-year">${d.y}</div>
+          </div>`);
+        });
+        </script>
+      </div>
+      <div style="display:flex;gap:16px;margin-top:4px">
+        <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div style="width:8px;height:8px;border-radius:2px;background:#1a56db"></div>Scopus</div>
+        <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div style="width:8px;height:8px;border-radius:2px;background:#dbeafe"></div>Other indexed</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Scopus quartile breakdown</div>
+      <div class="card-sub">CiteScore — 2,040 classified</div>
+      <div style="margin-top:8px;display:flex;flex-direction:column;gap:8px">
+        <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#1a56db"></div>Q1</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:6%;background:#1a56db"></div></div><div class="stat-val">128</div></div>
+        <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#0891b2"></div>Q2</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:10%;background:#0891b2"></div></div><div class="stat-val">197</div></div>
+        <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#f59e0b"></div>Q3</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:29%;background:#f59e0b"></div></div><div class="stat-val">597</div></div>
+        <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#e5e7eb"></div>Q4</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:55%;background:#e5e7eb"></div></div><div class="stat-val">1,118</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-title">Top cited papers</div>
+      <div class="card-sub" style="margin-bottom:12px">By citation count</div>
+      <table class="tbl">
+        <tr><th>Title</th><th>Cited</th><th></th></tr>
+        <tr><td style="max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Tensile properties of kenaf composite…</td><td>87</td><td><span class="tag tq1">Q1</span></td></tr>
+        <tr><td>Low velocity impact response…</td><td>74</td><td><span class="tag tq2">Q2</span></td></tr>
+        <tr><td>Mechanical properties of rice husk…</td><td>63</td><td><span class="tag tq1">Q1</span></td></tr>
+        <tr><td>Numerical analysis of heat transfer…</td><td>58</td><td><span class="tag tq3">Q3</span></td></tr>
+        <tr><td>Analysis of palm waste boiler…</td><td>51</td><td><span class="tag tq2">Q2</span></td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Top contributors</div>
+      <div class="card-sub" style="margin-bottom:12px">By publication count</div>
+      <div class="staff-item"><div class="av">MA</div><div><div class="sn">Mohd Azmir</div><div class="sd">Manufacturing</div></div><div class="sp"><div class="sp-val">42</div><div class="sp-lbl">pubs</div></div></div>
+      <div class="staff-item"><div class="av">JM</div><div><div class="sn">Jamaluddin M.</div><div class="sd">Solid Mechanics</div></div><div class="sp"><div class="sp-val">38</div><div class="sp-lbl">pubs</div></div></div>
+      <div class="staff-item"><div class="av">NH</div><div><div class="sn">Nurul Hayati</div><div class="sd">Composite</div></div><div class="sp"><div class="sp-val">35</div><div class="sp-lbl">pubs</div></div></div>
+      <div class="staff-item"><div class="av">RI</div><div><div class="sn">Rusmawati I.</div><div class="sd">Thermal</div></div><div class="sp"><div class="sp-val">31</div><div class="sp-lbl">pubs</div></div></div>
+      <div class="staff-item"><div class="av">AH</div><div><div class="sn">Abdul Hakim</div><div class="sd">Materials</div></div><div class="sp"><div class="sp-val">28</div><div class="sp-lbl">pubs</div></div></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Grant portfolio</div>
+      <div class="card-sub" style="margin-bottom:12px">All time</div>
+      <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#6366f1"></div>International</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:20%;background:#6366f1"></div></div><div class="stat-val">100</div></div>
+      <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#1a56db"></div>National</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:60%;background:#1a56db"></div></div><div class="stat-val">830</div></div>
+      <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#0891b2"></div>University</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:55%;background:#0891b2"></div></div><div class="stat-val">755</div></div>
+      <div class="stat-row"><div class="stat-label"><div class="stat-dot" style="background:#f59e0b"></div>Private</div><div class="stat-bar-wrap"><div class="stat-bar" style="width:38%;background:#f59e0b"></div></div><div class="stat-val">265</div></div>
+      <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border)">
+        <div style="font-size:11px;color:var(--text3)">Total value (all time)</div>
+        <div style="font-size:20px;font-weight:700;margin-top:2px">RM 129M</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
