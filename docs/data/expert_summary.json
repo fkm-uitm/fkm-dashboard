@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-27",
   "staff_count": 134,
   "pubs_indexed_total": 2347,
   "pubs_scopus_wos_era_total": 1856,
@@ -9,7 +9,5 @@
   "h_scopus_avg": 6.8,
   "phd_total": 358,
   "master_total": 518,
-  "consultancy_total": 591,
-  "corr_author_total": 452,
-  "first_author_total": 93
+  "consultancy_total": 591
 }
