@@ -253,58 +253,70 @@ async def auto_login(page) -> bool:
             print("Already authenticated.", flush=True)
             return True
 
-        # ── Step 1: Find institution search input ────────────────────────
-        # WoS uses an Angular Material input for institution search
-        inst_input = page.locator(
-            'input[placeholder*="nstitut"], input[placeholder*="rganiz"], '
-            'input[placeholder*="earch your"], mat-input-element, '
-            'input[type="text"]:visible'
-        )
-        await inst_input.first.wait_for(state="visible", timeout=15_000)
-        await inst_input.first.fill("Universiti Teknologi MARA")
-        print("  Typed institution name", flush=True)
-        await asyncio.sleep(2)
+        # WoS may redirect to access.clarivate.com (direct login) or
+        # show the institution search page — handle both.
+        current_url = page.url
 
-        # ── Step 2: Select UiTM from autocomplete dropdown ───────────────
-        dropdown_item = page.locator(
-            'mat-option:has-text("Universiti Teknologi MARA"), '
-            '[role="option"]:has-text("Universiti Teknologi MARA"), '
-            'li:has-text("Universiti Teknologi MARA")'
-        )
-        await dropdown_item.first.wait_for(state="visible", timeout=10_000)
-        await dropdown_item.first.click()
-        print("  Selected UiTM from dropdown", flush=True)
-        await asyncio.sleep(1)
+        if "access.clarivate.com" in current_url:
+            # ── Path A: Clarivate direct login (email + password) ────────
+            print("  On Clarivate login page — using email/password", flush=True)
+            email_field = page.locator('input[type="email"], input[placeholder*="mail"]')
+            pass_field  = page.locator('input[type="password"]')
+            await email_field.first.wait_for(state="visible", timeout=10_000)
+            await email_field.first.fill(WOS_USERNAME)
+            await pass_field.first.fill(WOS_PASSWORD)
+            await page.keyboard.press("Enter")
+            print("  Submitted Clarivate credentials", flush=True)
+            await asyncio.sleep(4)
+            await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
+            print(f"  Page after Clarivate login: {page.url}", flush=True)
 
-        # ── Step 3: Click the now-enabled Clarivate/Shibboleth button ────
-        submit_btn = page.locator(
-            'button[cdxanalyticsaction="clarivate"], '
-            'button[cdxanalyticscategory*="shibboleth"], '
-            'button[type="submit"]:not([disabled])'
-        )
-        await submit_btn.first.wait_for(state="enabled", timeout=10_000)
-        await submit_btn.first.click()
-        print("  Clicked Clarivate login button", flush=True)
-        await asyncio.sleep(3)
-        await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
-        print(f"  Page after institution select: {page.url}", flush=True)
+        else:
+            # ── Path B: WoS institutional search page ───────────────────
+            print("  On WoS page — searching for institution", flush=True)
+            inst_input = page.locator(
+                'input[placeholder*="nstitut"], input[placeholder*="rganiz"], '
+                'input[placeholder*="earch"], input[type="text"]:visible'
+            )
+            await inst_input.first.wait_for(state="visible", timeout=15_000)
+            await inst_input.first.fill("Universiti Teknologi MARA")
+            await asyncio.sleep(2)
 
-        # ── Step 4: Fill UiTM SSO credentials ───────────────────────────
-        user_field = page.locator(
-            'input[type="email"]:visible, input[name*="user"]:visible, '
-            'input[id*="user"]:visible, input[id*="email"]:visible, '
-            'input[type="text"]:visible'
-        )
-        pass_field = page.locator('input[type="password"]:visible')
+            dropdown_item = page.locator(
+                'mat-option:has-text("Universiti Teknologi MARA"), '
+                '[role="option"]:has-text("Universiti Teknologi MARA"), '
+                'li:has-text("Universiti Teknologi MARA")'
+            )
+            await dropdown_item.first.wait_for(state="visible", timeout=10_000)
+            await dropdown_item.first.click()
+            print("  Selected UiTM — clicking submit", flush=True)
+            await asyncio.sleep(1)
 
-        await user_field.first.wait_for(state="visible", timeout=15_000)
-        await user_field.first.fill(WOS_USERNAME)
-        await pass_field.first.fill(WOS_PASSWORD)
-        await page.keyboard.press("Enter")
-        print("  Submitted SSO credentials", flush=True)
-        await asyncio.sleep(4)
-        await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
-        print(f"  Page after SSO: {page.url}", flush=True)
+            submit_btn = page.locator(
+                'button[cdxanalyticsaction="clarivate"], '
+                'button[cdxanalyticscategory*="shibboleth"], '
+                'button[type="submit"]:not([disabled])'
+            )
+            await submit_btn.first.wait_for(state="enabled", timeout=10_000)
+            await submit_btn.first.click()
+            await asyncio.sleep(3)
+            await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
+            print(f"  After institution select: {page.url}", flush=True)
+
+            # SSO page credentials
+            user_field = page.locator(
+                'input[type="email"]:visible, input[name*="user"]:visible, '
+                'input[id*="user"]:visible, input[type="text"]:visible'
+            )
+            pass_field = page.locator('input[type="password"]:visible')
+            await user_field.first.wait_for(state="visible", timeout=15_000)
+            await user_field.first.fill(WOS_USERNAME)
+            await pass_field.first.fill(WOS_PASSWORD)
+            await page.keyboard.press("Enter")
+            print("  Submitted SSO credentials", flush=True)
+            await asyncio.sleep(4)
+            await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
+            print(f"  Page after SSO: {page.url}", flush=True)
 
         # ── Step 5: Verify session ───────────────────────────────────────
         await page.goto("https://www.webofscience.com/wos/woscc/basic-search", timeout=TIMEOUT_MS)
