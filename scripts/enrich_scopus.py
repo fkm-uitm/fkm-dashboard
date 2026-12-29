@@ -26,9 +26,17 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 
 # ── Config ────────────────────────────────────────────────────────────────────
-API_KEY   = "4efa622d04945c57e48c7aa56c9e7686"
+import os
+API_KEY   = os.environ.get("SCOPUS_API_KEY", "")
+if not API_KEY:
+    raise SystemExit("ERROR: SCOPUS_API_KEY environment variable not set. "
+                     "Set it before running: set SCOPUS_API_KEY=<your_key>")
 ROOT      = Path(__file__).parent.parent
-PUBS_FILE = ROOT / "docs" / "data" / "expert_pubs.json"
+# Read from enriched file (which transform_expert.py now keeps in sync)
+# Fall back to plain pubs file if enriched doesn't exist yet
+_enriched = ROOT / "docs" / "data" / "expert_pubs_enriched.json"
+_plain    = ROOT / "docs" / "data" / "expert_pubs.json"
+PUBS_FILE = _enriched if _enriched.exists() else _plain
 OUT_FILE  = ROOT / "docs" / "data" / "expert_pubs_enriched.json"
 ABS_CACHE = ROOT / "data" / "scopus_abstract_cache.json"   # eid → {citedby, issn}
 JNL_CACHE = ROOT / "data" / "journal_quartile_cache.json"  # issn → year → quartile
@@ -208,10 +216,18 @@ def main():
     # Load data
     pubs = json.loads(PUBS_FILE.read_text(encoding="utf-8"))
     scopus_pubs = [p for p in pubs if "SCOPUS" in p.get("index_name", "").upper()]
+
+    # Incremental: skip pubs already enriched (have citedby_count) unless --reset
+    if not args.reset:
+        already_done = sum(1 for p in scopus_pubs if p.get("citedby_count") is not None)
+        scopus_pubs_new = [p for p in scopus_pubs if p.get("citedby_count") is None]
+        print(f"Total pubs: {len(pubs)}  |  Scopus pubs: {len(scopus_pubs)}  |  Already enriched: {already_done}  |  New to enrich: {len(scopus_pubs_new)}")
+        scopus_pubs = scopus_pubs_new
+    else:
+        print(f"Total pubs: {len(pubs)}  |  Scopus pubs to enrich (--reset): {len(scopus_pubs)}")
+
     if args.limit:
         scopus_pubs = scopus_pubs[:args.limit]
-
-    print(f"Total pubs: {len(pubs)}  |  Scopus pubs to enrich: {len(scopus_pubs)}")
 
     # Load caches
     abs_cache: dict = {}

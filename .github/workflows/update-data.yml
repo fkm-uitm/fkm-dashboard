@@ -1,10 +1,8 @@
 name: Update Dashboard Data
 
 on:
-  push:
-    branches: [main]
   schedule:
-    # Runs every day at 1:00 AM UTC (9:00 AM MYT)
+    # Daily at 1:00 AM UTC (9:00 AM MYT)
     - cron: '0 1 * * *'
   workflow_dispatch:   # allow manual trigger from GitHub UI
 
@@ -12,8 +10,10 @@ permissions:
   contents: write
 
 jobs:
-  fetch-and-deploy:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -21,21 +21,36 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
+          cache: pip
 
       - name: Install dependencies
-        run: pip install requests pandas
+        run: pip install requests beautifulsoup4
 
-      - name: Fetch data from Google Sheets
-        run: python scripts/fetch_data.py
+      # Step 1: Scrape all staff profiles from Expert Portal
+      - name: Scrape Expert Portal
+        run: python scripts/scraper_expert.py
 
+      # Step 2: Transform raw → dashboard JSON, preserving existing enrichment
+      - name: Transform to dashboard JSON
+        run: python scripts/transform_expert.py
+
+      # Step 3: Enrich only NEW Scopus pubs (skips already-enriched ones)
+      - name: Enrich Scopus citations & quartile (incremental)
+        env:
+          SCOPUS_API_KEY: ${{ secrets.SCOPUS_API_KEY }}
+        run: python scripts/enrich_scopus.py
+
+      # Step 4: Validate output
       - name: Validate output
         run: python scripts/validate_data.py
 
+      # Step 5: Commit if anything changed
       - name: Commit updated data
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/data/
+          git add docs/data/ data/scopus_abstract_cache.json data/journal_quartile_cache.json || true
           git diff --staged --quiet || git commit -m "chore: auto-update dashboard data [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+          git pull --rebase origin main
           git push

@@ -23,6 +23,11 @@ OUT       = REPO / "docs" / "data"
 PHOTO_DIR = REPO / "docs" / "images" / "staff"
 OUT.mkdir(parents=True, exist_ok=True)
 
+# Enrichment fields to preserve across scrape runs (not re-fetched every day)
+ENRICH_FIELDS = ("citedby_count", "issn", "quartile", "citescore",
+                 "wos_quartile", "wos_category", "wos_cited",
+                 "_is_corresponding", "_is_first_author")
+
 INDEXED_TYPES = {"JOURNAL", "PROCEEDING"}
 SWE_INDEXES   = {"SCOPUS", "WEB OF SCIENCE", "ERA"}
 
@@ -299,9 +304,32 @@ def main():
         _print(f"ERROR: Only {len(staff_rows)} staff records produced (expected ≥ 10) — aborting.")
         sys.exit(1)
 
+    # ── preserve enrichment from previous run ────────────────────────────
+    # Build lookup from existing enriched file keyed by (slug, ref/title)
+    enriched_path = OUT / "expert_pubs_enriched.json"
+    enrich_lookup: dict = {}
+    if enriched_path.exists():
+        try:
+            existing = json.loads(enriched_path.read_text(encoding="utf-8"))
+            for ep in existing:
+                key = (ep.get("slug", ""), ep.get("ref") or ep.get("title", "").strip().lower())
+                enrich_lookup[key] = {f: ep[f] for f in ENRICH_FIELDS if f in ep}
+            _print(f"Enrichment lookup: {len(enrich_lookup)} entries loaded from previous run")
+        except Exception as e:
+            _print(f"[warn] Could not load existing enriched file: {e}")
+
+    carried = 0
+    for row in pub_rows:
+        key = (row.get("slug", ""), row.get("ref") or row.get("title", "").strip().lower())
+        if key in enrich_lookup:
+            row.update(enrich_lookup[key])
+            carried += 1
+    _print(f"Enrichment carried forward: {carried}/{len(pub_rows)} pubs")
+
     # ── write ─────────────────────────────────────────────────────────────
     _write("expert_staff.json",        staff_rows)
     _write("expert_pubs.json",         pub_rows)
+    _write("expert_pubs_enriched.json", pub_rows)  # keep enriched in sync
     _write("expert_grants.json",       grant_rows)
     _write("expert_supervision.json",  sv_rows)
     _write("expert_consultancy.json",  con_rows)
