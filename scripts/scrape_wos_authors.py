@@ -230,6 +230,12 @@ def _needs_rescrape(entry: dict) -> bool:
 async def auto_login(page) -> bool:
     """
     Attempt automated login to WoS via institutional (UiTM) credentials.
+    WoS login flow:
+      1. Navigate to WoS home → redirects to institutional login page
+      2. Type institution name in the search box
+      3. Select UiTM from dropdown → submit button becomes enabled
+      4. Click the Clarivate/Shibboleth submit button
+      5. Fill UiTM SSO username + password
     Returns True if login succeeded, False if failed.
     """
     if not WOS_USERNAME or not WOS_PASSWORD:
@@ -237,59 +243,75 @@ async def auto_login(page) -> bool:
 
     print("Attempting automated login...", flush=True)
     try:
+        # WoS often redirects to the institutional login page directly
         await page.goto(WOS_HOME, wait_until="domcontentloaded", timeout=TIMEOUT_MS)
+        await asyncio.sleep(3)
+        print(f"  Page after home: {page.url}", flush=True)
+
+        # If already on a search page, we may already be logged in
+        if "/wos/woscc/" in page.url:
+            print("Already authenticated.", flush=True)
+            return True
+
+        # ── Step 1: Find institution search input ────────────────────────
+        # WoS uses an Angular Material input for institution search
+        inst_input = page.locator(
+            'input[placeholder*="nstitut"], input[placeholder*="rganiz"], '
+            'input[placeholder*="earch your"], mat-input-element, '
+            'input[type="text"]:visible'
+        )
+        await inst_input.first.wait_for(state="visible", timeout=15_000)
+        await inst_input.first.fill("Universiti Teknologi MARA")
+        print("  Typed institution name", flush=True)
         await asyncio.sleep(2)
 
-        # Click "Sign In" button
-        sign_in = page.locator('a[href*="sign-in"], button:has-text("Sign In"), a:has-text("Sign In")')
-        await sign_in.first.click(timeout=10_000)
+        # ── Step 2: Select UiTM from autocomplete dropdown ───────────────
+        dropdown_item = page.locator(
+            'mat-option:has-text("Universiti Teknologi MARA"), '
+            '[role="option"]:has-text("Universiti Teknologi MARA"), '
+            'li:has-text("Universiti Teknologi MARA")'
+        )
+        await dropdown_item.first.wait_for(state="visible", timeout=10_000)
+        await dropdown_item.first.click()
+        print("  Selected UiTM from dropdown", flush=True)
         await asyncio.sleep(1)
 
-        # Click "Sign in with your institution" or "Institutional access"
-        inst = page.locator(
-            'a:has-text("institution"), button:has-text("institution"), '
-            'a:has-text("Institutional"), button:has-text("Institutional")'
+        # ── Step 3: Click the now-enabled Clarivate/Shibboleth button ────
+        submit_btn = page.locator(
+            'button[cdxanalyticsaction="clarivate"], '
+            'button[cdxanalyticscategory*="shibboleth"], '
+            'button[type="submit"]:not([disabled])'
         )
-        if await inst.count() > 0:
-            await inst.first.click(timeout=8_000)
-            await asyncio.sleep(1)
-
-        # Search for UiTM in the institution search box
-        inst_search = page.locator('input[placeholder*="institution"], input[placeholder*="organization"], input[type="search"]')
-        if await inst_search.count() > 0:
-            await inst_search.first.fill("Universiti Teknologi MARA")
-            await asyncio.sleep(1)
-            # Click first result matching UiTM
-            uitm_option = page.locator('li:has-text("Universiti Teknologi MARA"), [role="option"]:has-text("UiTM")')
-            if await uitm_option.count() > 0:
-                await uitm_option.first.click(timeout=8_000)
-                await asyncio.sleep(2)
-
-        # Fill username and password on the SSO page
+        await submit_btn.first.wait_for(state="enabled", timeout=10_000)
+        await submit_btn.first.click()
+        print("  Clicked Clarivate login button", flush=True)
+        await asyncio.sleep(3)
         await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
-        user_field = page.locator('input[type="email"], input[name*="user"], input[name*="email"], input[id*="user"], input[id*="email"]')
-        pass_field = page.locator('input[type="password"]')
+        print(f"  Page after institution select: {page.url}", flush=True)
 
-        if await user_field.count() > 0 and await pass_field.count() > 0:
-            await user_field.first.fill(WOS_USERNAME)
-            await pass_field.first.fill(WOS_PASSWORD)
-            await page.keyboard.press("Enter")
-            await asyncio.sleep(3)
-            await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
-            print("Login submitted — verifying session...", flush=True)
-        else:
-            print("[warn] Could not find login form fields on SSO page.", flush=True)
-            return False
+        # ── Step 4: Fill UiTM SSO credentials ───────────────────────────
+        user_field = page.locator(
+            'input[type="email"]:visible, input[name*="user"]:visible, '
+            'input[id*="user"]:visible, input[id*="email"]:visible, '
+            'input[type="text"]:visible'
+        )
+        pass_field = page.locator('input[type="password"]:visible')
 
-        # Verify login by checking we're back on WoS with an authenticated session
+        await user_field.first.wait_for(state="visible", timeout=15_000)
+        await user_field.first.fill(WOS_USERNAME)
+        await pass_field.first.fill(WOS_PASSWORD)
+        await page.keyboard.press("Enter")
+        print("  Submitted SSO credentials", flush=True)
+        await asyncio.sleep(4)
+        await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
+        print(f"  Page after SSO: {page.url}", flush=True)
+
+        # ── Step 5: Verify session ───────────────────────────────────────
         await page.goto("https://www.webofscience.com/wos/woscc/basic-search", timeout=TIMEOUT_MS)
         await asyncio.sleep(2)
-        is_logged_in = "sign-in" not in page.url.lower() and "login" not in page.url.lower()
-        if is_logged_in:
-            print("Automated login succeeded.", flush=True)
-        else:
-            print("[warn] Login may have failed — URL suggests not authenticated.", flush=True)
-        return is_logged_in
+        is_ok = "/wos/woscc/" in page.url
+        print(f"{'Automated login succeeded.' if is_ok else '[warn] Login may have failed — URL: ' + page.url}", flush=True)
+        return is_ok
 
     except Exception as e:
         print(f"[warn] Automated login error: {e}", flush=True)
