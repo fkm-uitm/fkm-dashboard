@@ -19,10 +19,17 @@ function renderOverview(s) {
   const indexedCount  = uniqIndexed.size;
   const sweCount      = uniqSWE.size;
   const otherCount    = uniqOther.size;
-  const corrCount     = filteredPubs.filter(p => p._is_corresponding).length;
-  const firstCount    = filteredPubs.filter(p => p._is_first_author).length;
-  const activeGrants = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
-  const totalAcquisition = filteredGrants.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
+  // Corr/first author: unique papers where this staff is corr/first
+  const uniqCorrKeys  = new Set(filteredPubs.filter(p => p._is_corresponding).map(uniqueRefs));
+  const uniqFirstKeys = new Set(filteredPubs.filter(p => p._is_first_author).map(uniqueRefs));
+  const corrCount     = uniqCorrKeys.size;
+  const firstCount    = uniqFirstKeys.size;
+  const activeGrants    = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
+  const newThisYearGrants = filteredGrants.filter(g => g.year_start && +g.year_start === new Date().getFullYear()).length;
+  const newThisYearRM     = filteredGrants.filter(g => g.year_start && +g.year_start === new Date().getFullYear())
+                              .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
+  const totalAcquisition = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE')
+                              .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
 
   // ── Citation & quartile counts (dedup by ref/title) ───────────────
   const uniqPubMap = new Map();
@@ -91,13 +98,14 @@ function renderOverview(s) {
     kpi('Q1/Q2 — CiteScore',     num(q1q2ScopusCount), 'CiteScore quartile (Scopus)',            '#d97706', 'chart', null, null),
   ].join('');
 
-  const acqLabel = totalAcquisition > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY') : '--';
+  const acqLabel     = totalAcquisition  > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY')  : '--';
+  const newYrLabel   = newThisYearRM     > 0 ? 'RM ' + newThisYearRM.toLocaleString('en-MY')    : '--';
   document.getElementById('kpi-row2').innerHTML = [
-    kpi('Active grants',      num(activeGrants),          `of ${num(filteredGrants.length)} total`, '#16a34a', 'beaker',   sparkGr, _trend(sparkGr)),
-    kpi('Total grants',       num(filteredGrants.length), 'All levels and statuses',                '#dc2626', 'money',    sparkGr, null),
-    kpi('Grant cost',         acqLabel,                   'Self-reported total acquisition',        '#0891b2', 'handshake'),
-    kpi('PhD supervision',    num(s.phd_total),           'Graduated and ongoing',                  '#7c3aed', 'cap'),
-    kpi('Master supervision', num(s.master_total),        'Graduated and ongoing',                  '#2563eb', 'cap'),
+    kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,        '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
+    kpi('Active grants',      num(activeGrants),          `of ${num(filteredGrants.length)} total in portfolio`,           '#059669', 'money',    sparkGr, null),
+    kpi('Active portfolio RM', acqLabel,                  'Total RM of all active grants',                                 '#0891b2', 'handshake'),
+    kpi('PhD supervision',    num(s.phd_total),           'Graduated and ongoing',                                         '#7c3aed', 'cap'),
+    kpi('Master supervision', num(s.master_total),        'Graduated and ongoing',                                         '#2563eb', 'cap'),
   ].join('');
 
   drawCharts();
