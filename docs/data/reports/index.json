@@ -1,12 +1,17 @@
 [
   {
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated": "2026-12-29"
+  },
+  {
     "period": "2026-11",
     "period_label": "November 2026",
-    "generated": "2026-11-27"
+    "generated": "2026-12-29"
   },
   {
     "period": "2026-10",
     "period_label": "October 2026",
-    "generated": "2026-11-27"
+    "generated": "2026-12-29"
   }
 ]

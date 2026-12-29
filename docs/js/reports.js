@@ -68,11 +68,13 @@ function renderReport(d) {
   const heroTiles = [
     { v: rptNum(s.pubs_indexed_swe),  k: 'Indexed Publications', s: 'Scopus / WoS / ERA' },
     { v: rptNum(s.pubs_indexed_all),  k: 'Incl. MyCite',         s: 'All indexed types' },
+    { v: s.q1q2_wos != null ? rptNum(s.q1q2_wos) : '—', k: 'Q1/Q2 — WoS JCR', s: 'Data Pencapaian metric', accent: '#0891b2' },
+    { v: s.q1q2_citescore != null ? rptNum(s.q1q2_citescore) : '—', k: 'Q1/Q2 — CiteScore', s: 'Scopus / Elsevier', accent: '#d97706' },
     { v: rptNum(s.grants_active),     k: 'Active Grants',        s: `of ${rptNum(s.grants_total)} total` },
     { v: s.h_scopus_avg ?? '—',       k: 'Mean h-index',         s: 'Scopus, staff with profile' },
     { v: rptNum(s.staff_count),       k: 'Academic Staff',       s: 'UiTM Expert records' },
     { v: d.pubs_ytd_swe ? rptNum(d.pubs_ytd_swe) : '—', k: `${d.period ? d.period.slice(0,4) : ''} YTD`, s: 'Scopus/WoS/ERA this year' },
-  ].map(t => `<div class="rpt-tile"><div class="v">${esc(String(t.v))}</div><div class="k">${esc(t.k)}</div><div class="s">${esc(t.s)}</div></div>`).join('');
+  ].map(t => `<div class="rpt-tile"${t.accent ? ` style="border-top-color:${t.accent}"` : ''}><div class="v">${esc(String(t.v))}</div><div class="k">${esc(t.k)}</div><div class="s">${esc(t.s)}</div></div>`).join('');
 
   // ── section 1: research output ─────────────────────────────────────────
   const monthLabels = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -210,6 +212,8 @@ function renderReport(d) {
         <div class="rpt-stile"><div class="v">${rptNum(s.pubs_indexed_all)}</div><div class="k">Indexed (incl. MyCite)</div><div class="s">All years, unique titles</div></div>
         <div class="rpt-stile"><div class="v">${rptNum(d.pubs_ytd_swe)||'—'}</div><div class="k">SWE — ${d.period ? d.period.slice(0,4) : ''} YTD</div><div class="s">Jan–${esc(d.period_label)}</div></div>
         <div class="rpt-stile"><div class="v">${rptNum(s.pubs_other)}</div><div class="k">Non-indexed</div><div class="s">Conference, journals, etc.</div></div>
+        ${s.q1q2_wos != null ? `<div class="rpt-stile" style="border-top-color:#0891b2"><div class="v">${rptNum(s.q1q2_wos)}</div><div class="k">Q1/Q2 — WoS JCR</div><div class="s">Data Pencapaian metric</div></div>` : ''}
+        ${s.q1q2_citescore != null ? `<div class="rpt-stile" style="border-top-color:#d97706"><div class="v">${rptNum(s.q1q2_citescore)}</div><div class="k">Q1/Q2 — CiteScore</div><div class="s">Scopus / Elsevier</div></div>` : ''}
       </div>
       <div class="rpt-g2">
         <div class="rpt-card">

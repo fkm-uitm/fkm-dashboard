@@ -38,6 +38,10 @@ def main():
     staff   = json.loads((REPO/"docs/data/expert_staff.json").read_text(encoding="utf-8"))
     grants  = json.loads((REPO/"docs/data/expert_grants.json").read_text(encoding="utf-8"))
     summary = json.loads((REPO/"docs/data/expert_summary.json").read_text(encoding="utf-8"))
+    enriched_path = REPO / "docs" / "data" / "expert_pubs_enriched.json"
+    enriched = json.loads(enriched_path.read_text(encoding="utf-8")) if enriched_path.exists() else []
+    # Build lookup: title.lower() -> enriched record
+    _enr_by_title = {(r.get("title") or "").strip().lower(): r for r in enriched if r.get("title")}
 
     # ── filter pubs to ≤ this period ──────────────────────────────────────
     def pub_month(p):
@@ -99,6 +103,20 @@ def main():
         if t:
             idx_titles[p.get("index_name","OTHER")].add(t)
     index_breakdown = {k: len(v) for k, v in idx_titles.items()}
+
+    # ── quartile KPIs (WoS JCR + CiteScore) ──────────────────────────────
+    q1q2_wos = q1q2_cs = 0
+    for p in indexed:
+        if pub_month(p) > period:
+            continue
+        t = (p.get("title") or "").strip().lower()
+        enr = _enr_by_title.get(t, {})
+        wq = (enr.get("wos_quartile") or "").upper()
+        cq = (enr.get("quartile") or "").upper()
+        if wq in ("Q1", "Q2"):
+            q1q2_wos += 1
+        if cq in ("Q1", "Q2"):
+            q1q2_cs += 1
 
     # ── grants breakdown ───────────────────────────────────────────────────
     intl_active = intl_comp = natl_active = natl_comp = 0
@@ -170,6 +188,11 @@ def main():
             f"({intl_active} international, {natl_active} national) "
             f"across {len(staff)} staff members."
         )
+    if q1q2_wos or q1q2_cs:
+        findings.append(
+            f"<b>{q1q2_wos}</b> publications in Q1/Q2 journals by WoS JCR quartile "
+            f"(Data Pencapaian metric); <b>{q1q2_cs}</b> by CiteScore (Scopus)."
+        )
     if h_avg is not None:
         findings.append(
             f"Mean Scopus h-index is <b>{h_avg}</b> across {len(h_vals)} staff with "
@@ -204,6 +227,8 @@ def main():
             "phd_total":         summary.get("phd_total", 0),
             "master_total":      summary.get("master_total", 0),
             "consultancy_total": summary.get("consultancy_total", 0),
+            "q1q2_wos":          q1q2_wos,
+            "q1q2_citescore":    q1q2_cs,
         },
         "pubs_ytd_swe":       pubs_ytd_swe,
         "pubs_ytd_all":       pubs_ytd_all,

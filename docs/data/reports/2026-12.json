@@ -1,0 +1,314 @@
+{
+  "period": "2026-12",
+  "period_label": "December 2026",
+  "generated": "2026-12-29",
+  "report_type": "retrospective",
+  "data_note": "Calculated from current Expert portal records filtered by publication date. Figures may change as staff update their profiles after this report is generated.",
+  "summary": {
+    "staff_count": 134,
+    "pubs_indexed_swe": 1856,
+    "pubs_indexed_all": 2347,
+    "pubs_other": 3244,
+    "grants_active": 313,
+    "grants_total": 2001,
+    "h_scopus_avg": 6.8,
+    "phd_total": 358,
+    "master_total": 518,
+    "consultancy_total": 591,
+    "q1q2_wos": 191,
+    "q1q2_citescore": 316
+  },
+  "pubs_ytd_swe": 128,
+  "pubs_ytd_all": 159,
+  "ytd_by_year": {
+    "2021": 116,
+    "2022": 169,
+    "2023": 165,
+    "2024": 178,
+    "2025": 188,
+    "2026": 128
+  },
+  "pubs_by_year": {
+    "2015": {
+      "swe": 132,
+      "all": 171
+    },
+    "2016": {
+      "swe": 58,
+      "all": 72
+    },
+    "2017": {
+      "swe": 130,
+      "all": 144
+    },
+    "2018": {
+      "swe": 182,
+      "all": 209
+    },
+    "2019": {
+      "swe": 113,
+      "all": 134
+    },
+    "2020": {
+      "swe": 146,
+      "all": 160
+    },
+    "2021": {
+      "swe": 116,
+      "all": 135
+    },
+    "2022": {
+      "swe": 169,
+      "all": 176
+    },
+    "2023": {
+      "swe": 165,
+      "all": 179
+    },
+    "2024": {
+      "swe": 178,
+      "all": 194
+    },
+    "2025": {
+      "swe": 188,
+      "all": 228
+    },
+    "2026": {
+      "swe": 128,
+      "all": 159
+    }
+  },
+  "pubs_by_month_ytd": [
+    {
+      "month": "2026-01",
+      "swe": 13,
+      "all": 13
+    },
+    {
+      "month": "2026-02",
+      "swe": 10,
+      "all": 11
+    },
+    {
+      "month": "2026-03",
+      "swe": 10,
+      "all": 16
+    },
+    {
+      "month": "2026-04",
+      "swe": 12,
+      "all": 15
+    },
+    {
+      "month": "2026-05",
+      "swe": 14,
+      "all": 14
+    },
+    {
+      "month": "2026-06",
+      "swe": 19,
+      "all": 25
+    },
+    {
+      "month": "2026-07",
+      "swe": 17,
+      "all": 19
+    },
+    {
+      "month": "2026-08",
+      "swe": 11,
+      "all": 11
+    },
+    {
+      "month": "2026-09",
+      "swe": 10,
+      "all": 16
+    },
+    {
+      "month": "2026-10",
+      "swe": 9,
+      "all": 16
+    },
+    {
+      "month": "2026-11",
+      "swe": 3,
+      "all": 3
+    }
+  ],
+  "index_breakdown": {
+    "SCOPUS": 1549,
+    "WEB OF SCIENCE": 292,
+    "MYCITE": 61,
+    "OTHER": 435,
+    "ERA": 16
+  },
+  "grants_by_level": {
+    "International": {
+      "active": 47,
+      "completed": 53
+    },
+    "National": {
+      "active": 266,
+      "completed": 1635
+    }
+  },
+  "by_dept": [
+    {
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "staff": 134,
+      "indexed_swe": 1856,
+      "indexed_all": 2347,
+      "grants_active": 313
+    }
+  ],
+  "top_staff": [
+    {
+      "slug": "jm",
+      "name": "JAMALUDDIN BIN MAHMUD",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 18,
+      "pubs_scopus_wos_era": 153
+    },
+    {
+      "slug": "mnarani",
+      "name": "MUHAMAD NORHISHAM BIN ABDUL RANI",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 16,
+      "pubs_scopus_wos_era": 83
+    },
+    {
+      "slug": "aidahjumahat",
+      "name": "AIDAH BINTI JUMAHAT",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 24,
+      "pubs_scopus_wos_era": 80
+    },
+    {
+      "slug": "mayunus",
+      "name": "MOHD AZMI BIN YUNUS",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 16,
+      "pubs_scopus_wos_era": 78
+    },
+    {
+      "slug": "halim471",
+      "name": "ABDUL HALIM BIN ABDULLAH",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 13,
+      "pubs_scopus_wos_era": 77
+    },
+    {
+      "slug": "yupiter.manurung",
+      "name": "YUPITER HARANGAN PRASADA MANURUNG",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 14,
+      "pubs_scopus_wos_era": 77
+    },
+    {
+      "slug": "hussain305",
+      "name": "MUHAMMAD HUSSAIN BIN ISMAIL",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 10,
+      "pubs_scopus_wos_era": 67
+    },
+    {
+      "slug": "hussein",
+      "name": "AHMAD HUSSEIN BIN ABDUL HAMID",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 11,
+      "pubs_scopus_wos_era": 56
+    },
+    {
+      "slug": "salmiahk",
+      "name": "SALMIAH BINTI KASOLANG",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 18,
+      "pubs_scopus_wos_era": 54
+    },
+    {
+      "slug": "wanajmi",
+      "name": "WAN AHMAD NAJMI BIN WAN MOHAMED",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 20,
+      "pubs_scopus_wos_era": 52
+    },
+    {
+      "slug": "jurisaedon41",
+      "name": "JURI BIN SAEDON",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 10,
+      "pubs_scopus_wos_era": 51
+    },
+    {
+      "slug": "rizal524",
+      "name": "RIZAL EFFENDY BIN MOHD NASIR",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 8,
+      "pubs_scopus_wos_era": 51
+    },
+    {
+      "slug": "msukrihadi",
+      "name": "MUHAMAD SUKRI BIN HADI",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 8,
+      "pubs_scopus_wos_era": 50
+    },
+    {
+      "slug": "solehuddin2455",
+      "name": "SOLEHUDDIN BIN SHUIB",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 13,
+      "pubs_scopus_wos_era": 50
+    },
+    {
+      "slug": "mshahriman",
+      "name": "MOHD SHAHRIMAN BIN ADENAN",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 11,
+      "pubs_scopus_wos_era": 49
+    },
+    {
+      "slug": "azlirazak",
+      "name": "AZLI BIN ABD RAZAK",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 10,
+      "pubs_scopus_wos_era": 48
+    },
+    {
+      "slug": "rozina7370",
+      "name": "ROZINA BINTI ABDUL RANI",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 24,
+      "pubs_scopus_wos_era": 48
+    },
+    {
+      "slug": "norsalwa071",
+      "name": "NOR SALWA BINTI DAMANHURI",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 11,
+      "pubs_scopus_wos_era": 41
+    },
+    {
+      "slug": "amanihsan",
+      "name": "AMAN MOHD IHSAN BIN MAMAT",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 16,
+      "pubs_scopus_wos_era": 39
+    },
+    {
+      "slug": "baljit",
+      "name": "BALJIT SINGH A/L BHATHAL SINGH",
+      "dept": "FAKULTI KEJURUTERAAN MEKANIKAL",
+      "h_scopus": 12,
+      "pubs_scopus_wos_era": 37
+    }
+  ],
+  "key_findings": [
+    "<b>128</b> unique Scopus/WoS/ERA papers recorded in 2026 up to December 2026 (159 total indexed, including MyCite).",
+    "Cumulative all-time total of <b>1,856</b> unique Scopus/WoS/ERA publications — the primary PRIME-aligned indexed count.",
+    "<b>313</b> active grants (47 international, 266 national) across 134 staff members.",
+    "<b>191</b> publications in Q1/Q2 journals by WoS JCR quartile (Data Pencapaian metric); <b>316</b> by CiteScore (Scopus).",
+    "Mean Scopus h-index is <b>6.8</b> across 134 staff with Scopus profiles; highest individual h-index is <b>24</b>.",
+    "<b>358</b> PhD and <b>518</b> Master's students supervised (graduated and ongoing combined)."
+  ]
+}
