@@ -102,7 +102,7 @@ function renderOverview(s) {
   const newYrLabel   = newThisYearRM     > 0 ? 'RM ' + newThisYearRM.toLocaleString('en-MY')    : '--';
   document.getElementById('kpi-row2').innerHTML = [
     kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,        '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
-    kpi('Active grants',      num(activeGrants),          `of ${num(filteredGrants.length)} total in portfolio`,           '#059669', 'money',    sparkGr, null),
+    kpi('Active grants',      num(activeGrants),          `✓ Active · of ${num(filteredGrants.length)} total in portfolio`, '#059669', 'check',    sparkGr, null),
     kpi('Active portfolio RM', acqLabel,                  'Total RM of all active grants',                                 '#0891b2', 'handshake'),
     kpi('PhD supervision',    num(s.phd_total),           'Graduated and ongoing',                                         '#7c3aed', 'cap'),
     kpi('Master supervision', num(s.master_total),        'Graduated and ongoing',                                         '#2563eb', 'cap'),
