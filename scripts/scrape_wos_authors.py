@@ -20,20 +20,24 @@ Note on JCR quartile:
     (visible only when logged in with institutional access).
     This is the JIF-based quartile used by Data Pencapaian — different from CiteScore quartile.
 """
-import json, re, asyncio, sys, time
+import json, re, asyncio, sys, time, os, argparse
 from pathlib import Path
 from playwright.async_api import async_playwright
 
 ROOT      = Path(__file__).parent.parent
-PUBS_FILE = ROOT / "docs" / "data" / "expert_pubs.json"
+PUBS_FILE = ROOT / "docs" / "data" / "expert_pubs_enriched.json"
 OUT_FILE  = ROOT / "data" / "wos_author_roles.json"
 
-WOS_LOGIN   = "https://www.webofscience.com"
+WOS_HOME    = "https://www.webofscience.com"
 ARTICLE_URL = "https://www.webofscience.com/wos/woscc/full-record/{wos_id}"
 
 CONCURRENCY = 3
-DELAY_MS    = 800
-TIMEOUT_MS  = 20_000
+DELAY_MS    = 1200   # slightly more polite in headless mode
+TIMEOUT_MS  = 30_000
+
+# Credentials from environment (set in GitHub Secrets or locally)
+WOS_USERNAME = os.environ.get("WOS_USERNAME", "")
+WOS_PASSWORD = os.environ.get("WOS_PASSWORD", "")
 
 
 def collect_wos_ids() -> dict:
@@ -223,19 +227,96 @@ def _needs_rescrape(entry: dict) -> bool:
     return any(f not in entry for f in NEW_FIELDS)
 
 
+async def auto_login(page) -> bool:
+    """
+    Attempt automated login to WoS via institutional (UiTM) credentials.
+    Returns True if login succeeded, False if failed.
+    """
+    if not WOS_USERNAME or not WOS_PASSWORD:
+        return False
+
+    print("Attempting automated login...", flush=True)
+    try:
+        await page.goto(WOS_HOME, wait_until="domcontentloaded", timeout=TIMEOUT_MS)
+        await asyncio.sleep(2)
+
+        # Click "Sign In" button
+        sign_in = page.locator('a[href*="sign-in"], button:has-text("Sign In"), a:has-text("Sign In")')
+        await sign_in.first.click(timeout=10_000)
+        await asyncio.sleep(1)
+
+        # Click "Sign in with your institution" or "Institutional access"
+        inst = page.locator(
+            'a:has-text("institution"), button:has-text("institution"), '
+            'a:has-text("Institutional"), button:has-text("Institutional")'
+        )
+        if await inst.count() > 0:
+            await inst.first.click(timeout=8_000)
+            await asyncio.sleep(1)
+
+        # Search for UiTM in the institution search box
+        inst_search = page.locator('input[placeholder*="institution"], input[placeholder*="organization"], input[type="search"]')
+        if await inst_search.count() > 0:
+            await inst_search.first.fill("Universiti Teknologi MARA")
+            await asyncio.sleep(1)
+            # Click first result matching UiTM
+            uitm_option = page.locator('li:has-text("Universiti Teknologi MARA"), [role="option"]:has-text("UiTM")')
+            if await uitm_option.count() > 0:
+                await uitm_option.first.click(timeout=8_000)
+                await asyncio.sleep(2)
+
+        # Fill username and password on the SSO page
+        await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
+        user_field = page.locator('input[type="email"], input[name*="user"], input[name*="email"], input[id*="user"], input[id*="email"]')
+        pass_field = page.locator('input[type="password"]')
+
+        if await user_field.count() > 0 and await pass_field.count() > 0:
+            await user_field.first.fill(WOS_USERNAME)
+            await pass_field.first.fill(WOS_PASSWORD)
+            await page.keyboard.press("Enter")
+            await asyncio.sleep(3)
+            await page.wait_for_load_state("domcontentloaded", timeout=TIMEOUT_MS)
+            print("Login submitted — verifying session...", flush=True)
+        else:
+            print("[warn] Could not find login form fields on SSO page.", flush=True)
+            return False
+
+        # Verify login by checking we're back on WoS with an authenticated session
+        await page.goto("https://www.webofscience.com/wos/woscc/basic-search", timeout=TIMEOUT_MS)
+        await asyncio.sleep(2)
+        is_logged_in = "sign-in" not in page.url.lower() and "login" not in page.url.lower()
+        if is_logged_in:
+            print("Automated login succeeded.", flush=True)
+        else:
+            print("[warn] Login may have failed — URL suggests not authenticated.", flush=True)
+        return is_logged_in
+
+    except Exception as e:
+        print(f"[warn] Automated login error: {e}", flush=True)
+        return False
+
+
 async def main():
-    if OUT_FILE.exists():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--headless", action="store_true",
+                        help="Run browser headlessly (requires WOS_USERNAME + WOS_PASSWORD env vars)")
+    parser.add_argument("--reset", action="store_true",
+                        help="Re-scrape all WoS IDs, ignoring existing cache")
+    args = parser.parse_args()
+
+    headless = args.headless or bool(WOS_USERNAME)  # auto-headless if credentials provided
+
+    if OUT_FILE.exists() and not args.reset:
         existing = json.loads(OUT_FILE.read_text(encoding="utf-8"))
         stale = sum(1 for v in existing.values() if _needs_rescrape(v))
-        print(f"Cache: {len(existing)} entries  ({stale} missing new fields — will re-scrape)")
+        print(f"Cache: {len(existing)} entries  ({stale} need re-scrape)")
     else:
         existing = {}
 
     wos_ids = collect_wos_ids()
-    # Include: never scraped OR missing new fields
     todo = [w for w in wos_ids if w not in existing or _needs_rescrape(existing[w])]
     total = len(todo)
-    print(f"WoS IDs to scrape: {total}  (total unique: {len(wos_ids)})")
+    print(f"WoS IDs to scrape: {total}  (total unique: {len(wos_ids)})", flush=True)
     if not todo:
         print("Nothing to do.")
         return
@@ -247,18 +328,35 @@ async def main():
     done_count = [0]
 
     async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=False)
-        context = await browser.new_context()
-
+        browser = await p.chromium.launch(
+            headless=headless,
+            args=["--no-sandbox", "--disable-dev-shm-usage"] if headless else [],
+        )
+        context = await browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                       "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        )
         login_page = await context.new_page()
-        await login_page.goto(WOS_LOGIN)
-        print("\n" + "="*60)
-        print("Please log into Web of Science in the browser window.")
-        print("Once logged in, press ENTER here to start scraping.")
-        print("="*60)
-        input()
+
+        # ── Login ────────────────────────────────────────────────────────
+        if headless:
+            logged_in = await auto_login(login_page)
+            if not logged_in:
+                print("ERROR: Automated login failed. "
+                      "Check WOS_USERNAME / WOS_PASSWORD and the SSO flow.", flush=True)
+                await browser.close()
+                sys.exit(1)
+        else:
+            await login_page.goto(WOS_HOME)
+            print("\n" + "="*60)
+            print("Please log into Web of Science in the browser window.")
+            print("Once logged in, press ENTER here to start scraping.")
+            print("="*60)
+            input()
+
         await login_page.close()
 
+        # ── Scrape ───────────────────────────────────────────────────────
         t0 = time.time()
         workers = [
             asyncio.create_task(worker(context, queue, results, done_count, total))
@@ -266,7 +364,6 @@ async def main():
         ]
         await asyncio.gather(*workers)
         elapsed = time.time() - t0
-
         await browser.close()
 
     OUT_FILE.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")

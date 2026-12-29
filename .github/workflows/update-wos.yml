@@ -1,0 +1,48 @@
+name: Update WoS JCR Data
+
+# Manually triggered by the administrator — run once per year after
+# Clarivate publishes the new JCR release (typically June).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-wos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install playwright && playwright install chromium --with-deps
+
+      - name: Scrape WoS JCR quartile (headless, automated login)
+        env:
+          WOS_USERNAME: ${{ secrets.WOS_USERNAME }}
+          WOS_PASSWORD: ${{ secrets.WOS_PASSWORD }}
+        run: python scripts/scrape_wos_authors.py --headless
+
+      - name: Merge WoS data into enriched pubs
+        run: python scripts/merge_enriched.py
+
+      - name: Validate output
+        run: python scripts/validate_data.py
+
+      - name: Commit updated WoS data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/wos_author_roles.json docs/data/expert_pubs_enriched.json
+          git diff --staged --quiet || git commit -m "chore: update WoS JCR quartile data [$(date -u '+%Y-%m-%d')]"
+          git pull --rebase origin main
+          git push
