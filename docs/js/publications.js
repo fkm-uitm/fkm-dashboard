@@ -439,8 +439,12 @@ function renderPubsTable() {
           : p._is_first_author
             ? '<span class="badge badge-first">First Author</span>'
             : '';
-        const q = p.quartile || p.wos_quartile;
-        const qHtml = q ? `<span class="badge badge-q${q.toLowerCase()}">${q}</span>` : '';
+        const qWos  = p.wos_quartile;
+        const qCs   = p.quartile;
+        const qHtml = [
+          qWos ? `<span class="badge badge-q${qWos.slice(1).toLowerCase()}" title="JCR (WoS)">${qWos} <span style="font-size:9px;opacity:.7">WoS</span></span>` : '',
+          qCs  ? `<span class="badge badge-q${qCs.slice(1).toLowerCase()}"  title="CiteScore (Scopus)">${qCs} <span style="font-size:9px;opacity:.7">CS</span></span>` : '',
+        ].filter(Boolean).join(' ');
         const cit = p.citedby_count ?? p.wos_cited ?? null;
         const citHtml = cit != null ? `<span class="num">${cit}</span>` : '';
         return `
