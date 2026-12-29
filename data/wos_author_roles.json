@@ -5581,7 +5581,7 @@
     "times_cited": 9
   },
   "WOS:001538624700022": {
-    "error": "Page.wait_for_selector: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href^=\\\"mailto:\\\"], [class*=\\\"aut"
+    "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href^=\\\"mailto:\\\"], [class*=\\\"aut"
   },
   "WOS:001923902800001": {
     "corresponding_email": "gansinyee@dgut.edu.cn",
