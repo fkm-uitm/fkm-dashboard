@@ -260,7 +260,7 @@ async def auto_login(page) -> bool:
         if "access.clarivate.com" in current_url:
             # ── Path A: Clarivate direct login (email + password) ────────
             print("  On Clarivate login page — using email/password", flush=True)
-            email_field = page.locator('input[type="email"], input[placeholder*="mail"]')
+            email_field = page.locator('input[name="email"], input[type="email"], input[type="text"]:visible')
             pass_field  = page.locator('input[type="password"]')
             await email_field.first.wait_for(state="visible", timeout=10_000)
             await email_field.first.fill(WOS_USERNAME)
