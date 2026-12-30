@@ -107166,7 +107166,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-105006911313&origin=resultslist&sort=plf-f&src=s&sot=b&sdt=b&s=TITLE-ABS-KEY%28Tribological+Analysis+of+Treated+Recycled+Vegetable%29"
+    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-105006911313&origin=resultslist&sort=plf-f&src=s&sot=b&sdt=b&s=TITLE-ABS-KEY%28Tribological+Analysis+of+Treated+Recycled+Vegetable%29",
+    "citedby_count": 2,
+    "issn": "2437-2110",
+    "quartile": "Q3"
   },
   {
     "slug": "zainoor",
@@ -107178,7 +107181,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "WEB OF SCIENCE",
-    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001444871200001"
+    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001444871200001",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107190,7 +107196,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "WEB OF SCIENCE",
-    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001410305100001"
+    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001410305100001",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107202,7 +107211,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "WEB OF SCIENCE",
-    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001419206000006"
+    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001419206000006",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107214,7 +107226,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85191598650&origin=resultslist&sort=plf-f&src=s&sid=53280294c74a33fdd06519485b65d806&sot=b&sdt=b&s=TITLE-ABS-KEY%28Low+Velocity+Impact+Response+of+Kenaf%2FEpoxy+Composites+Exposed+to+Corrosive+Solutions%29&sl=100&sessionSearchId=53280294c74a33fdd06519485b65d806&relpos=0"
+    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85191598650&origin=resultslist&sort=plf-f&src=s&sid=53280294c74a33fdd06519485b65d806&sot=b&sdt=b&s=TITLE-ABS-KEY%28Low+Velocity+Impact+Response+of+Kenaf%2FEpoxy+Composites+Exposed+to+Corrosive+Solutions%29&sl=100&sessionSearchId=53280294c74a33fdd06519485b65d806&relpos=0",
+    "citedby_count": 1,
+    "issn": "2550-164X",
+    "quartile": "Q3"
   },
   {
     "slug": "zainoor",
@@ -107226,7 +107241,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "WEB OF SCIENCE",
-    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001207222800003"
+    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001207222800003",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107238,7 +107256,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85187944678&origin=resultslist&sort=plf-f&src=s&sid=a040973c47db9abea80a156f6a47cbb8&sot=b&sdt=b&s=TITLE-ABS-KEY%28Mesh+Independence+Study+on+CFD++for+Cryo-CO2+Cooling+Strategy%29&sl=76&sessionSearchId=a040973c47db9abea80a156f6a47cbb8&relpos=0"
+    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85187944678&origin=resultslist&sort=plf-f&src=s&sid=a040973c47db9abea80a156f6a47cbb8&sot=b&sdt=b&s=TITLE-ABS-KEY%28Mesh+Independence+Study+on+CFD++for+Cryo-CO2+Cooling+Strategy%29&sl=76&sessionSearchId=a040973c47db9abea80a156f6a47cbb8&relpos=0",
+    "citedby_count": 5,
+    "issn": "2550-164X",
+    "quartile": "Q3"
   },
   {
     "slug": "zainoor",
@@ -107250,7 +107271,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85182243271&origin=resultslist&sort=plf-f&src=s&sid=b4d9bb7fdfeffc936e0402557d7090ac&sot=b&sdt=b&s=TITLE-ABS-KEY%28Characterization+of+Rubber+Degradation+in+a+Brake+Wheel+Cylinder+under+Cyclic+Loading%29&sl=112&sessionSearchId=b4d9bb7fdfeffc936e0402557d7090ac&relpos=0"
+    "url": "https://www-scopus-com.uitm.idm.oclc.org/record/display.uri?eid=2-s2.0-85182243271&origin=resultslist&sort=plf-f&src=s&sid=b4d9bb7fdfeffc936e0402557d7090ac&sot=b&sdt=b&s=TITLE-ABS-KEY%28Characterization+of+Rubber+Degradation+in+a+Brake+Wheel+Cylinder+under+Cyclic+Loading%29&sl=112&sessionSearchId=b4d9bb7fdfeffc936e0402557d7090ac&relpos=0",
+    "citedby_count": 0,
+    "issn": "2550-164X",
+    "quartile": "Q4"
   },
   {
     "slug": "zainoor",
@@ -107262,7 +107286,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "WEB OF SCIENCE",
-    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001138189000006"
+    "url": "https://www-webofscience-com.uitm.idm.oclc.org/wos/woscc/full-record/WOS:001138189000006",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107274,7 +107301,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "WEB OF SCIENCE",
-    "url": "https://www-webofscience-com.ezaccess.library.uitm.edu.my/wos/woscc/full-record/WOS:001018422200009"
+    "url": "https://www-webofscience-com.ezaccess.library.uitm.edu.my/wos/woscc/full-record/WOS:001018422200009",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107286,7 +107316,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85128576539&origin=resultslist&sort=plf-f&src=s&st1=%22Analysis+Of+Palm+Waste+Boiler+Performance+Via+Numerical+Modelling%22&sid=2a7c778f7a4322ba655577aeb0e7c859&sot=b&sdt=b&sl=82&s=TITLE-ABS-KEY%28%22Analysis+Of+Palm+Waste+Boiler+Performance+Via+Numerical+Modelling%22%29&relpos=0&citeCnt=0&searchTerm="
+    "url": "https://www-scopus-com.ezaccess.library.uitm.edu.my/record/display.uri?eid=2-s2.0-85128576539&origin=resultslist&sort=plf-f&src=s&st1=%22Analysis+Of+Palm+Waste+Boiler+Performance+Via+Numerical+Modelling%22&sid=2a7c778f7a4322ba655577aeb0e7c859&sot=b&sdt=b&sl=82&s=TITLE-ABS-KEY%28%22Analysis+Of+Palm+Waste+Boiler+Performance+Via+Numerical+Modelling%22%29&relpos=0&citeCnt=0&searchTerm=",
+    "citedby_count": 0,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107298,7 +107331,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85056805599&origin=resultslist"
+    "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85056805599&origin=resultslist",
+    "citedby_count": 0,
+    "issn": "2227-524X",
+    "quartile": "Q4"
   },
   {
     "slug": "zainoor",
@@ -107310,7 +107346,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85052599391&origin=resultslist&sort=plf-f&src=s&st1=Design+and+Simulation+of+a+Rectangular+Solar+Collector+for+the+Green+Tower+Development&st2=&sid=451801200c8e50a29e0e045409a92118&sot=b&sdt=b&sl=101&s=TITLE-ABS-KEY%28Design+and+Simulation+of+a+Rectangular+Solar+Collector+for+the+Green+Tower+Development%29&relpos=0&citeCnt=0&searchTerm="
+    "url": "https://www.scopus.com/record/display.uri?eid=2-s2.0-85052599391&origin=resultslist&sort=plf-f&src=s&st1=Design+and+Simulation+of+a+Rectangular+Solar+Collector+for+the+Green+Tower+Development&st2=&sid=451801200c8e50a29e0e045409a92118&sot=b&sdt=b&sl=101&s=TITLE-ABS-KEY%28Design+and+Simulation+of+a+Rectangular+Solar+Collector+for+the+Green+Tower+Development%29&relpos=0&citeCnt=0&searchTerm=",
+    "citedby_count": 0,
+    "issn": "2550-164X",
+    "quartile": "Q4"
   },
   {
     "slug": "zainoor",
@@ -107322,7 +107361,10 @@
     "group": "INDEXED PUBLICATION",
     "indexed": true,
     "index_name": "SCOPUS",
-    "url": "http://www.scopus.com/record/display.url?eid=2-s2.0-84886256177&origin=resultslist&sort=plf-f&src=s&st1=wisnoe&nlo=&nlr=&nls=&sid=53A792DD6928B166B78A43E6E02A3937.euC1gMODexYlPkQec4u1Q%3a100&sot=b&sdt=b&sl=19&s=AUTHOR-NAME%28wisnoe%29&relpos=6&relpos=6&citeCnt=0&searchTerm=AUTHOR-NAME%28wisnoe%29"
+    "url": "http://www.scopus.com/record/display.url?eid=2-s2.0-84886256177&origin=resultslist&sort=plf-f&src=s&st1=wisnoe&nlo=&nlr=&nls=&sid=53A792DD6928B166B78A43E6E02A3937.euC1gMODexYlPkQec4u1Q%3a100&sot=b&sdt=b&sl=19&s=AUTHOR-NAME%28wisnoe%29&relpos=6&relpos=6&citeCnt=0&searchTerm=AUTHOR-NAME%28wisnoe%29",
+    "citedby_count": 2,
+    "issn": "1660-9336",
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107334,7 +107376,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107346,7 +107391,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107358,7 +107406,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107370,7 +107421,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107382,7 +107436,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107394,7 +107451,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107406,7 +107466,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107418,7 +107481,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": null
+    "url": null,
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107430,7 +107496,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": ""
+    "url": "",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107442,7 +107511,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": ""
+    "url": "",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107454,7 +107526,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": ""
+    "url": "",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107466,7 +107541,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": ""
+    "url": "",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zainoor",
@@ -107478,7 +107556,10 @@
     "group": "OTHER PUBLICATIONS",
     "indexed": false,
     "index_name": "OTHER",
-    "url": ""
+    "url": "",
+    "citedby_count": null,
+    "issn": null,
+    "quartile": null
   },
   {
     "slug": "zamriabd",
