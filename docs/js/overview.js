@@ -10,7 +10,7 @@ function renderOverview(s) {
   const hMax    = hVals.length ? Math.max(...hVals) : 0;
   const hMedian = hVals.length ? [...hVals].sort((a,b)=>a-b)[Math.floor(hVals.length/2)] : 0;
 
-  const { filteredPubs, filteredGrants } = getOvFilteredData();
+  const { filteredPubs, filteredGrants, filteredSv } = getOvFilteredData();
   const uniqueRefs    = p => p.ref || p.title;
   const SWE_IDX = new Set(['SCOPUS', 'WEB OF SCIENCE', 'ERA']);
   const uniqIndexed   = new Set(filteredPubs.filter(p =>  p.indexed).map(uniqueRefs));
@@ -24,12 +24,14 @@ function renderOverview(s) {
   const uniqFirstKeys = new Set(filteredPubs.filter(p => p._is_first_author).map(uniqueRefs));
   const corrCount     = uniqCorrKeys.size;
   const firstCount    = uniqFirstKeys.size;
-  const activeGrants    = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
+  const activeGrants      = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
+  const completedGrants   = filteredGrants.filter(g => g.status && g.status.toUpperCase() !== 'ACTIVE').length;
   const newThisYearGrants = filteredGrants.filter(g => g.year_start && +g.year_start === new Date().getFullYear()).length;
   const newThisYearRM     = filteredGrants.filter(g => g.year_start && +g.year_start === new Date().getFullYear())
                               .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
-  const totalAcquisition = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE')
+  const activeAcquisition = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE')
                               .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
+  const totalAcquisition  = filteredGrants.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
 
   // ── Citation & quartile counts (dedup by ref/title) ───────────────
   const uniqPubMap = new Map();
@@ -98,14 +100,21 @@ function renderOverview(s) {
     kpi('Q1/Q2 — CiteScore',     num(q1q2ScopusCount), 'CiteScore quartile (Scopus)',            '#d97706', 'chart', null, null),
   ].join('');
 
-  const acqLabel     = totalAcquisition  > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY')  : '--';
-  const newYrLabel   = newThisYearRM     > 0 ? 'RM ' + newThisYearRM.toLocaleString('en-MY')    : '--';
+  const activeAcqLabel = activeAcquisition > 0 ? 'RM ' + activeAcquisition.toLocaleString('en-MY') : '--';
+  const totalAcqLabel  = totalAcquisition  > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY')  : '--';
+  const newYrLabel     = newThisYearRM     > 0 ? 'RM ' + newThisYearRM.toLocaleString('en-MY')     : '--';
+
+  const phdGrad    = filteredSv.filter(sv => sv.category === 'phd_graduated').length;
+  const phdOngoing = filteredSv.filter(sv => sv.category === 'phd_ongoing').length;
+  const mgGrad     = filteredSv.filter(sv => sv.category === 'master_graduated').length;
+  const mgOngoing  = filteredSv.filter(sv => sv.category === 'master_ongoing').length;
+
   document.getElementById('kpi-row2').innerHTML = [
-    kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,        '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
-    kpi('Active grants',      num(activeGrants),          `✓ Active · of ${num(filteredGrants.length)} total in portfolio`, '#059669', 'check',    sparkGr, null),
-    kpi('Active portfolio RM', acqLabel,                  'Total RM of all active grants',                                 '#0891b2', 'handshake'),
-    kpi('PhD supervision',    num(s.phd_total),           'Graduated and ongoing',                                         '#7c3aed', 'cap'),
-    kpi('Master supervision', num(s.master_total),        'Graduated and ongoing',                                         '#2563eb', 'cap'),
+    kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,                           '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
+    kpi('Active grants',        num(activeGrants),    `✓ Active · ${num(completedGrants)} completed · ${num(filteredGrants.length)} total`,    '#059669', 'check',  sparkGr, null),
+    kpi('Active portfolio RM',  activeAcqLabel,       `Active grants only · Total acquired: ${totalAcqLabel}`,                                 '#0891b2', 'handshake'),
+    kpi('PhD supervision',      num(phdGrad + phdOngoing), `${num(phdGrad)} graduated · ${num(phdOngoing)} ongoing`,                           '#7c3aed', 'cap'),
+    kpi('Master supervision',   num(mgGrad + mgOngoing),   `${num(mgGrad)} graduated · ${num(mgOngoing)} ongoing`,                            '#2563eb', 'cap'),
   ].join('');
 
   drawCharts();
@@ -153,7 +162,7 @@ function drawCharts() {
   });
 
   // Publications donut — uses filtered data
-  const { filteredPubs: ovPubs, filteredGrants: ovGrants } = getOvFilteredData();
+  const { filteredPubs: ovPubs, filteredGrants: ovGrants, filteredSv: ovSv } = getOvFilteredData();
   const idx   = ovPubs.filter(p => p.indexed).length;
   const other = ovPubs.filter(p => !p.indexed).length;
   donutChart('chart-pubs-type', ['Indexed','Other'], [idx, other], ['#2563eb','#f59e0b'], (segIdx) => {
@@ -170,14 +179,14 @@ function drawCharts() {
   // Grants grouped bar — Active vs Completed by year (last 10 years)
   drawGrantsTrendChart(ovGrants);
 
-  // Supervision bar
-  const pg = STAFF.reduce((a,s) => a+(s.phd_graduated||0), 0);
-  const po = STAFF.reduce((a,s) => a+(s.phd_ongoing||0), 0);
-  const mg = STAFF.reduce((a,s) => a+(s.master_graduated||0), 0);
-  const mo = STAFF.reduce((a,s) => a+(s.master_ongoing||0), 0);
+  // Supervision bar — filtered by intake year from the overview date range
+  const svPg = ovSv.filter(sv => sv.category === 'phd_graduated').length;
+  const svPo = ovSv.filter(sv => sv.category === 'phd_ongoing').length;
+  const svMg = ovSv.filter(sv => sv.category === 'master_graduated').length;
+  const svMo = ovSv.filter(sv => sv.category === 'master_ongoing').length;
   barChart('chart-supervision',
     ['PhD Graduated','PhD Ongoing','Master Graduated','Master Ongoing'],
-    [pg, po, mg, mo],
+    [svPg, svPo, svMg, svMo],
     ['#2563eb','#93c5fd','#f59e0b','#fcd34d'],
     false, null);
 

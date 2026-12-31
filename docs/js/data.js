@@ -77,9 +77,14 @@ const nice = s => s ? s.replace(/_/g,' ').toLowerCase().replace(/\b\w/g, c=>c.to
 const initials = name => (name||'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
 
 // Overview date filtering — returns filtered PUBS and GRANTS for selected range
+function _svIntakeYear(sv) {
+  const m = (sv.intake || '').match(/(\d{4})/);
+  return m ? +m[1] : null;
+}
+
 function getOvFilteredData() {
   if (!ovFromYM || !ovToYM) {
-    return { filteredPubs: [...PUBS], filteredGrants: [...GRANTS] };
+    return { filteredPubs: [...PUBS], filteredGrants: [...GRANTS], filteredSv: [...SUPERVISION] };
   }
   const filteredPubs = PUBS.filter(p => {
     if (!p.date) return false;
@@ -88,7 +93,11 @@ function getOvFilteredData() {
   });
   const fromY = Math.floor(ovFromYM/100), toY = Math.floor(ovToYM/100);
   const filteredGrants = GRANTS.filter(g => g.year_start && +g.year_start >= fromY && +g.year_start <= toY);
-  return { filteredPubs, filteredGrants };
+  const filteredSv = SUPERVISION.filter(sv => {
+    const yr = _svIntakeYear(sv);
+    return yr && yr >= fromY && yr <= toY;
+  });
+  return { filteredPubs, filteredGrants, filteredSv };
 }
 
 const _MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
