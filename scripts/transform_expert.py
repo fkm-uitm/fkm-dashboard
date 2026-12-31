@@ -291,8 +291,8 @@ def main():
         "pubs_indexed_total":        len(all_indexed_titles),
         "pubs_scopus_wos_era_total": len(all_swe_titles),
         "pubs_other_total":          sum(s["pubs_other"]   for s in staff_rows),
-        "grants_active":             sum(1 for g in grant_rows if (g.get("status") or "").upper() == "ACTIVE"),
-        "grants_total":              len(grant_rows),
+        "grants_active":             len({g["file_no"] for g in grant_rows if (g.get("status") or "").upper() == "ACTIVE" and g.get("file_no","").strip()}),
+        "grants_total":              len({g["file_no"] for g in grant_rows if g.get("file_no","").strip()}),
         "h_scopus_avg":              _avg([s["h_scopus"] for s in staff_rows if s["h_scopus"] is not None]),
         "phd_total":                 sum(s["phd_graduated"] + s["phd_ongoing"] for s in staff_rows),
         "master_total":              sum(s["master_graduated"] + s["master_ongoing"] for s in staff_rows),
@@ -326,18 +326,29 @@ def main():
             carried += 1
     _print(f"Enrichment carried forward: {carried}/{len(pub_rows)} pubs")
 
+    # ── deduplicate grants by file_no before writing ──────────────────────
+    seen_fnos = set()
+    unique_grant_rows = []
+    for g in grant_rows:
+        fno = (g.get("file_no") or "").strip()
+        if fno:
+            if fno in seen_fnos:
+                continue
+            seen_fnos.add(fno)
+        unique_grant_rows.append(g)
+
     # ── write ─────────────────────────────────────────────────────────────
     _write("expert_staff.json",        staff_rows)
     _write("expert_pubs.json",         pub_rows)
     _write("expert_pubs_enriched.json", pub_rows)  # keep enriched in sync
-    _write("expert_grants.json",       grant_rows)
+    _write("expert_grants.json",       unique_grant_rows)
     _write("expert_supervision.json",  sv_rows)
     _write("expert_consultancy.json",  con_rows)
     _write("expert_summary.json",      summary)
 
     _print(f"expert_staff.json       : {len(staff_rows)} records")
     _print(f"expert_pubs.json        : {len(pub_rows)} records")
-    _print(f"expert_grants.json      : {len(grant_rows)} records")
+    _print(f"expert_grants.json      : {len(unique_grant_rows)} records (deduplicated from {len(grant_rows)})")
     _print(f"expert_supervision.json : {len(sv_rows)} records")
     _print(f"expert_consultancy.json : {len(con_rows)} records")
     _print(f"expert_summary.json     : {json.dumps(summary)}")
