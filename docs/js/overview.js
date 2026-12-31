@@ -24,14 +24,16 @@ function renderOverview(s) {
   const uniqFirstKeys = new Set(filteredPubs.filter(p => p._is_first_author).map(uniqueRefs));
   const corrCount     = uniqCorrKeys.size;
   const firstCount    = uniqFirstKeys.size;
-  const activeGrants      = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
-  const completedGrants   = filteredGrants.filter(g => g.status && g.status.toUpperCase() !== 'ACTIVE').length;
+  // Active/portfolio counts use ALL grants (active = currently running, regardless of start year)
+  const activeGrants      = GRANTS.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE').length;
+  const completedGrants   = GRANTS.filter(g => g.status && g.status.toUpperCase() !== 'ACTIVE').length;
+  const activeAcquisition = GRANTS.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE')
+                              .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
+  const totalAcquisition  = GRANTS.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
+  // "New this year" uses the date-filtered grants (started within selected period)
   const newThisYearGrants = filteredGrants.filter(g => g.year_start && +g.year_start === new Date().getFullYear()).length;
   const newThisYearRM     = filteredGrants.filter(g => g.year_start && +g.year_start === new Date().getFullYear())
                               .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
-  const activeAcquisition = filteredGrants.filter(g => g.status && g.status.toUpperCase() === 'ACTIVE')
-                              .reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
-  const totalAcquisition  = filteredGrants.reduce((sum, g) => sum + (g.cost ? +g.cost : 0), 0);
 
   // ── Citation & quartile counts (dedup by ref/title) ───────────────
   const uniqPubMap = new Map();
@@ -120,7 +122,7 @@ function renderOverview(s) {
 
   document.getElementById('kpi-row2').innerHTML = [
     kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,                        '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
-    kpi('Active grants',       num(activeGrants),   `✓ Active · ${num(completedGrants)} completed · ${num(filteredGrants.length)} total`, '#059669', 'check',  sparkGr, null),
+    kpi('Active grants',       num(activeGrants),   `✓ Active · ${num(completedGrants)} completed · ${num(GRANTS.length)} total`, '#059669', 'check',  sparkGr, null),
     kpi('Active portfolio RM', activeAcqLabel,      `Active grants only · Total acquired: ${totalAcqLabel}`,                              '#0891b2', 'handshake'),
     kpi('PhD supervision',     num(phdOngoing),     `Ongoing · ${num(phdGraduated)} graduated · ${num(phdEnrolled)} enrolled (${svPeriodLabel})`,   '#7c3aed', 'cap'),
     kpi('Master supervision',  num(mgOngoing),      `Ongoing · ${num(mgGraduated)} graduated · ${num(mgEnrolled)} enrolled (${svPeriodLabel})`,    '#2563eb', 'cap'),
