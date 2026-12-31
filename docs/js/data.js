@@ -81,10 +81,19 @@ function _svIntakeYear(sv) {
   const m = (sv.intake || '').match(/(\d{4})/);
   return m ? +m[1] : null;
 }
+function _svGradYear(sv) {
+  const m = (sv.graduated_sem || '').match(/(\d{4})/);
+  return m ? +m[1] : null;
+}
 
 function getOvFilteredData() {
+  const curY = new Date().getFullYear();
   if (!ovFromYM || !ovToYM) {
-    return { filteredPubs: [...PUBS], filteredGrants: [...GRANTS], filteredSv: [...SUPERVISION] };
+    return {
+      filteredPubs: [...PUBS], filteredGrants: [...GRANTS],
+      filteredSv: [...SUPERVISION],
+      svFromY: null, svToY: null, svCurY: curY,
+    };
   }
   const filteredPubs = PUBS.filter(p => {
     if (!p.date) return false;
@@ -93,11 +102,15 @@ function getOvFilteredData() {
   });
   const fromY = Math.floor(ovFromYM/100), toY = Math.floor(ovToYM/100);
   const filteredGrants = GRANTS.filter(g => g.year_start && +g.year_start >= fromY && +g.year_start <= toY);
+  // filteredSv: enrolled (intake) within the period OR graduated within the period OR ongoing
   const filteredSv = SUPERVISION.filter(sv => {
-    const yr = _svIntakeYear(sv);
-    return yr && yr >= fromY && yr <= toY;
+    if (sv.category && sv.category.includes('ongoing')) return true; // always show ongoing
+    const intakeYr = _svIntakeYear(sv);
+    const gradYr   = _svGradYear(sv);
+    return (intakeYr && intakeYr >= fromY && intakeYr <= toY) ||
+           (gradYr   && gradYr   >= fromY && gradYr   <= toY);
   });
-  return { filteredPubs, filteredGrants, filteredSv };
+  return { filteredPubs, filteredGrants, filteredSv, svFromY: fromY, svToY: toY, svCurY: curY };
 }
 
 const _MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];

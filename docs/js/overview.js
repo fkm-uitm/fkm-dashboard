@@ -10,7 +10,7 @@ function renderOverview(s) {
   const hMax    = hVals.length ? Math.max(...hVals) : 0;
   const hMedian = hVals.length ? [...hVals].sort((a,b)=>a-b)[Math.floor(hVals.length/2)] : 0;
 
-  const { filteredPubs, filteredGrants, filteredSv } = getOvFilteredData();
+  const { filteredPubs, filteredGrants, filteredSv, svFromY, svToY, svCurY } = getOvFilteredData();
   const uniqueRefs    = p => p.ref || p.title;
   const SWE_IDX = new Set(['SCOPUS', 'WEB OF SCIENCE', 'ERA']);
   const uniqIndexed   = new Set(filteredPubs.filter(p =>  p.indexed).map(uniqueRefs));
@@ -104,17 +104,26 @@ function renderOverview(s) {
   const totalAcqLabel  = totalAcquisition  > 0 ? 'RM ' + totalAcquisition.toLocaleString('en-MY')  : '--';
   const newYrLabel     = newThisYearRM     > 0 ? 'RM ' + newThisYearRM.toLocaleString('en-MY')     : '--';
 
-  const phdGrad    = filteredSv.filter(sv => sv.category === 'phd_graduated').length;
-  const phdOngoing = filteredSv.filter(sv => sv.category === 'phd_ongoing').length;
-  const mgGrad     = filteredSv.filter(sv => sv.category === 'master_graduated').length;
-  const mgOngoing  = filteredSv.filter(sv => sv.category === 'master_ongoing').length;
+  // Supervision: graduated in period, enrolled in period, currently ongoing
+  const _gradY  = sv => { const m = (sv.graduated_sem||'').match(/(\d{4})/); return m ? +m[1] : null; };
+  const _intakeY = sv => { const m = (sv.intake||'').match(/(\d{4})/); return m ? +m[1] : null; };
+  const inPeriod = yr => svFromY ? (yr && yr >= svFromY && yr <= svToY) : true;
+
+  const phdGraduated = SUPERVISION.filter(sv => sv.category === 'phd_graduated'    && inPeriod(_gradY(sv))).length;
+  const mgGraduated  = SUPERVISION.filter(sv => sv.category === 'master_graduated' && inPeriod(_gradY(sv))).length;
+  const phdEnrolled  = SUPERVISION.filter(sv => sv.category.includes('phd')    && inPeriod(_intakeY(sv))).length;
+  const mgEnrolled   = SUPERVISION.filter(sv => sv.category.includes('master') && inPeriod(_intakeY(sv))).length;
+  const phdOngoing   = SUPERVISION.filter(sv => sv.category === 'phd_ongoing').length;
+  const mgOngoing    = SUPERVISION.filter(sv => sv.category === 'master_ongoing').length;
+
+  const svPeriodLabel = svFromY ? (svFromY === svToY ? String(svFromY) : `${svFromY}–${svToY}`) : 'all time';
 
   document.getElementById('kpi-row2').innerHTML = [
-    kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,                           '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
-    kpi('Active grants',        num(activeGrants),    `✓ Active · ${num(completedGrants)} completed · ${num(filteredGrants.length)} total`,    '#059669', 'check',  sparkGr, null),
-    kpi('Active portfolio RM',  activeAcqLabel,       `Active grants only · Total acquired: ${totalAcqLabel}`,                                 '#0891b2', 'handshake'),
-    kpi('PhD supervision',      num(phdGrad + phdOngoing), `${num(phdGrad)} graduated · ${num(phdOngoing)} ongoing`,                           '#7c3aed', 'cap'),
-    kpi('Master supervision',   num(mgGrad + mgOngoing),   `${num(mgGrad)} graduated · ${num(mgOngoing)} ongoing`,                            '#2563eb', 'cap'),
+    kpi('New grants ' + new Date().getFullYear(), num(newThisYearGrants), `${newYrLabel} · newly started this year`,                        '#16a34a', 'beaker', sparkGr, _trend(sparkGr)),
+    kpi('Active grants',       num(activeGrants),   `✓ Active · ${num(completedGrants)} completed · ${num(filteredGrants.length)} total`, '#059669', 'check',  sparkGr, null),
+    kpi('Active portfolio RM', activeAcqLabel,      `Active grants only · Total acquired: ${totalAcqLabel}`,                              '#0891b2', 'handshake'),
+    kpi('PhD supervision',     num(phdOngoing),     `Ongoing · ${num(phdGraduated)} graduated · ${num(phdEnrolled)} enrolled (${svPeriodLabel})`,   '#7c3aed', 'cap'),
+    kpi('Master supervision',  num(mgOngoing),      `Ongoing · ${num(mgGraduated)} graduated · ${num(mgEnrolled)} enrolled (${svPeriodLabel})`,    '#2563eb', 'cap'),
   ].join('');
 
   drawCharts();
@@ -162,7 +171,7 @@ function drawCharts() {
   });
 
   // Publications donut — uses filtered data
-  const { filteredPubs: ovPubs, filteredGrants: ovGrants, filteredSv: ovSv } = getOvFilteredData();
+  const { filteredPubs: ovPubs, filteredGrants: ovGrants, svFromY: ovSvFromY, svToY: ovSvToY } = getOvFilteredData();
   const idx   = ovPubs.filter(p => p.indexed).length;
   const other = ovPubs.filter(p => !p.indexed).length;
   donutChart('chart-pubs-type', ['Indexed','Other'], [idx, other], ['#2563eb','#f59e0b'], (segIdx) => {
@@ -179,15 +188,20 @@ function drawCharts() {
   // Grants grouped bar — Active vs Completed by year (last 10 years)
   drawGrantsTrendChart(ovGrants);
 
-  // Supervision bar — filtered by intake year from the overview date range
-  const svPg = ovSv.filter(sv => sv.category === 'phd_graduated').length;
-  const svPo = ovSv.filter(sv => sv.category === 'phd_ongoing').length;
-  const svMg = ovSv.filter(sv => sv.category === 'master_graduated').length;
-  const svMo = ovSv.filter(sv => sv.category === 'master_ongoing').length;
+  // Supervision bar: graduated in period, enrolled in period, currently ongoing
+  const _cgY = sv => { const m=(sv.graduated_sem||'').match(/(\d{4})/); return m?+m[1]:null; };
+  const _ciY = sv => { const m=(sv.intake||'').match(/(\d{4})/); return m?+m[1]:null; };
+  const _inP = yr => ovSvFromY ? (yr && yr >= ovSvFromY && yr <= ovSvToY) : true;
+  const cPhdGrad = SUPERVISION.filter(sv => sv.category==='phd_graduated'    && _inP(_cgY(sv))).length;
+  const cMgGrad  = SUPERVISION.filter(sv => sv.category==='master_graduated' && _inP(_cgY(sv))).length;
+  const cPhdEnr  = SUPERVISION.filter(sv => sv.category.includes('phd')    && _inP(_ciY(sv))).length;
+  const cMgEnr   = SUPERVISION.filter(sv => sv.category.includes('master') && _inP(_ciY(sv))).length;
+  const cPhdOn   = SUPERVISION.filter(sv => sv.category==='phd_ongoing').length;
+  const cMgOn    = SUPERVISION.filter(sv => sv.category==='master_ongoing').length;
   barChart('chart-supervision',
-    ['PhD Graduated','PhD Ongoing','Master Graduated','Master Ongoing'],
-    [svPg, svPo, svMg, svMo],
-    ['#2563eb','#93c5fd','#f59e0b','#fcd34d'],
+    ['PhD Graduated','PhD Enrolled','PhD Ongoing','Master Graduated','Master Enrolled','Master Ongoing'],
+    [cPhdGrad, cPhdEnr, cPhdOn, cMgGrad, cMgEnr, cMgOn],
+    ['#1d4ed8','#60a5fa','#bfdbfe','#b45309','#fbbf24','#fef3c7'],
     false, null);
 
   drawPubTrendChart();
