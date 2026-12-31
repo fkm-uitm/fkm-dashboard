@@ -151,7 +151,11 @@ function _renderSpPubOverview(cfg, key) {
   const el = document.getElementById('pubs-sp-overview');
   if (!el) return;
 
-  const pubs = PUBS.filter(cfg.filter);
+  const yf = _spPubYF ? +_spPubYF : 0;
+  const yt = _spPubYT ? +_spPubYT : 0;
+  let pubs = PUBS.filter(cfg.filter);
+  if (yf) pubs = pubs.filter(p => p.date && +p.date.slice(0, 4) >= yf);
+  if (yt) pubs = pubs.filter(p => p.date && +p.date.slice(0, 4) <= yt);
   const total = pubs.length;
   const uniqueStaff = new Set(pubs.map(p => p.slug)).size;
 
@@ -190,11 +194,22 @@ function _renderSpPubOverview(cfg, key) {
     return;
   }
 
+  const allPubYears = [...new Set(PUBS.filter(cfg.filter).map(p => p.date ? p.date.slice(0,4) : null).filter(Boolean))].sort((a,b)=>a-b);
+  const pubYrOpts = sel => allPubYears.map(y => `<option value="${y}"${y===sel?' selected':''}>${y}</option>`).join('');
+
   el.innerHTML = `
+    <div class="toolbar" style="margin-bottom:12px">
+      <div class="year-range">
+        <select class="filter-select" id="sp-ov-pub-yf" aria-label="From year"><option value="">All years</option>${pubYrOpts(_spPubYF)}</select>
+        <span class="year-sep">to</span>
+        <select class="filter-select" id="sp-ov-pub-yt" aria-label="To year"><option value="">All years</option>${pubYrOpts(_spPubYT)}</select>
+      </div>
+      ${(yf||yt) ? `<button class="pov-reset-btn" id="sp-ov-pub-reset">Clear</button>` : ''}
+    </div>
     <div class="sp-kpi-row">
-      ${_spKpi(num(total), cfg.title, 'all time', color)}
+      ${_spKpi(num(total), cfg.title, (yf||yt) ? `${yf||'…'} – ${yt||'…'}` : 'all time', color)}
       ${_spKpi(num(uniqueStaff), 'Staff involved', 'unique FKM staff', '#059669')}
-      ${_spKpi(years.length ? years[0] + ' – ' + years[years.length-1] : '—', 'Year range', 'earliest to latest', '#d97706')}
+      ${_spKpi(years.length ? years[0] + ' – ' + years[years.length-1] : '—', 'Year range', 'in filtered set', '#d97706')}
     </div>
     ${cfg.empty ? `<div style="margin:0 0 20px;padding:16px 20px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;color:var(--text2);font-size:13px">${esc(cfg.empty)}</div>` : ''}
     ${total > 0 ? `
@@ -250,6 +265,10 @@ function _renderSpPubOverview(cfg, key) {
       options: { ...chartDefaults, indexAxis: 'y', scales: { x: { beginAtZero: true, grid: { color: 'rgba(0,0,0,.06)' } }, y: { grid: { display: false } } } },
     });
   }
+
+  document.getElementById('sp-ov-pub-yf')?.addEventListener('change', e => { _spPubYF = e.target.value; _spPubPage = 1; _renderSpPubOverview(cfg, key); });
+  document.getElementById('sp-ov-pub-yt')?.addEventListener('change', e => { _spPubYT = e.target.value; _spPubPage = 1; _renderSpPubOverview(cfg, key); });
+  document.getElementById('sp-ov-pub-reset')?.addEventListener('click', () => { _spPubYF = ''; _spPubYT = ''; _spPubPage = 1; _renderSpPubOverview(cfg, key); });
 }
 
 function _renderSpPubList(key) {
@@ -363,7 +382,11 @@ function _renderSpGrantOverview(cfg, key) {
   const el = document.getElementById('grants-sp-overview');
   if (!el) return;
 
-  const grants = GRANTS.filter(cfg.filter);
+  const gyf = _spGrantYF ? +_spGrantYF : 0;
+  const gyt = _spGrantYT ? +_spGrantYT : 0;
+  let grants = GRANTS.filter(cfg.filter);
+  if (gyf) grants = grants.filter(g => g.year_start && +g.year_start >= gyf);
+  if (gyt) grants = grants.filter(g => g.year_start && +g.year_start <= gyt);
   const total = grants.length;
   const uniqueStaff = new Set(grants.map(g => g.slug).filter(Boolean)).size;
   const totalRm = grants.reduce((s, g) => s + (g.cost ? +g.cost : 0), 0);
@@ -384,9 +407,20 @@ function _renderSpGrantOverview(cfg, key) {
   const topStaff = Object.entries(byStaff).sort((a, b) => b[1] - a[1]).slice(0, 10);
   const color = cfg.color;
 
+  const allGrantYears = [...new Set(GRANTS.filter(cfg.filter).map(g => g.year_start ? String(g.year_start) : null).filter(Boolean))].sort((a,b)=>a-b);
+  const grantYrOpts = sel => allGrantYears.map(y => `<option value="${y}"${y===sel?' selected':''}>${y}</option>`).join('');
+
   el.innerHTML = `
+    <div class="toolbar" style="margin-bottom:12px">
+      <div class="year-range">
+        <select class="filter-select" id="sp-ov-grant-yf" aria-label="From year"><option value="">All years</option>${grantYrOpts(_spGrantYF)}</select>
+        <span class="year-sep">to</span>
+        <select class="filter-select" id="sp-ov-grant-yt" aria-label="To year"><option value="">All years</option>${grantYrOpts(_spGrantYT)}</select>
+      </div>
+      ${(gyf||gyt) ? `<button class="pov-reset-btn" id="sp-ov-grant-reset">Clear</button>` : ''}
+    </div>
     <div class="sp-kpi-row">
-      ${_spKpi(num(total), cfg.title, 'all grants', color)}
+      ${_spKpi(num(total), cfg.title, (gyf||gyt) ? `${gyf||'…'} – ${gyt||'…'}` : 'all grants', color)}
       ${_spKpi(num(active), 'Active', `of ${num(total)} total`, '#16a34a')}
       ${_spKpi(num(uniqueStaff), 'Staff', 'unique staff involved', '#7c3aed')}
       ${_spKpi('RM ' + totalRm.toLocaleString('en-MY', {maximumFractionDigits:0}), 'Total Acquisition', 'self-reported', '#d97706')}
@@ -472,6 +506,10 @@ function _renderSpGrantOverview(cfg, key) {
       },
     });
   }
+
+  document.getElementById('sp-ov-grant-yf')?.addEventListener('change', e => { _spGrantYF = e.target.value; _spGrantPage = 1; _renderSpGrantOverview(cfg, key); });
+  document.getElementById('sp-ov-grant-yt')?.addEventListener('change', e => { _spGrantYT = e.target.value; _spGrantPage = 1; _renderSpGrantOverview(cfg, key); });
+  document.getElementById('sp-ov-grant-reset')?.addEventListener('click', () => { _spGrantYF = ''; _spGrantYT = ''; _spGrantPage = 1; _renderSpGrantOverview(cfg, key); });
 }
 
 function _renderSpGrantList(key) {
